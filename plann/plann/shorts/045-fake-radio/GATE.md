@@ -12,12 +12,12 @@ Measured on the delivered file, `final.mp4`, 25 December 2026.
 | 4 | Hook states the strange act with a number or object | pass | "Every night, German soldiers listened to a German radio station. It was run by the British." |
 | 5 | Key actions within 2 frames of the word | partial | 15 of 18 by meter. The others peak 3 to 5 frames after the word |
 | 6 | Everything said is seen | pass, own judgement | `SHEET.md` against the contact pages |
-| 7 | Still-frame meter | partial | 11 half-second windows under 4 (lowest 2.53). Median 8.85, hook 10.985 |
+| 7 | Still-frame meter | partial | 11 half-second windows under 4 (lowest 2.53). Median 8.74, hook 10.879999999999999 |
 | 8 | Smooth camera | pass | shots with more than one speed peak or a jump: none |
 | 9 | Collisions | pass | cards touch: none; foot below floor: none |
 | 10 | No cut-off heads, signs or text | pass | side: none; top: none |
 | 11 | Safe zones | partial | under the buttons: shot 11 gus 2f (1023-1024); shot 12 betty 1f (1060-1060); under the caption: shot 8 delmer 23f (764-793); hand over face: shot 4 betty 16f (377-392) |
-| 12 | Look within STYLE.md | pass | {'L50': 58.9, 'L5': 10.8, 'L95': 93.8, 'C90': 58.9, 'b': 23.2, 'shadow_b': 10.6} |
+| 12 | Look within STYLE.md | pass | {'L50': 58.1, 'L5': 10.4, 'L95': 93.8, 'C90': 58.4, 'b': 22.6, 'shadow_b': 10.1} |
 | 13 | Characters on brand | pass, own judgement | Same cast library as 001 |
 | 14 | Mute test | own judgement only | No outside reviewer has seen it |
 | 15 | Captions match, 1-3 words | pass | 67 captions; words per caption {1: 14, 2: 18, 3: 35} ; most words 3 ; same words as script: True ; shortest on screen 10 frames |

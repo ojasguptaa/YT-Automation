@@ -18,3 +18,5 @@
 | 2026-12-25 | Why Sailors Rubbed Their Ships With a Giant Cable | How one German mine in the mud taught Britain to hide its ships from magnetic mines in WW2. |
 | 2026-12-25 | The German Radio Station Secretly Run by Britain | How a British reporter ran a fake German radio station from an English village in WW2. |
 | 2026-12-25 | Why Britain Threw Bombs Into Its Own Harbour | How Italian divers ran a secret torpedo base inside an old tanker across the bay from Gibraltar in WW2. |
+| 2026-12-25 | Why WW2 Pilots Had a Compass in Their Trouser Buttons | How Christopher Hutton of MI9 hid tiny escape compasses in buttons, pencils and razor blades in WW2. |
+| 2026-12-25 | How Britain Hid Tanks Inside Fake Trucks | How a film maker's team hid British tanks under canvas truck covers before the battle of El Alamein in 1942. |

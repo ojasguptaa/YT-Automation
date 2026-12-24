@@ -7,7 +7,7 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 
 ## How one Short is made
 1. Check the idea's facts in at least two sources. Skip or correct it if they do not hold.
-2. Write `script.txt` (150 to 170 words), then make the voice with the tools/voice.mjs step and align it.
+2. Write `script.txt` (150 to 168 words, one short paragraph per line), then make the voice with the tools/voice.mjs step and align it.
 3. Write `shots.js` (one entry per shot, every action pinned to a word with `w(index)`), `sound.mjs`, `hits.json`. Copy the header from `shorts/012-foil-strips/shots.js`. Characters, sets and props are in `brand/`.
 4. `bash tools/look3.sh <short> <short>/v1` solves the framing and makes contact sheets of stills (la/all.png, lb/all.png). Look at them and fix.
 5. `bash tools/one_draft.sh <short> <short>/v1` makes a half-size draft and runs every check.
@@ -15,8 +15,9 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 7. Write the package: metadata.json (title, description, hashtags, tags), SCRIPT.md, SHEET.md, NOTES.md, GATE.md, REPORT.md, thumb.png, and a line in channel_log.md.
 
 ## Faster way to finish several Shorts
-- `tools/queue.txt` holds one folder per line. `bash tools/queue.sh` takes them in order: framing, full render, all checks, upload text (`tools/package.py`, from `pack.json`) and `preview.mp4`. About 15 minutes each.
+- `tools/queue.txt` holds one folder per line. A line may end with scene numbers (`shorts/049-carrots 9,12`) to redraw only those. `bash tools/queue2.sh` takes them in order and picks up lines added later: framing, full render, all checks, upload text (`tools/package.py`, from `pack.json`) and `preview.mp4`. About 15 minutes each.
 - `bash tools/reshot.sh <short> <short>/v2 <shot numbers>` redraws single shots of a finished film.
+- Cover pictures: `python tools/thumb_sheet.py work/th <short>` shows eight frames, `bash tools/thumbs.sh <short>:<frame>` saves `thumb.png`.
 - `bash tools/save.sh "<message>"` saves scripts and text (no videos, no secrets) to the public GitHub repo, branch `claude/overnight-shorts`.
 - Framing (`fit.json`) goes stale when a character's walk changes. Run `bash tools/refit.sh <short> <version folder>`; both arguments are needed.
 - Rendering uses the RTX 4060 through a change in `engine/node_modules/@remotion/renderer/dist/open-browser.js`. The original is `engine/open-browser.original.js`. Reinstalling node_modules removes the change and rendering goes back to the slow Intel chip.
