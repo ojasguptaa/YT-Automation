@@ -14,3 +14,7 @@
 | 2026-12-25 | How WW2 Bombers Landed on Mud | American engineers snap together steel planks full of holes to build runways on soft ground, and farmers later turn them into fences. |
 | 2026-12-25 | Why Britain Painted Spitfires Pink | British photo planes that fly low under cloud at dawn and dusk are painted very pale pink so that they blend into the sky. |
 | 2026-12-25 | The Man With Paddles Who Landed WW2 Planes | Landing officers use two paddles to guide planes onto WW2 aircraft carriers, a job that began with hats and flags. |
+| 2026-12-25 | Why WW2 Pilots Wore Red Goggles Indoors | Dark red goggles let WW2 crews get their eyes ready for the night while they sit in a bright room. |
+| 2026-12-25 | Why Sailors Rubbed Their Ships With a Giant Cable | How one German mine in the mud taught Britain to hide its ships from magnetic mines in WW2. |
+| 2026-12-25 | The German Radio Station Secretly Run by Britain | How a British reporter ran a fake German radio station from an English village in WW2. |
+| 2026-12-25 | Why Britain Threw Bombs Into Its Own Harbour | How Italian divers ran a secret torpedo base inside an old tanker across the bay from Gibraltar in WW2. |

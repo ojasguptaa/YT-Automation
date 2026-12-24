@@ -14,5 +14,12 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 6. `bash tools/finish.sh <short> <short>/v2` renders at full size (about 3 minutes), re-checks and writes `final.mp4`.
 7. Write the package: metadata.json (title, description, hashtags, tags), SCRIPT.md, SHEET.md, NOTES.md, GATE.md, REPORT.md, thumb.png, and a line in channel_log.md.
 
+## Faster way to finish several Shorts
+- `tools/queue.txt` holds one folder per line. `bash tools/queue.sh` takes them in order: framing, full render, all checks, upload text (`tools/package.py`, from `pack.json`) and `preview.mp4`. About 15 minutes each.
+- `bash tools/reshot.sh <short> <short>/v2 <shot numbers>` redraws single shots of a finished film.
+- `bash tools/save.sh "<message>"` saves scripts and text (no videos, no secrets) to the public GitHub repo, branch `claude/overnight-shorts`.
+- Framing (`fit.json`) goes stale when a character's walk changes. Run `bash tools/refit.sh <short> <version folder>`; both arguments are needed.
+- Rendering uses the RTX 4060 through a change in `engine/node_modules/@remotion/renderer/dist/open-browser.js`. The original is `engine/open-browser.original.js`. Reinstalling node_modules removes the change and rendering goes back to the slow Intel chip.
+
 ## Rules
 Never open or commit `scripts/client_secrets.json` or any token. Do not spend money. One render at a time.

@@ -1,0 +1,26 @@
+# Part 1 ideas: what was used, skipped or changed
+
+Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md has the sources and the weak points of that film.
+
+## Made
+1 (your own Short), 4, 7, 12, 16, 24, 37, 40, 43, 45, 46, 49, 54, 55, 58, 63, 67, 69, 90, 97, 99. Check for `final.mp4` in the folder to see that a film is finished.
+
+## Changed to fit the facts
+- 4: a life raft with dye and shark repellent became the story of the shark repellent.
+- 90: charcoal pans under trucks became fires and burning straw under German tanks.
+
+## Skipped
+| Idea | Why |
+|---|---|
+| 2 | No good source found for surrender passes on toilet paper |
+| 3, 23 | Mainly First World War |
+| 25 | From before the war |
+| 8 | Only a legend |
+| 19 | Historians disagree |
+| 32 | Rests on one person's memory |
+| 5, 10, 11, 13, 21, 65, 83, 96 | Facts looked doubtful in a first check |
+| 72 | Could not be verified |
+| 9, 59 | Only part of the idea holds up |
+
+## Possible later, need more sources
+18, 22, 30, 48, 51, 64 (close to 45), 70, 71, 87, 95. Idea 6 and all numbers not listed here have not been checked yet.
