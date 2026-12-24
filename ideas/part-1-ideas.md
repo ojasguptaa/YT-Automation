@@ -1,6 +1,6 @@
 # WW2 Shorts ideas, Part 1 (episodes 1-100)
 
-Source: [ww2-ideas_part-1_episodes-001-100.pdf](pdfs/ww2-ideas_part-1_episodes-001-100.pdf). Scripts are copied word for word from the PDF. Machine-readable version of all five parts: [ideas.json](ideas.json).
+Source: [pdf-1.pdf](pdf-1.pdf). Scripts are copied word for word from the PDF. Machine-readable version of all five parts: [ideas.json](ideas.json).
 
 ## What is in this part
 

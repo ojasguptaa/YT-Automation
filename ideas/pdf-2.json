@@ -1,0 +1,602 @@
+[
+ {
+  "part": 101,
+  "title": "Welding Spare Track Links Over Tank Hulls",
+  "idea": "In WWII, tank crews spent hours welding rows of spare steel track links across the front plates and turrets of their tanks. To a civilian, it looked like mechanics were using the outside of the tank as a giant storage rack for spare parts. In reality, every overlapping steel link added an extra inch of hardened armor right over the crew's weakest spots. What looked like messy housekeeping deflected countless incoming shells that would have otherwise pierced the hull.",
+  "theme": "Armor"
+ },
+ {
+  "part": 102,
+  "title": "Painting Glass Eyes on Sniper Rifles",
+  "idea": "In WWII, snipers taped tiny, finely woven wire mesh screens over the front lenses of their telescopic sights. To a normal person, putting a screen door in front of a high-powered scope sounds like ruining your vision. In reality, bare glass lenses flashed like mirrors in sunlight, giving away a sniper's exact hiding spot miles away. The honeycomb mesh blocked stray sun reflections completely while letting the sniper see crystal-clear through the holes.",
+  "theme": "Snipers & Optical Illusions"
+ },
+ {
+  "part": 103,
+  "title": "Hiding Radio Transmitters Inside Chess Sets",
+  "idea": "In WWII, Allied POWs inside German prison camps built working shortwave radios hidden entirely inside hollowed-out wooden chess pieces and board frames. To a guard walking past, it looked like bored prisoners quietly playing board games to pass the afternoon. In reality, lifting the rook revealed a vacuum tube while copper wire coiled inside the board acted as a hidden antenna. Prisoners listened to BBC war news every night while guards stood three feet away watching their chess match.",
+  "theme": "Espionage & Escape"
+ },
+ {
+  "part": 104,
+  "title": "Flooding Submarine Ballast Tanks with Air Bubbles",
+  "idea": "In WWII, German U-boat captains released compressed air cartridges that sent roaring columns of bubbles shooting to the ocean surface during depth-charge attacks. To a normal person, making giant bubbles underwater sounds like pointing a neon sign right at your own hiding spot. In reality, dense clouds of rising air scattered Allied sonar pings like a thick underwater smokescreen. Destroyer operators locked onto the fake bubble phantom while the real U-boat slipped silently away in the opposite direction.",
+  "theme": "Naval & Submarines"
+ },
+ {
+  "part": 105,
+  "title": "Tying Tin Cans to Tripwires in No-Man's-Land",
+  "idea": "In WWII, frontline troops strung thin fishing line between bushes and tied empty ration cans filled with pebbles to the ends. To a civilian, it looked like soldiers were leaving garbage strung up in the woods. In reality, on pitch-black nights when guards couldn't see two feet ahead, creeping enemy patrols tripped the silent wires. The rattling pebbles acted as a zero-battery burglar alarm that saved sleeping platoons from midnight bayonet raids.",
+  "theme": "Infantry Fieldcraft"
+ },
+ {
+  "part": 106,
+  "title": "Painting Fake Road Cracks on Runways",
+  "idea": "In WWII, British camouflage artists painted jagged black bomb craters and scorched rubble streaks directly onto undamaged concrete runways. To a normal person, painting fake bomb damage onto your own brand-new airfield looked completely backwards. In reality, high-altitude German spy planes photographed the painted craters and reported the airbase as completely destroyed. Allied fighters kept launching daily missions from a runway the enemy crossed off their target list for months.",
+  "theme": "Aviation & Radio Deception"
+ },
+ {
+  "part": 107,
+  "title": "Stuffing Socks with Hot Potatoes",
+  "idea": "In WWII, winter infantrymen baked whole unpeeled potatoes in campfire embers and tucked them straight inside their wool mittens. To a civilian, carrying hot vegetables inside your gloves looked like a bizarre way to pack lunch. In reality, dense baked potatoes held heat for hours without burning skin, doubling as pocket hand-warmers in sub-zero trenches. Once the potatoes finally cooled down by midday, frozen soldiers peeled them and ate a warm, nutritious meal.",
+  "theme": "Field Medicine & Rations"
+ },
+ {
+  "part": 108,
+  "title": "Building Dummy Artillery Out of Telegraph Poles",
+  "idea": "In WWII, combat engineers mounted salvaged wooden telephone poles onto old wagon wheels and aimed them toward enemy lines. To a civilian, rolling wooden logs on cartwheels looked like a pathetic shortage of real weapons. In reality, enemy artillery spotters wasted thousands of expensive shells bombing those fake wooden cannons. Every shell fired at a telegraph pole was one less shell falling on real infantry trenches two miles away.",
+  "theme": "Logistics & Psychological Tricks"
+ },
+ {
+  "part": 109,
+  "title": "Rubbing Soap on Jungle Boots",
+  "idea": "In WWII, soldiers patrolling wet Pacific jungles rubbed thick bars of yellow laundry soap all over their ankles and canvas boot tops. To a normal person, lathering up your boots in the mud without water looked completely pointless. In reality, jungle leeches dropped from overhead leaves and crawled straight through boot eyelets to feed on soldiers' feet. Strong alkali soap burned the leeches on contact, forcing them to curl up and drop off before they could bite.",
+  "theme": "Jungle Survival"
+ },
+ {
+  "part": 110,
+  "title": "Digging Fake Artillery Pits with Burned Tires",
+  "idea": "In WWII, artillery crews dug empty circular pits a quarter-mile away from their real cannons and burned oil-soaked rags inside them whenever they fired. To a civilian, lighting smoky fires in empty holes looked like careless soldiers giving away their position. In reality, enemy counter-battery spotters aimed at the visible muzzle smoke rising from the decoy pits. While enemy shells pounded empty dirt, the real guns kept firing untouched from hidden positions nearby.",
+  "theme": "Artillery & Engineering"
+ },
+ {
+  "part": 111,
+  "title": "Using Carrier Pigeons with Tiny Parachutes",
+  "idea": "In WWII, British intelligence dropped thousands of homing pigeons over occupied France inside tiny cardboard tubes attached to silk parachutes. To a normal person, parachuting birds out of airplanes sounds completely redundant when birds already have wings. In reality, high-speed slipstreams outside a bomber would break a bird's wings instantly if tossed out bare. The parachute container floated each pigeon safely down to resistance fighters, who sent vital D-Day intelligence flying back across the Channel.",
+  "theme": "Communications & Medical"
+ },
+ {
+  "part": 112,
+  "title": "Hiding Explosives Inside Dead Rats",
+  "idea": "In WWII, British secret agents stuffed plastic explosives inside dead laboratory rats and stitched the fur back up neatly. To a civilian, shipping crates of dead rodents to commandos behind enemy lines looked utterly deranged. In reality, saboteurs planted the rats beside coal piles in German factory boiler rooms. When stokers shoveled the dead rats into the furnaces to dispose of them, the heat detonated the hidden charges and blew up the boilers.",
+  "theme": "Special Operations"
+ },
+ {
+  "part": 113,
+  "title": "Carrying Toy Metal Crickets in Pockets",
+  "idea": "In WWII, American paratroopers jumping into Normandy on D-Day were issued tiny brass children's clicker toys shaped like bugs. To a normal person, handing out novelty noisemakers before the largest invasion in history looked absurd. In reality, scattered paratroopers landing in pitch-black hedgerows risked shooting their own buddies if they shouted out loud. One sharp metallic click answered by two clicks identified friend from foe in total darkness without speaking English.",
+  "theme": "Airborne Operations"
+ },
+ {
+  "part": 114,
+  "title": "Letting Air Out of Truck Tires in Sand",
+  "idea": "In WWII, British desert patrols stopped at the edge of soft sand dunes and deliberately deflated their truck tires halfway. To a civilian, letting air out of heavy supply truck tires in the middle of the Sahara looked like sabotage. In reality, hard-inflated tires dug narrow ruts and buried vehicles up to their axles in seconds. Half-flat tires spread out wide like snowshoes, letting heavy trucks glide smoothly across loose desert sand.",
+  "theme": "Desert Warfare"
+ },
+ {
+  "part": 115,
+  "title": "Dropping Fake Love Letters Over Enemy Trenches",
+  "idea": "In WWII, psychological warfare units printed millions of handwritten-style letters from fictional girlfriends back home and scattered them over enemy lines. To a normal person, littering battlefields with fake romance notes looked like a weird soap-opera stunt. In reality, every letter described bombing raids at home and hinted that the soldier's sweetheart was moving on with someone else. Doubt and homesickness hollowed out enemy morale faster than weeks of artillery bombardment.",
+  "theme": "Psychological Warfare"
+ },
+ {
+  "part": 116,
+  "title": "Closing One Eye When Flares Lit the Sky",
+  "idea": "In WWII, night sentries immediately clamped one hand tightly over one eye the instant an enemy parachute flare burst overhead. To a civilian, winking at a blinding magnesium flare looked like a strange nervous habit. In reality, bright flare light instantly destroyed the eye's chemical night-vision adaptation for up to thirty minutes. Shielding one eye preserved full night vision so the soldier could still see enemy raiders when the flare burned out.",
+  "theme": "Night Operations & Stealth"
+ },
+ {
+  "part": 117,
+  "title": "Painting White Stripes on Trees Along Winter Trails",
+  "idea": "In WWII, Finnish ski troops painted narrow vertical bands of whitewash onto dark pine trunks along forest supply routes. To a normal person, painting white stripes in a snowy forest seemed completely invisible and pointless. In reality, against dark tree bark, those low white marks caught faint starlight during moonless Arctic nights. Ski patrols navigated dense woods at high speed without ever turning on a flashlight.",
+  "theme": "Winter & Arctic Warfare"
+ },
+ {
+  "part": 118,
+  "title": "Hanging Steel Nets Across Harbor Mouths",
+  "idea": "In WWII, harbor defense ships suspended massive curtains of interlocking steel rings from floating buoys across naval bays. To a civilian, hanging giant chain-link fences underwater looked like an oversized fishing trap. In reality, enemy midget submarines and torpedoes sneaking into port tangled their propellers in the heavy steel mesh. Submarine nets protected entire anchored fleets from surprise underwater attacks while crews slept aboard.",
+  "theme": "Maritime & Convoy Craft"
+ },
+ {
+  "part": 119,
+  "title": "Knocking Holes Between Attached Row Houses",
+  "idea": "In WWII, infantry squads advancing through European towns smashed sledgehammers through interior bedroom walls instead of using front doors. To a normal person, breaking through plaster walls when a perfectly good hallway stood ten feet away looked reckless. In reality, open streets and doorways were pre-sighted kill zones covered by enemy machine guns. Mouse-holing from house to house let entire platoons capture whole city blocks without ever stepping outside.",
+  "theme": "Urban & Ruin Combat"
+ },
+ {
+  "part": 120,
+  "title": "Tying Silk Scarves Around Fighter Pilot Necks",
+  "idea": "In WWII, fighter pilots wore long white silk scarves tucked inside their heavy leather flight jackets. To a civilian, it looked like dashing aristocratic fashion left over from early aviation days. In reality, pilots had to swivel their heads constantly left and right to spot enemy fighters diving out of the sun. Rough wool collars rubbed raw bleeding sores into their necks within an hour, while smooth silk prevented chafing completely.",
+  "theme": "Aviation Engineering"
+ },
+ {
+  "part": 121,
+  "title": "Burying Glass Bottles Neck-Down Around Beaches",
+  "idea": "In WWII, island defenders buried thousands of empty glass bottles upside down in the sand just above the tide line. To a normal person, sticking bottle bottoms in the beach looked like bizarre littering. In reality, enemy landing troops crawling ashore at night pressed their knees and hands onto sharp, slippery glass bases. Even unbroken bottles shifted noisily in the sand, tripping up silent beach infiltrators before they reached the perimeter.",
+  "theme": "Pacific Island Assaults"
+ },
+ {
+  "part": 122,
+  "title": "Hiding Microfilm Inside Hollowed-Out Coins",
+  "idea": "In WWII, resistance couriers carried ordinary-looking nickel coins that split open cleanly along a microscopic seam when pricked with a needle. To a border guard inspecting a pocketful of loose change, they looked like everyday currency. In reality, the hollowed interior held tiny photographic negatives of troop deployments and factory blueprints. Spies passed vital intelligence straight through military checkpoints jingling right in their pockets.",
+  "theme": "Resistance & Sabotage"
+ },
+ {
+  "part": 123,
+  "title": "Using Wooden Blocks Instead of Broken Leaf Springs",
+  "idea": "In WWII, field mechanics wedged thick blocks of oak timber between truck axles and frames and lashed them down with wire. To a civilian, jamming firewood into a truck's suspension looked like a dangerous backyard shortcut. In reality, rough bomb-cratered roads snapped steel leaf springs faster than supply depots could ship replacements. Hardwood blocks kept ammunition trucks rolling over rocky terrain until proper parts arrived weeks later.",
+  "theme": "Armored Recovery"
+ },
+ {
+  "part": 124,
+  "title": "Stringing Field Telephone Wire Along Fence Posts",
+  "idea": "In WWII, signalmen tied communication wires high up on wooden fence posts and tree limbs instead of laying them on the ground. To a normal person, hanging wires in plain sight looked easier for enemies to spot and cut. In reality, friendly tanks and heavy supply trucks rolling across fields crushed ground cables into pieces within minutes. Elevating wires eight feet off the dirt kept vital artillery phone lines intact during chaotic armored advances.",
+  "theme": "Signal Corps & Radar"
+ },
+ {
+  "part": 125,
+  "title": "Sewing Extra Buttons Made of Compressed Dried Food",
+  "idea": "In WWII, intelligence tailors sewed dull brown buttons onto airmen's jackets made from hardened, compressed cocoa and milk solids. To a prison guard searching a captured pilot, they looked like ordinary plastic uniform buttons. In reality, once an escapee broke out of camp into the woods, those buttons dissolved in hot water into high-calorie rations. Airmen literally wore emergency survival food stitched onto their coats right through prison inspections.",
+  "theme": "POW Survival"
+ },
+ {
+  "part": 126,
+  "title": "Tying White Sheets Over Mountain Pack Mules",
+  "idea": "In WWII, mountain artillery units draped white cotton bed sheets over the backs of dark brown pack mules climbing snowy ridges. To a civilian, dressing livestock in bedsheets looked like a bizarre alpine ghost parade. In reality, dark mules stood out like black ink spots against bright snowfields from miles away. Simple white sheets camouflaged entire supply columns hauling ammunition up frozen Italian peaks.",
+  "theme": "Mountain & Alpine Warfare"
+ },
+ {
+  "part": 127,
+  "title": "Burying Landmines Upside Down Under Tank Ruts",
+  "idea": "In WWII, anti-tank sappers buried wooden boxes filled with explosives beneath shallow mud puddles on narrow dirt roads. To a normal person, hiding explosives inside non-metal crates seemed strange when factories made steel mines by the million. In reality, enemy mine-sweeping crews relied on magnetic detectors that hummed only when swung over metal objects. Wooden-cased mines were completely invisible to electronic sweepers, blowing up lead tanks without warning.",
+  "theme": "Anti-Tank Weaponry"
+ },
+ {
+  "part": 128,
+  "title": "Hanging Camouflage Nets Sloped Like Tents",
+  "idea": "In WWII, soldiers draped camouflage netting tightly down to the ground at shallow angles around parked artillery pieces instead of flat over the top. To a civilian, staking netting out like a giant circus tent looked like extra work for no reason. In reality, vertical walls cast sharp dark shadows that stood out immediately in aerial reconnaissance photos. Sloping the net smoothly into the dirt blended the cannon seamlessly into surrounding hills and bushes.",
+  "theme": "Camouflage & Decoys"
+ },
+ {
+  "part": 129,
+  "title": "Carrying Solar Stills in Inflatable Rafts",
+  "idea": "In WWII, downed airmen inflated clear plastic spheres that looked like giant beach balls and floated them beside their life rafts. To a normal person, towing an empty plastic bubble across the Pacific looked completely useless. In reality, a black cloth inside absorbed sunlight, evaporating poured seawater and condensing pure fresh drinking water down the sides. Solar stills kept stranded pilots alive for weeks in the middle of the salty ocean.",
+  "theme": "Naval Aviation & Sea Rescue"
+ },
+ {
+  "part": 130,
+  "title": "Using Steel Helmets as Field Shovels",
+  "idea": "In WWII, pinned-down riflemen who lost their entrenching tools grabbed the rims of their steel helmets and clawed frantically at the dirt. To a civilian, digging a trench with your own hat looked like pure panic. In reality, thick manganese steel cut through roots and packed soil fast enough to scoop out a life-saving chest-deep pit in minutes. Dented, scratched helmets saved thousands of men caught in sudden open-field artillery barrages.",
+  "theme": "Battlefield Improvisation"
+ },
+ {
+  "part": 131,
+  "title": "Shutting Off Submarine Ventilation Fans in Deep Water",
+  "idea": "In WWII, submarine crews sweating in hundred-degree engine rooms switched off all air conditioning and circulation fans during enemy patrols. To a normal person, turning off fresh air inside a sealed steel tube underwater sounds like self-inflicted torture. In reality, humming electric fan motors vibrated straight through the steel hull into the ocean water. Running in silent mode made the submarine vanish from sensitive enemy hydrophones listening miles away.",
+  "theme": "Submarine Warfare"
+ },
+ {
+  "part": 132,
+  "title": "Taping Black Cardboard Over Bomber Windows",
+  "idea": "In WWII, night bomber navigators taped heavy black blackout curtains tightly around their tiny cockpit desks. To a civilian, blocking out windows inside an airplane flying over enemy territory looked bizarre. In reality, even a tiny map-reading flashlight bulb glowing inside a glass nose could be spotted by night fighters miles away. Blackout hoods let navigators calculate courses under bright desk lamps without leaking a single photon into the night sky.",
+  "theme": "Bomber Crew Craft"
+ },
+ {
+  "part": 133,
+  "title": "Walking Backward Through Snowdrifts",
+  "idea": "In WWII, winter reconnaissance scouts occasionally walked backward for fifty yards across open snowy clearings before stepping onto rocky ground. To a normal person, moonwalking through deep snow in a war zone looked completely crazy. In reality, enemy trackers following boot prints assumed the patrol had walked in the exact opposite direction. Reverse footprints sent pursuing ski troops chasing ghosts miles away from the scouts' real hiding spot.",
+  "theme": "Reconnaissance & Scouts"
+ },
+ {
+  "part": 134,
+  "title": "Building Log Roofs Covered in Three Feet of Dirt",
+  "idea": "In WWII, troops fortified timber-roofed bunkers by piling three thick layers of alternating logs and loose earth on top. To a civilian, burying a wooden cabin under tons of dirt looked like trying to crush the roof before the enemy did. In reality, incoming artillery shells detonated on the top layer while the middle dirt cushion absorbed the shockwave. Layered log-and-earth roofs withstood direct mortar hits that shattered thin concrete slabs.",
+  "theme": "Fortifications & Bunkers"
+ },
+ {
+  "part": 135,
+  "title": "Greasing Railroad Tracks on Steep Hills",
+  "idea": "In WWII, resistance fighters crept out at night and smeared thick axle grease and soft soap across steel railway rails at the bottom of steep grades. To a normal person, greasing train tracks looked like a harmless schoolboy prank. In reality, heavy troop trains lost all wheel traction halfway up the slope and stalled helplessly in narrow valleys. Guerrillas ambushed immobilized supply trains without needing a single stick of dynamite.",
+  "theme": "Partisan & Guerrilla Tactics"
+ },
+ {
+  "part": 136,
+  "title": "Marking Cleared Minefield Lanes with White Tape",
+  "idea": "In WWII, combat engineers unrolled bright white cloth tape along the edges of narrow paths they had just cleared through minefields. To a civilian, laying bright white ribbons across a battlefield looked like inviting enemy artillery to shoot at the path. In reality, stepping even six inches outside the cleared lane meant instant death on an undetected landmine. Crisp white tape allowed hundreds of infantrymen to sprint safely through deadly fields in total darkness.",
+  "theme": "Mine Warfare & Demolitions"
+ },
+ {
+  "part": 137,
+  "title": "Folding Fighter Plane Wings Straight Upward",
+  "idea": "In WWII, naval fighters aboard aircraft carriers had heavy steel hinges built right into the middle of their wings so they folded up like giant praying mantises. To a normal person, cutting a hinge into a warplane's wing looked like a terrifying structural weak point. In reality, carrier hangars were cramped floating garages where full-span planes couldn't fit side by side. Folding wings allowed carriers to pack twice as many fighters below deck for massive Pacific strikes.",
+  "theme": "Carrier Flight-Deck Craft"
+ },
+ {
+  "part": 138,
+  "title": "Floating Tanks Across Rivers Inside Canvas Skirts",
+  "idea": "In WWII, Allied engineers wrapped waterproof canvas walls held up by rubber tubes completely around thirty-ton Sherman tanks. To a civilian, dressing a heavy steel tank in a giant canvas bathtub looked completely ridiculous. In reality, the tall waterproof screen displaced enough water to make the tank float like a boat while propellers drove it forward. Swimming tanks rolled straight out of rivers onto enemy beaches where defenders thought armor could never cross.",
+  "theme": "River Crossings & Bridges"
+ },
+ {
+  "part": 139,
+  "title": "Aiming Artillery Shells at High Angles Over Mountains",
+  "idea": "In WWII, howitzer crews cranked their gun barrels almost straight up toward the clouds instead of pointing them toward the enemy. To a normal person, firing heavy artillery into the upper atmosphere looked like shooting at airplanes with cannonballs. In reality, flat-trajectory shells slammed harmlessly into the front slopes of steep mountain ridges. High-angle fire lobbed shells straight over peaks, dropping explosives directly onto enemy bunkers hiding on the back side.",
+  "theme": "Field Artillery & Mortars"
+ },
+ {
+  "part": 140,
+  "title": "Wrapping Truck Batteries in Heavy Wool Blankets",
+  "idea": "In WWII, winter transport drivers tucked thick army blankets tightly around the lead-acid batteries under their truck hoods. To a civilian, bundling up an engine battery like a sleeping baby looked absurd. In reality, extreme sub-zero cold slowed chemical reactions inside batteries until they lost eighty percent of their cranking power. Insulating the battery kept enough electrical punch alive to turn over frozen engines at dawn.",
+  "theme": "Cold-Weather Logistics"
+ },
+ {
+  "part": 141,
+  "title": "Digging Narrow Pit Traps Beneath Tank Treads",
+  "idea": "In WWII, defenders dug deep, narrow trenches just wide enough to swallow one tank track and covered them with thin branches and dirt. To a normal person, digging a ditch that only caught one side of a vehicle looked incomplete. In reality, when one track dropped into the pit, the tank tilted violently sideways and bellied out on solid earth. With its tracks spinning helplessly in midair, an armored monster became an immobile pillbox for tank hunters.",
+  "theme": "Tank Hunters & Weapons"
+ },
+ {
+  "part": 142,
+  "title": "Painting Faces Black and Green with Burnt Cork and Moss",
+  "idea": "In WWII, coastal raiders emerging from the surf smeared wet seaweed and dark harbor mud over their faces before crossing beaches. To a civilian, rubbing slimy kelp on your cheeks looked disgusting and pointless. In reality, seawater washed off standard face paint within minutes of swimming ashore. Natural seaweed and wet mud matched the exact texture and color of rocky coastlines under coastal searchlights.",
+  "theme": "Naval Raiders & Frogmen"
+ },
+ {
+  "part": 143,
+  "title": "Spraying Water on Dusty Dirt Runways Before Takeoff",
+  "idea": "In WWII, ground crews drove water tanker trucks up and down unpaved desert airfields soaking the dirt before bombers launched. To a normal person, turning a dry runway into mud right before takeoff looked completely backward. In reality, spinning propellers kicked up towering clouds of abrasive dust that blinded following pilots and ruined engine cylinders. Dampening the topsoil kept dust clouds grounded and hid massive bomber launches from distant enemy observers.",
+  "theme": "Airfield Construction"
+ },
+ {
+  "part": 144,
+  "title": "Tying Spare Bootlaces Around Rifle Slings",
+  "idea": "In WWII, jungle infantrymen tied extra leather bootlaces onto their rifle swivels and backpack straps before every patrol. To a civilian, decorating weapons with spare shoelaces looked like messy personal flair. In reality, tropical rot and razor-sharp bamboo snapped leather straps and shoelaces constantly in humid swamps. Having pre-cut cords within reach let soldiers lash splints, repair gear, or tie prisoners without digging through packs.",
+  "theme": "Jungle Navigation"
+ },
+ {
+  "part": 145,
+  "title": "Playing Loudspeakers with Recorded Tank Engines at Night",
+  "idea": "In WWII, specialized sound trucks parked behind hills and blasted amplified recordings of clanking tank treads and revving engines all night long. To a normal person, playing sound effects in an empty forest looked like a Hollywood movie set. In reality, enemy listeners across the river became convinced an entire armored division was massing for a dawn attack. Fake engine noise pinned down thousands of enemy troops miles away from where the real assault actually struck.",
+  "theme": "Psychological Operations"
+ },
+ {
+  "part": 146,
+  "title": "Dropping Dye Bombs on Submerged Submarines",
+  "idea": "In WWII, anti-submarine patrol planes dropped fragile glass canisters filled with bright fluorescent dye whenever they spotted a periscope wake. To a civilian, throwing paint bombs into the ocean instead of explosives looked completely harmless. In reality, a submarine vanishing beneath dark waves was nearly impossible for circling planes and destroyers to track visually. The glowing dye patch marked the U-boat's exact dive point so escort warships could pinpoint it with depth charges.",
+  "theme": "Convoy Escorts & U-Boat Hunters"
+ },
+ {
+  "part": 147,
+  "title": "Resting Rifle Barrels on Soft Hats Instead of Rocks",
+  "idea": "In WWII, sharpshooters folded their soft wool caps or rolled-up jackets under their rifle barrels before taking long-range shots. To a normal person, resting a gun on a floppy hat instead of a solid rock or log looked unsteady. In reality, firing a rifle resting directly on hard stone or timber caused the barrel to bounce upward violently on recoil. A soft cloth pad absorbed barrel vibration evenly, keeping long-distance shots dead on target.",
+  "theme": "Infantry Scouts & Snipers"
+ },
+ {
+  "part": 148,
+  "title": "Using Winch Cables to Pull Stuck Trucks Sideways",
+  "idea": "In WWII, recovery mechanics anchored steel winch cables to roadside trees at sharp ninety-degree angles to pull mired trucks sideways out of mud ruts. To a civilian, dragging a heavy truck sideways across dirt looked like a guaranteed way to flip it over. In reality, pulling straight forward only wedged the axles deeper into hardened mud ridges. Sliding the wheels sideways lifted the tires cleanly out of deep ruts onto firm ground in seconds.",
+  "theme": "Vehicle Recovery & Mechanics"
+ },
+ {
+  "part": 149,
+  "title": "Dropping Tin Foil Chaff in Timed Intervals",
+  "idea": "In WWII, dedicated bomber crewmen sat beside chutes with stopwatches, pushing bundles of aluminum strips out every thirty seconds by hand. To a normal person, timing trash drops with a stopwatch looked absurdly obsessive. In reality, irregular gaps let enemy radar operators distinguish real metal bombers from drifting foil clouds. Steady, rhythmic drops created a continuous phantom radar highway that masked the entire bomber stream.",
+  "theme": "Bomber Navigation & Night Fighters"
+ },
+ {
+  "part": 150,
+  "title": "Storing Dry Matches Inside Sealed Glass Bottles",
+  "idea": "In WWII, infantrymen packed wooden strike-anywhere matches inside empty medicine bottles alongside a piece of sandpaper glued inside the cap. To a civilian, bottling up matches like pills looked overly fussy. In reality, wet cardboard matchboxes turned into useless soggy mush after one afternoon in a rainy trench. A sealed glass vial guaranteed dry fire-starting gear even after swimming across icy rivers.",
+  "theme": "Frontline Logistics & Kitchens"
+ },
+ {
+  "part": 151,
+  "title": "Painting White Crosses on Tank Roofs",
+  "idea": "In WWII, tank crews painted giant white stars or crosses directly across the flat top roofs of their turrets. To a normal person, painting a massive target on top of an armored vehicle looked like inviting enemy bombers to strike. In reality, fast-flying friendly fighter-bombers couldn't tell Allied tanks from German tanks from five thousand feet up. Large roof markings saved entire armored columns from devastating friendly-fire airstrikes.",
+  "theme": "Armor"
+ },
+ {
+  "part": 152,
+  "title": "Digging Trenches with Jagged Zigzag Corners",
+  "idea": "In WWII, soldiers dug defensive trenches in sharp sawtooth zigzags instead of straight, easy-to-dig lines. To a civilian, digging twice as much dirt just to cover the same distance looked exhausting and pointless. In reality, if enemy raiders jumped into one section of a zigzag trench, they couldn't fire down the entire length. Every corner acted as an armored shield that isolated attackers and contained artillery blasts.",
+  "theme": "Infantry Fieldcraft"
+ },
+ {
+  "part": 153,
+  "title": "Wearing Burlap Veils Over Sniper Helmets",
+  "idea": "In WWII, sharpshooters draped ragged strips of painted burlap netting over their round steel helmets, letting fringes hang over their faces. To a normal person, looking through hanging rags while aiming a precision rifle seemed distracting and clumsy. In reality, the round dome of a human head and helmet is one of the most recognizable shapes in nature. Draping burlap erased the human silhouette completely, turning a soldier's head into a pile of forest leaves.",
+  "theme": "Snipers & Optical Illusions"
+ },
+ {
+  "part": 154,
+  "title": "Broadcasting Fake Weather Reports in Code",
+  "idea": "In WWII, Allied radio stations broadcast detailed local weather forecasts for enemy cities while banning weather reports for their own towns. To a civilian, helping enemy pilots check the weather forecast looked completely backwards. In reality, weather moves from west to east across Europe—knowing British weather told German bombers exactly when to attack London. Silence on Allied weather starved enemy raiders of vital flight data while Allied forecasters tracked storms freely.",
+  "theme": "Aviation & Radio Deception"
+ },
+ {
+  "part": 155,
+  "title": "Leaving Fake Secret Plans on a Dead Body",
+  "idea": "In WWII, British intelligence dressed a deceased civilian in a Royal Marine uniform and chained a briefcase of fake invasion plans to his wrist before floating him ashore in Spain. To a normal person, staging an elaborate fake drowning looked like a bizarre detective novel plot. In reality, Spanish officials handed the briefcase straight to German spies, convincing Hitler the Allies would invade Greece instead of Sicily. Operation Mincemeat fooled enemy high command into pulling entire panzer divisions away from the real landing beaches.",
+  "theme": "Logistics & Psychological Tricks"
+ },
+ {
+  "part": 156,
+  "title": "Drinking Rainwater Caught in Banana Leaves",
+  "idea": "In WWII, jungle patrols sliced broad green banana leaves and tied them into funnel shapes beneath dripping tree limbs during tropical downpours. To a civilian, making leaf cups when muddy streams flowed ten feet away looked overly picky. In reality, jungle rivers teemed with deadly dysentery parasites that crippled entire platoons within forty-eight hours. Catching fresh rainwater straight from clean leaves gave troops pure drinking water without lighting fires to boil it.",
+  "theme": "Jungle Survival"
+ },
+ {
+  "part": 157,
+  "title": "Packing Wet Sandbags Around Unexploded Bombs",
+  "idea": "In WWII, bomb disposal squads built tall chimneys of wet sandbags around unexploded aerial bombs before defusing them. To a normal person, stacking dirt bags around a thousand-pound bomb looked like trying to stop a volcano with pillows. In reality, if the bomb detonated during removal, the sandbag funnel directed the blast straight upward into the sky. Channeling the explosion vertically saved surrounding city blocks and hospitals from sideways shockwaves.",
+  "theme": "Artillery & Engineering"
+ },
+ {
+  "part": 158,
+  "title": "Hiding Wire Saws Inside Shoelaces",
+  "idea": "In WWII, Allied airmen laced their boots with special braided cotton cords that concealed a razor-sharp steel wire saw down the core. To a prison guard checking a captured pilot's boots, they looked like ordinary worn-out shoelaces. In reality, looping that hidden steel wire between two sticks let prisoners saw quietly through iron window bars in twenty minutes. Men walked out of high-security fortresses using tools hidden in plain sight on their shoes.",
+  "theme": "Espionage & Escape"
+ },
+ {
+  "part": 159,
+  "title": "Painting False Hull Lengths on Warships",
+  "idea": "In WWII, naval camouflage painters painted dark gray sections at the bow and stern of cruisers to blend into the ocean horizon. To a civilian, painting the ends of a giant battleship invisible looked pointless when the middle was still clearly visible. In reality, U-boat rangefinders relied on knowing a ship's exact length to calculate how far away it was. Shrinking a ship's apparent length tricked submarines into misjudging distance and missing their torpedo shots completely.",
+  "theme": "Naval & Submarines"
+ },
+ {
+  "part": 160,
+  "title": "Using Navajo Code Talkers on Open Radios",
+  "idea": "In WWII, US Marines broadcast urgent battle orders in plain, unencrypted voice over open radio channels using native Navajo speakers. To a normal person, speaking openly on frequencies enemy interceptors monitored twenty-four hours a day sounded reckless. In reality, Navajo had no written alphabet and used custom nature metaphors—like calling dive bombers \"chicken hawks\"—that baffled Japanese cryptographers. Messages that took coding machines hours to encrypt were transmitted and decoded in twenty seconds without ever being cracked.",
+  "theme": "Communications & Medical"
+ },
+ {
+  "part": 161,
+  "title": "Wearing Reversible Civilian Coats Over Uniforms",
+  "idea": "In WWII, undercover agents parachuting into occupied cities wore heavy wool overcoats tailored to flip completely inside out in ten seconds. To a civilian, a double-sided coat looked like a clever fashion gimmick. In reality, one side resembled a dark workman's jacket while the reverse looked like a wealthy businessman's tweed coat. Flipping the coat in an alley transformed a suspect's entire appearance right past pursuing secret police.",
+  "theme": "Special Operations"
+ },
+ {
+  "part": 162,
+  "title": "Dropping Dummy Paratroopers Packed with Firecrackers",
+  "idea": "In WWII, Allied planes dropped hundreds of three-foot burlap dolls wired with firecrackers and recorded rifle-fire sounds over northern France on D-Day. To a normal person, raining exploding scarecrows out of bombers looked like a bizarre carnival stunt. In reality, those \"Ruperts\" popped and crackled in the dark, convincing German commanders that massive airborne divisions were landing miles away. Enemy reinforcements rushed off to fight burlap dummies while real paratroopers captured key bridges unopposed.",
+  "theme": "Airborne Operations"
+ },
+ {
+  "part": 163,
+  "title": "Burying Fuel Cans in Cool Desert Sand",
+  "idea": "In WWII, desert patrol crews dug deep pits at dusk and buried their reserve gasoline cans two feet beneath the sand. To a civilian, hiding your own fuel supply underground in a featureless desert looked like a great way to lose it forever. In reality, scorching hundred-twenty-degree daytime sun expanded fuel inside metal cans until the seams burst open. Sand stayed cool just inches below the surface, keeping precious gasoline intact for long-range raids.",
+  "theme": "Desert Warfare"
+ },
+ {
+  "part": 164,
+  "title": "Broadcasting Fake Troop Movements on Phony Radio Nets",
+  "idea": "In WWII, a small team of Allied radio operators sat in English tents sending thousands of fake headquarters messages back and forth all day. To a normal person, typing endless orders for imaginary armies looked like busywork. In reality, German listening posts tracked radio traffic volume to locate where massive invasions were gathering. Fake radio chatter convinced enemy spies that General Patton was leading a phantom army ready to strike Calais instead of Normandy.",
+  "theme": "Psychological Warfare"
+ },
+ {
+  "part": 165,
+  "title": "Crawling on Elbows and Knees Through Tall Grass",
+  "idea": "In WWII, night scouts crossed open meadows by slowly creeping forward with their chests pressed flat against the dirt instead of crouching low. To a civilian, belly-crawling for half a mile seemed needlessly slow when crouching let you move ten times faster. In reality, anyone crouching stood silhouetted against the faint night sky, making an easy target for sentries. Staying flat on the ground merged a soldier's outline into the dark earth, rendering them completely invisible from ten paces.",
+  "theme": "Night Operations & Stealth"
+ },
+ {
+  "part": 166,
+  "title": "Melting Snow in Canteens Tucked Inside Shirts",
+  "idea": "In WWII, winter troops packed fresh snow into metal canteens and tucked the freezing bottles right inside their wool undershirts against their chests. To a normal person, putting ice cubes against bare skin in freezing weather sounds like asking for hypothermia. In reality, eating raw snow lowered core body temperature dangerously and blistered dry lips. Using body heat melted snow safely into liquid water without lighting smoke-producing fires near enemy lines.",
+  "theme": "Winter & Arctic Warfare"
+ },
+ {
+  "part": 167,
+  "title": "Towing Submarines Behind Merchant Ships Underwater",
+  "idea": "In WWII, Allied convoy escorts towed submerged decoy targets beneath the waves behind merchant freighters. To a civilian, dragging heavy steel sleds underwater burned extra fuel for no obvious reason. In reality, acoustic torpedoes homed in on the loudest underwater propeller noise they could detect. Towed noisemakers rattled louder than the ship's engines, luring deadly homing torpedoes safely harmlessly behind the stern.",
+  "theme": "Maritime & Convoy Craft"
+ },
+ {
+  "part": 168,
+  "title": "Tossing Wooden Blocks Through Windows Before Entering",
+  "idea": "In WWII, house-clearing squads tossed heavy chunks of brick or wood through glass windows before storming a doorway. To a normal person, breaking glass loudly announced their arrival to every enemy hiding inside. In reality, nervous defenders mistook the thud of a heavy block hitting floorboards for a live hand grenade. As enemy troops dove for cover away from the fake grenade, infantry burst through the door unopposed.",
+  "theme": "Urban & Ruin Combat"
+ },
+ {
+  "part": 169,
+  "title": "Painting Bright Orange Panels on Wing Tops",
+  "idea": "In WWII, liaison planes flying over dense jungles had huge, bright fluorescent orange squares painted across their upper wings. To a civilian, putting neon safety paint on a military aircraft looked like begging enemy fighters to shoot you down. In reality, small spotter planes crashed frequently in impenetrable rainforest canopies where searchers couldn't see green wings. Bright orange panels stood out against emerald treetops, guiding rescue helicopters straight to downed pilots.",
+  "theme": "Aviation Engineering"
+ },
+ {
+  "part": 170,
+  "title": "Boiling Pine Needles for Emergency Vitamin C",
+  "idea": "In WWII, isolated troops cut off from fresh fruit supplies brewed strong, bitter tea out of chopped evergreen pine needles. To a normal person, drinking boiled tree needles looked like desperate wilderness survival theatre. In reality, fresh pine needles contain four times more vitamin C per ounce than fresh orange juice. A daily cup of pine tea prevented bleeding gums and scurvy during months-long winter sieges.",
+  "theme": "Field Medicine & Rations"
+ },
+ {
+  "part": 171,
+  "title": "Wrapping Grenades in Rubber Bands",
+  "idea": "In WWII, Marines fighting on steep coral ridges wrapped thick strips of inner-tube rubber tightly around their hand grenades. To a civilian, putting rubber bands on an explosive looked like nervous fidgeting. In reality, grenades thrown uphill often bounced off jagged limestone rocks and rolled straight back down into the thrower's own trench. Grippy rubber bands stopped grenades dead where they landed on steep, rocky slopes.",
+  "theme": "Pacific Island Assaults"
+ },
+ {
+  "part": 172,
+  "title": "Hiding Radio Antennas Inside Rain Gutters",
+  "idea": "In WWII, underground radio operators wired their clandestine transmitters directly to the metal rain gutters running down apartment buildings. To German patrol trucks scanning rooftops for illegal radio aerials, the buildings looked completely normal. In reality, continuous copper downspouts acted as massive, high-gain antennas capable of reaching London across the sea. Resistance cells transmitted nightly reports while enemy antenna hunters stared right past ordinary plumbing.",
+  "theme": "Resistance & Sabotage"
+ },
+ {
+  "part": 173,
+  "title": "Using Engine Cranks to Start Cold Tanks",
+  "idea": "In WWII, tank crews carried massive five-foot iron crank handles and inserted them straight into holes in the rear armor plate. To a normal person, trying to hand-crank a giant twelve-cylinder tank engine like a Model T Ford looked impossible. In reality, spinning an inertia flywheel by hand built up enough rotational momentum to engage the clutch and roar the engine to life. Even with completely dead batteries, crews could start a thirty-ton tank in the middle of nowhere with pure muscle.",
+  "theme": "Armored Recovery"
+ },
+ {
+  "part": 174,
+  "title": "Sending Morse Code by Flashing Aldis Lamps",
+  "idea": "In WWII, sailors standing on darkened warship bridges aimed narrow-beamed trigger spotlights at neighboring ships and flickered shutters rapidly. To a civilian, blinking a spotlight in the middle of U-boat-infested waters looked dangerously visible. In reality, radio broadcasts could be intercepted and triangulated by enemy submarines hundreds of miles away. Directional signal lamps sent silent, unjammable messages strictly line-of-sight between convoy ships without leaking a single radio wave.",
+  "theme": "Signal Corps & Radar"
+ },
+ {
+  "part": 175,
+  "title": "Building Fake Wooden Trapdoors Under Bunk Beds",
+  "idea": "In WWII, prisoners digging escape tunnels lined the hidden trapdoor frames with real dirt mixed with glue so it matched the surrounding floor seamlessly. To a guard tapping floorboards with a metal rod, the floor sounded and looked completely solid. In reality, prisoners suspended heavy boxes of dirt directly beneath the lid to deaden any hollow echo. Guards walked over active escape tunnels every morning for months without ever hearing a hollow knock.",
+  "theme": "POW Survival"
+ },
+ {
+  "part": 176,
+  "title": "Tying Short Ropes Between Ski Poles and Wrists",
+  "idea": "In WWII, alpine ski troops removed the leather wrist straps from their ski poles before descending steep, wooded mountain slopes. To a normal person, taking safety straps off your poles looked like a surefire way to lose your gear in a crash. In reality, if a pole snagged a hidden tree root at thirty miles an hour, a wrist strap yanked the soldier's shoulder straight out of its socket. Loose grips let troopers drop a snagged pole instantly and keep skiing into combat uninjured.",
+  "theme": "Mountain & Alpine Warfare"
+ },
+ {
+  "part": 177,
+  "title": "Firing Anti-Aircraft Guns Horizontally at Tanks",
+  "idea": "In WWII, desperate gunners cranked high-altitude anti-aircraft cannons completely flat to aim straight down dusty roads at approaching tanks. To a civilian, using an airplane gun against ground armor looked like a panicked last resort. In reality, shells designed to reach bombers five miles up traveled at blistering muzzle velocities. The German 88mm flak gun punched clean through heavy tank armor from over a mile away, becoming the most feared anti-tank weapon of the war.",
+  "theme": "Anti-Tank Weaponry"
+ },
+ {
+  "part": 178,
+  "title": "Painting Fake Windows on Aircraft Factories",
+  "idea": "In WWII, Hollywood set designers draped massive painted canvas roofs over entire California airplane factories complete with fake suburban houses, trees, and parked cars. To a reconnaissance plane flying overhead, the sprawling war plant looked like a peaceful residential neighborhood. In reality, workers even walked across fake rooftop lawns on scheduled shifts to simulate neighborhood foot traffic. Thousands of bombers were built directly beneath a fake town hidden in plain sight.",
+  "theme": "Camouflage & Decoys"
+ },
+ {
+  "part": 179,
+  "title": "Carrying Shark Repellent Cakes in Flight Suits",
+  "idea": "In WWII, Navy pilots flying over the South Pacific carried small black wax blocks clipped to their life vests. To a normal person, carrying a bar of black soap into aerial combat looked bizarre. In reality, dissolving the block in seawater released copper acetate mixed with dark black squid-ink dye. The chemical irritated shark senses while the dark cloud hid stranded airmen from predators until rescue planes arrived.",
+  "theme": "Naval Aviation & Sea Rescue"
+ },
+ {
+  "part": 180,
+  "title": "Using Empty Brass Shell Casings as Tent Pegs",
+  "idea": "In WWII, artillery crews hammered spent heavy brass shell casings deep into rocky ground around their bivouacs. To a civilian, pounding empty ammunition brass into dirt looked like messy cleanup. In reality, wooden tent stakes snapped instantly on frozen or stony soil. Heavy brass shells anchored shelter halves securely through howling gales without bending.",
+  "theme": "Battlefield Improvisation"
+ },
+ {
+  "part": 181,
+  "title": "Wearing Soft Felt Slippers Inside Submarines",
+  "idea": "In WWII, submarine crews traded their heavy leather boots for soft felt slippers the moment they dived into enemy waters. To a normal person, walking around a warship in bedroom slippers looked ridiculously casual. In reality, a single dropped wrench or heavy boot heel clanging on steel deck plates echoed through ocean water for miles. Silent footwear prevented accidental noises from giving away the submarine's exact location to enemy hydrophones.",
+  "theme": "Submarine Warfare"
+ },
+ {
+  "part": 182,
+  "title": "Carrying Lead Pencils Instead of Fountain Pens at Altitude",
+  "idea": "In WWII, bomber navigators and radio operators were strictly forbidden from carrying fountain pens on high-altitude missions. To a civilian, banning standard ink pens aboard an airplane sounded like trivial bureaucracy. In reality, dropping air pressure at twenty-five thousand feet caused trapped air inside ink cartridges to expand violently, spraying ink everywhere and freezing solid. Simple wooden graphite pencils wrote reliably in unpressurized cabins at forty below zero.",
+  "theme": "Bomber Crew Craft"
+ },
+ {
+  "part": 183,
+  "title": "Tying Small Pebbles Inside Cloth Corners for Silent Signals",
+  "idea": "In WWII, night scouts knotted small round pebbles into the corners of dark handkerchiefs before sneaking past enemy outposts. To a normal person, tying rocks into a rag looked like a makeshift slingshot. In reality, tossing a weighted cloth against a tree trunk made a soft, natural thud to signal teammates without whistling. Unlike bare stones that clattered loudly off rocks, cloth-wrapped pebbles sounded just like falling pine cones.",
+  "theme": "Reconnaissance & Scouts"
+ },
+ {
+  "part": 184,
+  "title": "Digging Narrow Drainage Sumps at Trench Floors",
+  "idea": "In WWII, soldiers laid wooden duckboards over deep narrow channels dug down the center of their trenches. To a civilian, building a wooden boardwalk inside a mud ditch looked like unnecessary carpentry. In reality, standing in cold rainwater for days caused trench foot, rotting soldiers' skin right off their bones. Sub-floor drainage channels kept boots dry above rising groundwater during weeks of autumn storms.",
+  "theme": "Fortifications & Bunkers"
+ },
+ {
+  "part": 185,
+  "title": "Bending Road Signs in the Wrong Direction",
+  "idea": "In WWII, resistance fighters crept into rural crossroads at night and rotated wooden village signposts ninety degrees. To a normal person, twisting street signs looked like juvenile mischief. In reality, enemy armored columns racing toward the front relied heavily on local road signs in unfamiliar countryside. Turned signposts sent entire tank battalions rumbling down dead-end farm lanes straight into waiting ambushes.",
+  "theme": "Partisan & Guerrilla Tactics"
+ },
+ {
+  "part": 186,
+  "title": "Tying Tripwires Slack Instead of Tight",
+  "idea": "In WWII, combat sappers strung booby-trap wires loosely so they sagged down into the grass instead of stretching them taut. To a civilian, leaving a tripwire sloppy looked like lazy installation. In reality, a tight wire snapped immediately when hit, alerting enemy scouts—or worse, exploding if they tried to snip it with wire cutters. A slack wire caught boots silently and detonated only when pulled fully taut, fooling enemy mine-clearers completely.",
+  "theme": "Mine Warfare & Demolitions"
+ },
+ {
+  "part": 187,
+  "title": "Painting Color-Coded Jerseys on Flight Deck Crews",
+  "idea": "In WWII, aircraft carrier deck crews wore bright yellow, red, blue, and purple sweaters and cloth helmets during launch operations. To a normal person, a warship deck looked like a chaotic rugby match in bright rainbow jerseys. In reality, roaring engines made verbal orders impossible across crowded steel decks. Color-coded shirts let pilots and officers spot fuel handlers, ordnancemen, and plane directors instantly in split-second emergencies.",
+  "theme": "Carrier Flight-Deck Craft"
+ },
+ {
+  "part": 188,
+  "title": "Sinking Bridges Just Inches Below Water Level",
+  "idea": "In WWII, Soviet engineers built heavy timber bridges across wide rivers with the road deck sitting six inches beneath the water surface. To a civilian, building a bridge that stayed completely underwater looked like an engineering disaster. In reality, from enemy reconnaissance planes high above, the river looked completely empty with no bridge in sight. Tanks and trucks drove safely across the invisible submerged planks while enemy bombers searched in vain.",
+  "theme": "River Crossings & Bridges"
+ },
+ {
+  "part": 189,
+  "title": "Placing Coins on Mortar Tubes to Check Level",
+  "idea": "In WWII, mortar gunners balanced flat coins or small pebbles on top of their weapon's bubble sight during rapid night fire. To a normal person, balancing pocket change on a shaking cannon barrel looked like a bar bet. In reality, heavy recoil knocked mortar sights out of alignment after every few rounds in the dark. If the coin slid off, the gunner knew instantly that the tube had shifted and needed re-leveling before the next shot.",
+  "theme": "Field Artillery & Mortars"
+ },
+ {
+  "part": 190,
+  "title": "Draining Truck Radiators Every Single Night",
+  "idea": "In WWII, transport drivers in freezing regions opened the drain valves on their truck radiators every evening and poured the hot water into buckets beside their beds. To a civilian, emptying your cooling system every night looked like endless busywork. In reality, without antifreeze, freezing water expanded overnight and cracked cast-iron engine blocks clean in half. Refilling the radiator with warm water each morning thawed the engine and got convoys rolling immediately.",
+  "theme": "Cold-Weather Logistics"
+ },
+ {
+  "part": 191,
+  "title": "Throwing Smoke Grenades onto Tank Periscopes",
+  "idea": "In WWII, infantrymen trapped near enemy tanks hurled harmless white smoke grenades directly onto the tank's front hull instead of explosives. To a normal person, tossing smoke at a forty-ton war machine looked completely futile. In reality, thick chemical smoke engulfed the tank's narrow vision slits, blinding the driver and gunner completely. A blinded tank crew panicked and buttoned up, allowing tank hunters to sprint right up and attach magnetic charges safely.",
+  "theme": "Tank Hunters & Weapons"
+ },
+ {
+  "part": 192,
+  "title": "Breathing Through Reed Tubes Under Shallow Water",
+  "idea": "In WWII, river scouts slipped beneath murky reed beds with hollow bamboo stalks held tightly between their teeth. To an enemy patrol scanning the riverbank, the water looked completely undisturbed. In reality, breathing silently through natural reeds let scouts hide underwater for hours just feet away from enemy sentries. Once the patrol passed, raiders surfaced cleanly to map river crossings and bridge defenses.",
+  "theme": "Naval Raiders & Frogmen"
+ },
+ {
+  "part": 193,
+  "title": "Parking Bombers Nose-to-Tail in Zigzag Revetments",
+  "idea": "In WWII, airfield engineers bulldozed U-shaped dirt walls around individual parked planes instead of lining them up neatly on tarmacs. To a civilian, scattering airplanes inside muddy horseshoe berms looked disorganized and inefficient. In reality, a single strafing fighter could wipe out twenty parked planes in one pass if they sat in a neat row. Earthen revetments contained bomb shrapnel to a single bay, protecting the rest of the squadron from chain-reaction explosions.",
+  "theme": "Airfield Construction"
+ },
+ {
+  "part": 194,
+  "title": "Tying Bright Ribbons to Stretcher Bearers' Paths",
+  "idea": "In WWII, combat medics advancing through dense jungle tied bright strips of white bandage gauze to low bushes every thirty paces. To a normal person, wasting sterile medical gauze on tree branches looked careless. In reality, wounded soldiers carried back toward aid stations easily got lost in identical-looking bamboo thickets. Gauze markers created a clear breadcrumb trail that led stretcher teams straight back to safety in pouring rain.",
+  "theme": "Jungle Navigation"
+ },
+ {
+  "part": 195,
+  "title": "Dropping Empty Beer Bottles with Whistles Attached",
+  "idea": "In WWII, Allied fighter pilots dropped empty glass beer bottles fitted with small razor blades or whistles out of their cockpits over enemy trenches. To a civilian, throwing litter out of a warplane looked like a petty insult. In reality, air rushing past the bottle neck produced an ear-splitting shriek identical to a falling five-hundred-pound bomb. Enemy soldiers dove into mud bunkers in sheer terror all night long without a single real bomb ever exploding.",
+  "theme": "Psychological Operations"
+ },
+ {
+  "part": 196,
+  "title": "Trawling Steel Chains Behind Minesweepers",
+  "idea": "In WWII, wooden minesweeping ships towed heavy serrated steel cables rigged with underwater kites far behind their sterns. To a normal person, dragging cables through empty ocean water looked like deep-sea fishing. In reality, the underwater kites pulled the steel wire wide to snag the mooring cables of anchored naval mines. Saw-toothed cutters sliced the cables cleanly, popping deadly mines to the surface where gunners blew them up safely.",
+  "theme": "Convoy Escorts & U-Boat Hunters"
+ },
+ {
+  "part": 197,
+  "title": "Smearing Wet Mud Over Shiny Belt Buckles",
+  "idea": "In WWII, frontline scouts rubbed wet dirt and charcoal across brass belt buckles, watch crystals, and metal canteen caps before every patrol. To a civilian, dirtying small uniform hardware looked overly obsessive. In reality, a single glint of afternoon sun bouncing off a thumbnail-sized piece of polished brass could be spotted a mile away. Dulling every shiny surface kept entire reconnaissance squads invisible on open hillsides.",
+  "theme": "Infantry Scouts & Snipers"
+ },
+ {
+  "part": 198,
+  "title": "Using Tree Trunks as Lever Jacks for Bogged Trucks",
+  "idea": "In WWII, stranded truck crews wedged a long felled sapling over a boulder and shoved the tip beneath a sunken axle. To a normal person, trying to lift a five-ton military truck with a wooden pole looked impossible. In reality, six men hanging their weight on the long end of a twenty-foot lever generated thousands of pounds of upward lift. Simple lever physics raised mired wheels high enough to slide wooden planks underneath in minutes.",
+  "theme": "Vehicle Recovery & Mechanics"
+ },
+ {
+  "part": 199,
+  "title": "Flying Through Cloud Layers to Shake Off Night Fighters",
+  "idea": "In WWII, bomber pilots hunted by night fighters deliberately steered straight into turbulent storm clouds instead of flying in clear starlight. To a civilian, flying a heavy bomber into rough weather over enemy territory sounded terrifying. In reality, dense water droplets inside thick clouds scattered early airborne radar waves and hid glowing engine exhausts. Storm clouds acted as an instant invisibility cloak that broke enemy radar locks in seconds.",
+  "theme": "Bomber Navigation & Night Fighters"
+ },
+ {
+  "part": 200,
+  "title": "Heating Canned Rations in Boiling Radiator Water",
+  "idea": "In WWII, motorized infantrymen wired unopened tins of beans and stew onto the top hoses of hot truck radiators before driving to the front. To a normal person, decorating an engine bay with tin cans looked bizarre. In reality, circulating coolant kept the cans at a steady simmering temperature without ever scorching the food inside. When the convoy halted, troops popped open steaming hot meals in seconds without lighting a single match.",
+  "theme": "Frontline Logistics & Kitchens"
+ }
+]
