@@ -127,7 +127,7 @@ If `brand/` is empty, build it before the first short. This is what makes the ch
 
 ### Step 3 - Voice and word timings
 
-- Pick the voice from `voice_order`:
+- Use the voice named in `brand/STYLE.md`, so the channel always sounds the same. Only if none is named, pick from `voice_order` and write it there:
   - **Higgsfield** (if its tools are connected): `balance`, `list_voices`, `estimate_audio_cost`, then `generate_audio` only within budget.
   - **ElevenLabs** (user's key in env): a natural storyteller voice.
   - **Google AI Studio TTS** (free tier, user's key in env).
