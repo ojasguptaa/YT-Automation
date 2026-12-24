@@ -1,0 +1,1 @@
+`ideas.json` is what the factory reads: one entry per idea with `episode` (1-500), `part` (1-5), `title`, `theme` and `script`. After changing it, run `python scripts/factory.py import`. Ideas already started are not changed.

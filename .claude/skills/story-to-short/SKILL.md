@@ -1,6 +1,6 @@
 ---
 name: story-to-short
-description: Turn one story or topic into a finished, upload-ready vertical animated Short (1080x1920, 30 fps, 45-60 s) end to end - research and fact check, script, voice, word timings, shot sheet, 2D-card characters lit inside a coded 3D world (three.js + Remotion by default, Blender or 8-bit optional), acting, camera, sound, captions, measured QA, then title, description, hashtags and a metadata file. Also runs a batch of stories, or a 24/7 factory from a PDF of ideas with 5 shorts in parallel, and its scripts upload finished files to the user's own channel as PRIVATE, scheduled only in the ways the user turned on. Use when the user gives a story, topic or list of stories and wants shorts made, or asks to fix, check or re-render one. Never publishes, never clones another channel's characters, scripts or look.
+description: Turn one WW2 idea into a finished vertical animated Short (1080x1920, 30 fps, 45-60 s) - research and fact check, script, voice, shot sheet, 2D-card characters in a lit 3D world, sound, captions, measured checks, independent review, then title, description, hashtags and tags. Also the rulebook for the sessions scripts/factory.py starts, one stage each. Use when asked to make, fix, review or package a Short. Never uploads or publishes.
 ---
 
 # Story to Short
@@ -12,10 +12,8 @@ Nothing here promises views. The skill makes the work good and checks it; the au
 ## Entry points
 
 - `Make a short: <story or topic>` - one short, everything below.
-- `Make shorts: <list>` or `Make shorts from stories.txt` - batch mode (see Batch mode).
 - `Fix <folder>: <note>` - add the note to NOTES.md, change only what the note touches, re-run the gate.
-- `Upload <folder> privately` - run `scripts/upload_private.py` (private only; see Upload).
-- `Factory mode` - you are one of the factory's sessions, started by `scripts/factory.py` with one idea and one folder (see Factory mode).
+- `Factory mode` - `scripts/factory.py` started you for one stage of one episode (see Factory mode).
 
 ## Defaults (used without asking)
 
@@ -31,43 +29,33 @@ Nothing here promises views. The skill makes the work good and checks it; the au
 | Music | one free, licensed track, about 20 LU under the voice | config |
 | Spend | 0. Paid voice or image credits only up to `budget_per_short` in config | config |
 
-`shorts.config.json` (the user fills it once; never put passwords or API keys in it - keys live in environment variables):
-```json
-{
-  "channel_name": "",
-  "language": "en",
-  "voice_order": ["higgsfield", "elevenlabs", "google_ai_studio", "kokoro_local"],
-  "voice_id": "",
-  "budget_per_short": 0,
-  "engine": "threejs",
-  "music_folder": "music/",
-  "upload_default": "private",
-  "series": "",
-  "factory": {
-    "workers": 5,
-    "render_slots": 2,
-    "schedule_mode": "approve",
-    "publish_times": ["13:00", "17:00", "20:30"],
-    "timezone": "Asia/Kolkata",
-    "min_review_hours": 24,
-    "max_attempts": 2,
-    "session_timeout_hours": 4,
-    "max_private_uploads_per_day": 20
-  }
-}
-```
+These live in `shorts.config.json`. Passwords and API keys never go in it; keys live in environment variables.
 
 ## Hard rules
 
-1. **Never publish.** You never upload, schedule, post or comment yourself. Uploads happen only through the user's own scripts (`upload_private.py`, run by him or by `factory.py`), which upload private and schedule only as his config allows (see Upload).
+1. **Never publish.** You never upload, schedule, post or comment yourself. Uploads happen only through `scripts/factory.py`, which uploads private and schedules only as the config allows.
 2. **Our own film.** Study other channels to measure HOW they work (numbers, timing, light). Never copy their characters, scripts, shots, gags, audio, captions font, logo, or name them in our files. Every short uses our brand pack and our own story.
-3. **True means sourced.** Every claim in the narration has two independent sources in SCRIPT.md. Invented parts (names, dialogue, a rival, a joke) are listed as invented. Disputed or legendary claims are said as such in the narration ("the story goes...").
+3. **True means sourced.** Every claim in the narration has sources from two independent sites, listed in SCRIPT.md and story.json. A detail that only one good source carries may stay if the narration says whose word it is ("a 1943 Soviet manual told crews to..."). Disputed or legendary claims are said as such ("the story goes..."). Invented parts (names, dialogue, a joke) are listed as invented, and the core claim is never invented.
 4. **Look at the real file.** Never say a shot passed, looks right or is fixed unless you rendered it and inspected frames from the actual file. A passing number is not an approval.
 5. **Never satisfy a number with fake motion.** If a check fails, fix the cause (acting, light, staging), never shakes, zoom hits or noise.
-6. **No mass production.** Each short must have its own storyline. Before writing, compare a one-sentence summary with the last 10 summaries in `channel_log.md`; if it sounds the same, change the story, not the title.
+6. **No mass production.** Each short must have its own storyline. Before writing, compare a one-sentence summary with every summary in `channel_log.md`; if it sounds the same, change the story, not the title.
 7. **Spend nothing over budget.** Check credits and estimate cost before any paid generation. Over budget: use the free fallback and say so.
 8. **Reproducible.** Every frame is a function of the frame number. Seeded randomness only (`hash()`, never `Math.random()`). Renders are versioned (`v1`, `v2` ...), never overwritten.
 9. **Run nothing you downloaded** from someone else's kit, and install nothing outside well-known packages from their official registries without the user's yes.
+10. **WW2 is about real people who died.** The WW2 rules below beat every style rule.
+
+## WW2 rules
+
+- **The idea is a claim to test.** The scripts in `ideas/` were written without sources, and several are wrong. Find what really happened: who, where, which year, which army. If the claim is false or a legend, make the best true version: correct the country or war, tell it openly as a myth and what is true instead, or tell the closest documented story.
+- **Never overstate.** No "every single", "completely", "invisible" or "saved thousands" unless a source says it. Say when historians disagree about whether a trick worked.
+- **Don't reuse the ideas' template.** They all run "In WWII... To a civilian it looked like... In reality... Turns out...". Five hundred of those is exactly what YouTube calls mass-produced. Use the hook types in Step 2 and vary them.
+- **No glorifying.** Never cheer for Nazi Germany, Imperial Japan or any army's killing. No jokes about deaths, prisoners, camps, massacres or the bombing of civilians. If a story touches them, the tone is plain and respectful, or skip it.
+- **Symbols.** No swastikas, SS runes or Nazi salutes, even in the background, thumbnail or a joke. Use the plain Balkenkreuz, national roundels, uniform shapes and colours to show who is who.
+- **No blood, wounds or bodies.** Show the danger with reactions, shadows and aftermath. YouTube limits graphic violence.
+- **No how-to for weapons.** For explosives, fire bombs and poisons, say what it was and what it did. Leave out ingredients, amounts and steps.
+- **Real people** appear by name only for what sources say they did, never with invented quotes.
+- **Medicine and survival tricks** are told as history, never as advice.
+- **Get the hardware right.** Tank, plane, ship, helmet and uniform must fit the year, army and place. Check against museum or archive photos before drawing.
 
 ## When to ask (and only then)
 
@@ -86,15 +74,17 @@ brand/                      made once, reused by every short
   characters/               host + cast library, expression sheets
   world/                    prop and set functions
   lut.cube, fonts/, sfx/
-channel_log.md              one line per short: date, title, one-sentence summary
-shorts/NNN-slug/
+channel_log.md              every story so far (the factory writes it)
+shorts/NNN/                 NNN is the episode number
   SCRIPT.md                 script, word budget, sources, true vs invented
   SHEET.md                  one row per shot, keyed to words
   NOTES.md                  numbered list of every note ever given (global notes copied in)
   audio/voice.wav, words.json
   v1/ v2/ ...               renders, contact sheets, check outputs
   final.mp4, thumb.png
-  metadata.json             title, description, tags, disclosure, made_for_kids
+  story.json                summary, claims with sources, narration
+  metadata.json             title, description, hashtags, tags, YouTube settings
+  REVIEW.json               the independent review
   GATE.md                   filled gate with evidence
   REPORT.md                 what was made, what still loses, cost
 ```
@@ -114,9 +104,10 @@ If `brand/` is empty, build it before the first short. This is what makes the ch
 
 - Read the user's story. If it's only a topic, pick the strongest true story in it.
 - Strongest shape (measured on top channels): a person does something that looks foolish, everyone doubts or laughs, and real physics, maths or engineering proves them right. "What if" stories do far worse than true ones.
-- Check it hasn't been done: search YouTube titles for the core idea; if a big channel already made it, find a different angle or a different story.
-- Two independent sources per fact (prefer primary: official reports, papers, museum or agency pages). Write them in SCRIPT.md with links. Mark invented elements.
+- Search YouTube for the core idea. If a big channel already made it, find a different angle.
+- Two independent sources per fact (best first: official reports and manuals, national archives, military history offices, museums, books by historians; a blog or listicle never counts alone, and two sites that copy each other are one source). Write them in SCRIPT.md with links. Mark invented elements.
 - Write the one-sentence summary and compare it with `channel_log.md` (Hard rule 6).
+- Read `results/insights.md` if it exists. Lean towards what viewers watched, but keep testing other shapes.
 
 ### Step 2 - Script
 
@@ -129,6 +120,8 @@ If `brand/` is empty, build it before the first short. This is what makes the ch
   5. **The turn** at about two-thirds: the explanation in plain words with one everyday analogy ("You see, ..." is one way, not a must).
   6. **Payoff**: the ironic result, landing on the last word. Option: last line loops into the first.
 - No real pauses in narration; short sentences; one idea per sentence.
+- **Hook types** (put the name in story.json; never the same one three times in a row): `strange-act` ("He drilled 300 holes in his own plane"), `number` (one surprising figure), `mistake` (the order everyone hated), `object` (a thing whose use you can't guess), `person` (one named soldier's problem), `myth` (what everyone believes, and what is true), `stakes` (it fails in 40 seconds unless...).
+- The ideas run about 70 words, roughly 25-30 s. A 45-60 s Short needs about 120-165 words. Fill the extra time with who, where, the doubt and the reason it worked, all from sources, never with padding.
 - Hinglish: keep tech terms in English, verbs and glue words in Hindi ("Usne apne hi plane mein 300 holes kar diye"), Roman script, write numbers as digits.
 - Save SCRIPT.md: script, word count, target length, sources, invented list.
 
@@ -140,6 +133,7 @@ If `brand/` is empty, build it before the first short. This is what makes the ch
   - **Google AI Studio TTS** (free tier, user's key in env).
   - **Kokoro** (local, free) as the fallback.
 - Remove silences longer than 0.25 s; normalize.
+- Kokoro and Whisper run on the graphics card (CUDA). If Whisper runs out of video memory while a render is running, wait for the render slot.
 - Word timings: run Whisper (or forced alignment) on the final voice and write `words.json` (`word`, `start`, `end`). Everything downstream keys to words, so a new voice take only changes this file.
 
 ### Step 4 - One sheet
@@ -188,7 +182,10 @@ Render ONE still of the most important shot before any animation. Check it again
 
 **Speed and cost**:
 - Lock approved shots; rebuild only what a note changes ("one note = one change"). Cache built scenes.
-- Draft at half size (540x960), final at full size. Render each shot to its own file using all cores.
+- Draft at half size (540x960), final at full size. Render each shot to its own file.
+- **This PC (measured on the first Short):** 16 browser tabs used up all the memory, and 4 tabs at full size left 0.07 GB free. Use at most 2 tabs at full size and 4 for half-size drafts, one long-lived browser per shot. The limit is memory, not the graphics card.
+- **Use the RTX 4060:** open the browser with hardware WebGL (in Remotion `--gl=angle`; check that the renderer string names the RTX card, not SwiftShader or the built-in Intel/AMD graphics). Encode drafts and shots with `h264_nvenc`. Blender, if used, renders with Cycles OptiX or EEVEE on the card.
+- Keep cache and render paths short: Windows refuses paths over 260 characters.
 - Test a new character or effect on one figure before a crowd.
 - Keep files small and per shot; most of the token cost is re-reading. Before the context gets long, write a handover note in the short's folder and continue from it.
 
@@ -211,16 +208,16 @@ Every new mistake becomes a numbered rule in NOTES.md, and if it can be measured
 - Each sound effect pinned to a frame (about 3 per second at busy moments), from licensed or CC0 libraries. One music track far under the voice.
 - Captions from `words.json`, 1-3 words at a time, our font, middle-lower third, always on.
 - Grade: contrast up, saturation about x1.3, warm, shadows without blue. Apply the brand LUT; never fit a LUT to one frame.
-- Mux: `ffmpeg -i video.mp4 -i mix.wav -map 0:v:0 -map 1:a:0 -c:v libx264 -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart final.mp4`, loudness -14 LUFS.
+- Mux: `ffmpeg -i video.mp4 -i mix.wav -map 0:v:0 -map 1:a:0 -c:v libx264 -preset slow -crf 16 -pix_fmt yuv420p -c:a aac -b:a 256k -movflags +faststart final.mp4` (file size doesn't matter; YouTube compresses it again), loudness -14 LUFS.
 
 ### Step 9 - Gate
 
-Fill GATE.md with evidence (a number, a crop or a strip) in every row. One failed row = not delivered; fix or report it.
+Fill GATE.md with evidence (a number, a crop or a strip) in every row, and PASS or FAIL. One failed row = not delivered; fix it. The word FAIL anywhere in the file stops the Short.
 
 | # | Check | Evidence |
 |---|---|---|
 | 1 | Every narration fact has two sources; invented parts listed | SCRIPT.md |
-| 2 | One-sentence summary differs from the last 10 | channel_log.md |
+| 2 | One-sentence summary differs from every earlier one | channel_log.md |
 | 3 | Frame 0 mid-action, readable at phone size | frame 0 |
 | 4 | Hook line states the strange act with a number or object | script line 1 |
 | 5 | Every key action within 2 f of its word | offsets |
@@ -238,7 +235,8 @@ Fill GATE.md with evidence (a number, a crop or a strip) in every row. One faile
 | 17 | 1080x1920, 30 fps, length in range | ffprobe |
 | 18 | Ending lands on the last word (or loops) | last 2 s |
 | 19 | Nothing in it belongs to another channel | note |
-| 20 | Watched start to end at phone size | note |
+| 20 | Looked through start to end at phone size, 3 frames a second | note |
+| 21 | WW2 rules kept: symbols, blood, tone, hardware fits year and army | note |
 
 ### Step 10 - Package
 
@@ -247,23 +245,23 @@ Write `metadata.json`:
 {
   "title": "",
   "description": "",
+  "hashtags": ["#ww2", "#history", ""],
   "tags": [],
-  "hashtags": [],
   "category_id": "27",
   "made_for_kids": false,
   "contains_synthetic_media": false,
   "language": "en",
   "pinned_comment": "",
-  "sources": []
+  "title_options": []
 }
 ```
-- **Title**: 3-7 words that open a question and never answer it ("Why He Made His Plane Leak", "The Bug That Sank a Rocket"). Write 5 options, pick one, keep the rest in REPORT.md.
-- **Description**: two lines of story tease, then "Sources:" with the links from SCRIPT.md, then 3-5 hashtags. Say what was invented ("Dialogue dramatized").
-- **contains_synthetic_media**: true only if the short shows realistic people, places or events that could be mistaken for real footage, or a realistic synthetic voice of a real person. A stylized cartoon with an AI narrator is normally false. When unsure, set true and say why in REPORT.md.
-- **made_for_kids**: false unless the user says the channel is for children.
-- **Thumbnail**: export the most readable frame as `thumb.png`.
-- **Pinned comment**: one question that invites a reply, or "Which story next?" with two options for series.
-- Add the summary line to `channel_log.md`.
+- **Title**: under 50 characters if it can be, 70 at most. Name the thing people search for (Sherman, U-boat, Spitfire, D-Day) near the front and leave one question open: "Why They Covered Clean Tanks in Mud". It must be true to the film: no "you won't believe", no all capitals, no hashtags. Write 5 in different shapes, pick one, and keep the others in `title_options`.
+- **Description**: line 1 says in plain words what the Short is about, with the main search words (army, machine, place, year), because it is what search shows. Line 2 adds one detail that isn't in the film. Then "Sources:" with the links from story.json, then "Animated retelling. Dialogue is dramatized." if it is.
+- **Hashtags**: 3 to 5: `#ww2`, `#history`, then the most specific real ones (`#shermantank`, `#dday`). Never a trending tag that has nothing to do with the film.
+- **Tags**: 8 to 15 phrases someone would type, including common misspellings and other names ("panzer", "world war 2", "wwii"), under 500 characters together. They matter little; don't spend time here.
+- **contains_synthetic_media**: false for our clearly animated look with a narrator. True if anything could pass for real footage, or a real person's voice is imitated.
+- **made_for_kids**: false.
+- **Pinned comment**: one question worth answering. The YouTube API can't pin, so it is kept for the owner.
 
 ### Step 11 - Report
 
@@ -276,44 +274,50 @@ Tokens buy parallel work, not faster rendering. Use them like this, and keep eve
 - **Reviewer in parallel**: the reviewer looks at finished shots while later shots are still building.
 - **Reuse the kit**: host, cast, sets, props, lights, sound kit and LUT come from `brand/`. A short builds only what is new in its story. Add each new reusable prop back to `brand/world/`.
 - **Draft small, finish once**: half-size drafts until the gate rows that depend on the look pass, then one full-size render per shot.
-- **Render slots**: wrap every render as `python scripts/render_slot.py -- <command>` so parallel sessions share the CPU/GPU instead of fighting over it.
+- **Render slots**: wrap every render as `python scripts/render_slot.py -- <command>` so sessions take turns.
 - **Read less**: per-shot files, a short handover note, no re-reading of big files you already summarized.
 Never trade a gate row for speed. If time is short, make fewer shorts, not worse ones.
 
-## Batch mode
-
-Input: a list in the message, or `stories.txt` with one story per block separated by `---`.
-- Build the brand pack first if missing. Then make each story in turn, each in its own `shorts/NNN-slug/` folder, versioned.
-- Don't stop between stories. If a story hits a "When to ask" case, skip it, note why in `batch_report.md`, and go on.
-- If a short fails the gate after two fix rounds on the same issue, mark it FAILED with the reason and go on.
-- Rule 6 applies across the batch: no two shorts with the same storyline; vary sets, angles and hooks.
-- End with `batch_report.md`: one row per story (folder, status, title, length, failed rows, cost).
-- Suggest a calm schedule (about one short a day). A burst of near-identical uploads is what review systems flag.
-
 ## Factory mode
 
-`scripts/factory.py` runs the channel 24/7 on the user's PC. He starts it; it starts one Claude Code session per idea (5 at a time by default) with a prompt that names the idea and the folder.
-When you are such a session:
-- Ask nothing. If a "When to ask" case applies, write `SKIPPED.md` with the reason and stop.
-- Make the short exactly as above, same gate. If one issue fails two fix rounds, write FAILED at the top of GATE.md with the reason and stop.
-- Use the speed rules above (sub-agents per shot, render slots, reuse the kit).
-- Check the one-sentence summary against every line in `channel_log.md`.
-- Never upload, schedule or edit `factory_state.json`; the factory does that after your gate passes.
-- If the prompt has notes from an earlier try or from the owner, add them to NOTES.md first and continue from the files already in the folder.
+`scripts/factory.py` starts a new session for each stage of an episode. Each one reads what the last left in `shorts/NNN/`, does its own stage and stops. The factory then runs `scripts/check_short.py`; if it finds a problem, the stage runs again with that note.
 
-The factory itself (not you):
-- reads ideas from a PDF or text file into `factory_state.json`, and resumes from it after a crash, a reboot or a Claude usage limit;
-- in `approve` mode (default) waits until the user watches a passed short and runs `python scripts/factory.py approve shorts/NNN`, then uploads it private with the next free publish time;
-- in `auto` mode uploads each passed short private with a publish time at least `min_review_hours` (default 24) ahead, so he can watch it in YouTube Studio and pull it before it goes live;
-- uses at most one short per publish time (default 3 a day), and writes `factory_report.md` with what goes public next.
+- Ask nothing. Do only your stage. Never upload, and never change the queue, `scripts/` or the settings.
+- If notes from an earlier try or the owner come with the prompt, copy them into NOTES.md and act on them first.
+- Files from earlier tries are in `history/`; finished shots are in `v1/`, `v2/`... Reuse them.
+- Wrap every render: `python scripts/render_slot.py -- <command>`.
 
-## Upload (private only)
+**story** (Steps 1-2). Leaves SCRIPT.md and `story.json`:
+```json
+{
+  "verdict": "make",
+  "skip_reason": "",
+  "working_title": "",
+  "summary": "one sentence: who did what, and why it worked",
+  "topic": "tanks | aircraft | ships | submarines | infantry | spies | deception | medicine | logistics | engineering | home front",
+  "hook_type": "strange-act",
+  "changed_from_idea": "what the idea had wrong, or empty",
+  "narration": "the exact words to be spoken",
+  "claims": [
+    {"text": "", "core": true, "kind": "sourced", "sources": ["https://...", "https://..."]},
+    {"text": "", "core": false, "kind": "attributed", "said_as": "a 1943 Soviet manual told crews", "sources": ["https://..."]},
+    {"text": "", "core": false, "kind": "invented", "sources": []}
+  ]
+}
+```
+Open every link you list and check the page says what you claim. Use `"verdict": "skip"` only when no true version exists that is worth telling, it would repeat an earlier story, or the WW2 rules rule it out. Every idea in the part should become a Short if it honestly can.
 
-`scripts/upload_private.py` uploads a finished folder to the user's own channel with the YouTube Data API v3 and his own OAuth client.
-- It always uploads as **private** with title, description, tags, category, made-for-kids and the synthetic-media flag from `metadata.json`.
-- It never sets a video public or unlisted.
-- `--publish-at` (scheduled publishing) works only if the folder has `APPROVED.txt` with the SHA-256 of `final.mp4` (made by `factory.py approve`), so only a file he watched can go live. The one exception is the factory's `auto` mode, which the user turns on himself in `shorts.config.json`: it schedules at least `min_review_hours` ahead so he can still pull a short.
-- Never ask for or store his password. The first run opens a Google sign-in in his own browser; the token is saved in `token.json` next to the script. Never commit `client_secrets.json` or `token.json`.
+**build** (Steps 0, 3-9). Leaves final.mp4, thumb.png, SHEET.md, NOTES.md, GATE.md. If the reviewer sent it back, fix exactly the listed faults and re-render only those shots.
+
+**review**. You see the film for the first time. Extract frames (3 a second, plus full-size frames wherever something looks off), read the sheet and the script, measure the sound. Look for what the maker stopped seeing: things floating or sunk into each other, wrong hands, a clue shown too late, text cut off or behind the Shorts buttons, dead or repeated seconds, a hook that needs sound to work, hardware that doesn't fit the year, a picture that claims more than the narration, any WW2 rule broken. Leaves `REVIEW.json`:
+```json
+{"video_sha256": "", "verdict": "pass", "issues": [{"where": "shot 7, 14.2 s", "problem": "", "fix": ""}], "strengths": ""}
+```
+`fix` when a viewer would notice or a rule is broken; list the worst first, 8 at most. Small things a viewer won't notice go in `issues` with `pass`. Get the hash with `python -c "import hashlib,sys;print(hashlib.sha256(open(sys.argv[1],'rb').read()).hexdigest())" <file>`.
+
+**package** (Step 10). Leaves metadata.json.
+
+Once packaged, a Short waits for the owner to watch it (`schedule_mode: "approve"`) or is scheduled a day ahead (`"auto"`). The factory finishes every episode of a part before it opens the next.
 
 ## Engines
 

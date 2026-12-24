@@ -1,0 +1,28 @@
+{
+  "channel_name": "",
+  "language": "en",
+  "voice_order": ["higgsfield", "elevenlabs", "google_ai_studio", "kokoro_local"],
+  "voice_id": "",
+  "budget_per_short": 0,
+  "engine": "threejs",
+  "music_folder": "music/",
+  "factory": {
+    "model": "claude-opus-5-6",
+    "effort": "xhigh",
+    "workers": 2,
+    "render_slots": 1,
+    "min_free_ram_gb": 3,
+    "max_waiting": 21,
+    "max_attempts": 2,
+    "max_fix_rounds": 2,
+    "session_timeout_hours": 5,
+    "uploads_enabled": false,
+    "schedule_mode": "approve",
+    "publish_times": ["13:00", "17:00", "20:30"],
+    "timezone": "Asia/Kolkata",
+    "approve_lead_hours": 2,
+    "auto_lead_hours": 24,
+    "track_every_hours": 12,
+    "save_to_git": true
+  }
+}
