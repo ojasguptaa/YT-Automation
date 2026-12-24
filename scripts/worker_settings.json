@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Read", "Write", "Edit", "Glob", "Grep", "Agent", "Skill", "WebSearch", "WebFetch",
+      "Bash(python:*)", "Bash(python3:*)", "Bash(py:*)", "Bash(node:*)", "Bash(npx:*)", "Bash(npm run:*)",
+      "Bash(ffmpeg:*)", "Bash(ffprobe:*)", "Bash(whisper:*)", "Bash(blender:*)", "Bash(nvidia-smi:*)",
+      "Bash(ls:*)", "Bash(mkdir:*)", "Bash(cp:*)", "Bash(mv:*)"
+    ],
+    "deny": [
+      "Read(**/client_secret*.json)", "Read(**/token*.json)", "Read(**/.env*)",
+      "Edit(scripts/**)", "Edit(shorts.config.json)",
+      "Bash(python scripts/upload.py:*)", "Bash(python3 scripts/upload.py:*)", "Bash(py scripts/upload.py:*)",
+      "Bash(python scripts/factory.py:*)", "Bash(python3 scripts/factory.py:*)", "Bash(py scripts/factory.py:*)",
+      "Bash(git push:*)"
+    ]
+  }
+}

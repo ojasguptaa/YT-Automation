@@ -14,3 +14,15 @@ __pycache__/
 .venv/
 venv/
 node_modules/
+
+# The factory's own state. This repository is public: channel numbers and Shorts
+# that aren't out yet stay on the PC. The factory commits a Short's text once it is public.
+factory.db*
+factory_report.md
+channel_log.md
+results/
+logs/
+shorts/
+.render_slots/
+.factory.lock
+STOP
