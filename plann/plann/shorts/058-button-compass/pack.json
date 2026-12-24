@@ -1,0 +1,111 @@
+{
+ "name": "058 Trouser button compass",
+ "title": "Why WW2 Pilots Had a Compass in Their Trouser Buttons",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#raf",
+  "#spy",
+  "#shorts"
+ ],
+ "hook": "These trouser buttons could get a shot down pilot out of Germany.\nStack one on the other and it turns to point north. Then the Germans found one.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Where would you hide a compass?",
+ "tags": [
+  "ww2 history",
+  "mi9",
+  "escape and evasion",
+  "button compass",
+  "christopher hutton",
+  "raf",
+  "spy gadgets",
+  "prisoner of war",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "How Christopher Hutton of MI9 hid tiny escape compasses in buttons, pencils and razor blades in WW2.",
+ "alts": [
+  "The WW2 Button That Pointed the Way Home",
+  "The Trouser Buttons That Beat the Guards",
+  "How to Hide a Compass From a German Guard"
+ ],
+ "sources": [
+  [
+   "Australian War Memorial, Escape and Evasion compasses",
+   "https://awm.gov.au/articles/blog/second-world-war-escape-and-evasion-compasses"
+  ],
+  [
+   "Compass Museum, escape compasses",
+   "https://www.compassmuseum.com/esc/esc.htm"
+  ],
+  [
+   "ORAU Museum, WWII RAF Button Compass",
+   "https://orau.org/health-physics-museum/collection/radioluminescent/wwii-raf-button-compass.html"
+  ],
+  [
+   "Christopher Hutton",
+   "https://en.wikipedia.org/wiki/Christopher_Hutton"
+  ]
+ ],
+ "claims": [
+  [
+   "Two trouser buttons, stacked, made a compass; two dots show north",
+   "AWM; ORAU; Compass Museum",
+   "Good"
+  ],
+  [
+   "Christopher Hutton of MI9 was behind them",
+   "Wikipedia; Compass Museum",
+   "Good. He directed the work, a London instrument firm made the compasses"
+  ],
+  [
+   "Buttons with a screw lid and a compass inside",
+   "AWM; Compass Museum",
+   "Good"
+  ],
+  [
+   "Smaller than a penny",
+   "Compass Museum gives 15 mm",
+   "Good. True of a US cent and an old British penny"
+  ],
+  [
+   "The Germans found them and the thread was reversed",
+   "Wikipedia, from Hutton's own book; Compass Museum confirms the reverse thread",
+   "The reverse thread is good. **The reason comes only from Hutton**"
+  ],
+  [
+   "A guard only made it tighter",
+   "Follows from the reverse thread",
+   "No page says it in these words"
+  ],
+  [
+   "Pencils, collar studs, belt buckles",
+   "AWM; Compass Museum; Wikipedia",
+   "Good"
+  ],
+  [
+   "A razor blade on a thread",
+   "AWM; Wikipedia; Compass Museum",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes.",
+  "Guards handing back the razor is a joke to end the story, not a recorded event."
+ ],
+ "changed": [
+  "The idea says tailors sewed them on. The film names Hutton and adds the reversed screw, which is the better story."
+ ],
+ "short": [
+  "The story of why the screw was reversed rests on Hutton's own account."
+ ],
+ "notes": [
+  "The film does not claim that a button compass got a named person home, because no page read gives a confirmed case."
+ ],
+ "gate1": [
+  "partial",
+  "Seven of eight claims have two sources, one rests on Hutton's own account"
+ ],
+ "frame0": "Two giant buttons fly out of a pilot's trousers",
+ "end": "The pilot reaches a cottage under a HOME sign with the buttons spinning beside him"
+}

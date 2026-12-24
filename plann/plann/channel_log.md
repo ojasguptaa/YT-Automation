@@ -11,3 +11,6 @@
 | 2026-12-25 | Why D-Day Planes Were Painted Like Zebras | Allied ground crews paint black and white stripes on thousands of planes before D-Day so their own gunners will not shoot them down. |
 | 2026-12-25 | The WW2 Army That Was Made of Rubber | A secret American unit of 1,100 men uses rubber tanks, loudspeakers and fake radio messages to pretend to be whole divisions. |
 | 2026-12-25 | Why We Think Carrots Help You See in the Dark | Britain credits carrots for its night pilots' success, hiding airborne radar and helping to use up a huge spare harvest. |
+| 2026-12-25 | How WW2 Bombers Landed on Mud | American engineers snap together steel planks full of holes to build runways on soft ground, and farmers later turn them into fences. |
+| 2026-12-25 | Why Britain Painted Spitfires Pink | British photo planes that fly low under cloud at dawn and dusk are painted very pale pink so that they blend into the sky. |
+| 2026-12-25 | The Man With Paddles Who Landed WW2 Planes | Landing officers use two paddles to guide planes onto WW2 aircraft carriers, a job that began with hats and flags. |

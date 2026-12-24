@@ -31,6 +31,10 @@ export const CAST = {
   gus:     {head: 'loaf', skin: '#f2b48a', hat: 'gi', hair: '#4a2d22', coat: 'field', c: ['#97935a', '#87834d', '#aba770'], legs: '#77754a', boot: '#6b452e', eye: '#5a3a24', w: 0.58, brow: '#4a2d22', moustache: '#4a2d22'},
   bradley: {head: 'loaf', skin: '#f3bd98', hat: 'cap', hatc: ['#8a8650', '#5f5c36'], hair: '#b8b0b8', coat: 'tunic', c: ['#8d8a52', '#7e7b47', '#a19e66'], legs: '#a39a6a', boot: '#5a3428', eye: '#2f5d7a', w: 0.54, brow: '#8a7f86', specs: 1, glove: '#f3bd98'},
   betty:   {head: 'egg', skin: '#ffd2ae', hat: 'roll', hair: '#a8452a', coat: 'dress', c: ['#3f8f8a', '#37807c', '#57a59f'], legs: '#e8b48e', boot: '#7a2f3f', eye: '#2f6d4a', w: 0.42, brow: '#8c3a20', glove: '#ffd2ae'},
+  barkas:  {head: 'block', skin: '#f2b890', hat: 'cap', hatc: ['#d2b070', '#8a6f3c'], hair: '#4a2d22', coat: 'tunic', c: ['#d2b070', '#c09c5c', '#e2c48a'], legs: '#b8965c', boot: '#5a3428', eye: '#2f5d7a', w: 0.54, brow: '#3a2218', specs: 1},
+  kenji:   {head: 'egg', skin: '#f0c090', hat: 'work', hair: '#2a1c28', coat: 'field', c: ['#a59a5a', '#958a4c', '#b8ad6e'], legs: '#857a48', boot: '#5a3a2e', eye: '#3b2a1a', w: 0.46, brow: '#2a1c28'},
+  delmer:  {head: 'loaf', skin: '#f6bd94', hat: 'bald', hair: '#5a3a2c', coat: 'lab', c: ['#8a6a8f', '#7a5c80', '#a07fa5'], legs: '#6a5470', boot: '#4a3340', eye: '#3b2a4a', w: 0.62, brow: '#4a2d22', specs: 1, glove: '#f6bd94'},
+  vicky:   {head: 'egg', skin: '#ffd8bc', hat: 'roll', hair: '#f0c04a', coat: 'dress', c: ['#d8407a', '#c0366c', '#ee6a98'], legs: '#f0bc98', boot: '#7a2f5f', eye: '#2a6a9a', w: 0.42, brow: '#b8862a', glove: '#ffd8bc'},
   doktor:  {head: 'egg', skin: '#ffd6b8', hat: 'wild', hair: '#e9e4f2', coat: 'lab', c: ['#f6eee6', '#e8dcdc', '#ffffff'], legs: '#5a5470', boot: '#3a2a38', eye: '#7a4a9a', w: 0.44, brow: '#cfc8dc', goggles: 1},
 };
 
