@@ -1,0 +1,102 @@
+{
+ "name": "024 Tank teeth",
+ "title": "The Joke That Put Teeth on Tanks",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#tanks",
+  "#engineering",
+  "#shorts"
+ ],
+ "hook": "An American sergeant welds giant steel teeth onto a tank. It sounds like a joke. It started as one.\nThe steel came from Germany's own beach obstacles.",
+ "note": "Scenes and characters are dramatized. Historians still argue about how much the cutters helped, because many hedges were also opened with explosives and bulldozers.",
+ "comment": "Who deserves the credit: Roberts, who said it, or Culin, who built it?",
+ "tags": [
+  "ww2 history",
+  "rhino tank",
+  "curtis culin",
+  "hedgerow",
+  "bocage",
+  "sherman tank",
+  "normandy",
+  "operation cobra",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "A soldier's joke about saw teeth leads Sergeant Culin to weld German beach obstacles onto tanks and cut through the hedges of Normandy.",
+ "alts": [
+  "The Soldier Everybody Laughed At",
+  "How Germany's Steel Opened Normandy",
+  "Saw Teeth on a Sherman"
+ ],
+ "sources": [
+  [
+   "Rhino tank",
+   "https://en.wikipedia.org/wiki/Rhino_tank"
+  ],
+  [
+   "Curtis G. Culin",
+   "https://en.wikipedia.org/wiki/Curtis_G._Culin"
+  ],
+  [
+   "National Museum of the United States Army foundation, Rhino tank",
+   "https://www.thenmusa.org/armyinnovations/rhinotank/"
+  ],
+  [
+   "Mike's Research, hedgerow cutters 1944-45",
+   "https://mikesresearch.com/2023/09/03/hedgerow-cutters-1944-45"
+  ]
+ ],
+ "claims": [
+  [
+   "Sergeant Curtis Culin made the cutter",
+   "Wikipedia; Army museum page",
+   "Good"
+  ],
+  [
+   "A soldier named Roberts suggested saw teeth and people laughed",
+   "Wikipedia; Mike's Research (both through Max Hastings)",
+   "**Two places, one origin**"
+  ],
+  [
+   "Steel from German beach obstacles",
+   "Wikipedia; Army museum page",
+   "Good"
+  ],
+  [
+   "Bradley saw a test and ordered hundreds",
+   "Army museum page; Mike's Research",
+   "Good"
+  ],
+  [
+   "Climbing a bank showed the thin belly",
+   "Wikipedia; Army museum page",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The campfire, the medal scene and the German guards.",
+  "The tank and its cutter are stylised."
+ ],
+ "changed": [
+  "The core idea held up. The script tells it through Roberts and Culin."
+ ],
+ "short": [
+  "12 half-second windows have little movement, most in the middle of the film.",
+  "5 of 24 actions peak 3 to 5 frames after their word.",
+  "One word (\"front\") is slightly quieter than an effect.",
+  "Roberts's remark goes back to one book.",
+  "The picture is warmer than the target."
+ ],
+ "notes": [
+  "Do not claim the cutters won the battle.",
+  "Gulls and blowing leaves were added to lift still moments."
+ ],
+ "gate1": [
+  "partial",
+  "Four of five claims have two sources; the Roberts remark has one origin"
+ ],
+ "look": "partial (warmer than the target)",
+ "frame0": "Sergeant welding, sparks in the air, teeth in front",
+ "end": "The gate opens on \"opening the door\""
+}

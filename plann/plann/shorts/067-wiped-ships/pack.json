@@ -1,0 +1,113 @@
+{
+ "name": "067 The ships they wiped clean",
+ "title": "Why Sailors Rubbed Their Ships With a Giant Cable",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#navy",
+  "#science",
+  "#shorts"
+ ],
+ "hook": "In 1939, ships near Britain keep blowing up and nobody can see why.\nThe answer lands in the mud one night, and it leads sailors to rub their ships with a giant electric cable.",
+ "note": "Scenes and characters are dramatized. The lines around the ship are a cartoon of its magnetic field.",
+ "comment": "Would you walk out into the mud and take that mine apart?",
+ "tags": [
+  "ww2 history",
+  "magnetic mine",
+  "degaussing",
+  "john ouvry",
+  "royal navy",
+  "dunkirk",
+  "naval mines",
+  "science history",
+  "ww2 inventions",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "How one German mine in the mud taught Britain to hide its ships from magnetic mines in WW2.",
+ "alts": [
+  "The Mine That Landed in the Wrong Place",
+  "How Britain Hid Ships From Magnetic Mines",
+  "The WW2 Trick That Wiped a Ship Clean"
+ ],
+ "sources": [
+  [
+   "Goodeve family site, The magnetic mine",
+   "https://goodeveca.net/CFGoodeve/magmine.html"
+  ],
+  [
+   "Degaussing",
+   "https://en.wikipedia.org/wiki/Degaussing"
+  ],
+  [
+   "Capd Antifer, Fighting the secret weapons",
+   "https://capdantifer.org.uk/sweepers/textLMNO.html"
+  ],
+  [
+   "New Zealand Listener, 1940",
+   "https://paperspast.natlib.govt.nz/periodicals/NZLIST19400809.2.4.6"
+  ]
+ ],
+ "claims": [
+  [
+   "A German plane dropped a magnetic mine that landed on Thames mud in November 1939",
+   "Goodeve site; several pages seen as search summaries",
+   "Good. The exact day differs by source, so the film says \"one November night\""
+  ],
+  [
+   "John Ouvry took it apart",
+   "Goodeve site; search summaries",
+   "Good. He had a small team"
+  ],
+  [
+   "His tools were brass",
+   "Search summaries of two pages",
+   "Good"
+  ],
+  [
+   "A magnetic needle set the mine off when a ship passed over",
+   "Goodeve site; Wikipedia",
+   "Good"
+  ],
+  [
+   "Coils around ships were slow and costly to fit",
+   "Wikipedia; search summary",
+   "Good"
+  ],
+  [
+   "Wiping: one cable with a big current dragged up the hull",
+   "Goodeve site; Wikipedia",
+   "Good"
+  ],
+  [
+   "400 ships wiped in four days for Dunkirk",
+   "Wikipedia, citing PBS Nova",
+   "**One source**"
+  ],
+  [
+   "The effect wore off, so ships were wiped again",
+   "Wikipedia",
+   "**One source**"
+  ]
+ ],
+ "invented": [
+  "Every character except Ouvry.",
+  "Sailors pulling the cable by hand. The sources only say it was dragged up the hull."
+ ],
+ "changed": [
+  "The idea said the coils let \"entire convoys glide safely\" with \"not a single explosion\". That is overstated and was left out.",
+  "The idea describes cables trailing behind ships. The film tells the wiping story instead."
+ ],
+ "short": [
+  "Two facts rest on one source."
+ ],
+ "notes": [
+  "Navy experts already suspected magnetic mines before this one was found. \"Nobody could see why\" is told from the sailors' side."
+ ],
+ "gate1": [
+  "partial",
+  "Six of eight claims have two sources"
+ ],
+ "frame0": "Two sailors heave a glowing cable up a ship wall",
+ "end": "The sailors start rubbing all over again on \"again\""
+}

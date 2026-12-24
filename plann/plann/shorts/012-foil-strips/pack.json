@@ -1,0 +1,108 @@
+{
+ "name": "012 Foil strips",
+ "title": "How Tin Foil Blinded German Radar",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#radar",
+  "#engineering",
+  "#shorts"
+ ],
+ "hook": "British bomber crews push bundles of foil strips out into the night. It looks like a giant confetti party.\nOn the ground, German radar screens fill with bombers that are not there.",
+ "note": "Scenes and characters are dramatized. The raid on Hamburg in July 1943 was the start of a week of bombing that killed tens of thousands of people.",
+ "comment": "Germany had the same trick and kept it secret. Would you have used it first?",
+ "tags": [
+  "ww2 history",
+  "window",
+  "chaff",
+  "radar",
+  "hamburg 1943",
+  "raf",
+  "bomber command",
+  "duppel",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "British bomber crews drop millions of foil strips on the way to Hamburg in July 1943, and German radar sees bombers everywhere.",
+ "alts": [
+  "The Confetti That Beat Radar",
+  "Why Bombers Threw Out Foil",
+  "The Trick Both Sides Were Afraid to Use"
+ ],
+ "sources": [
+  [
+   "Chaff (countermeasure)",
+   "https://en.wikipedia.org/wiki/Chaff_(countermeasure)"
+  ],
+  [
+   "Air & Space Forces Magazine, Gomorrah",
+   "https://www.airandspaceforces.com/article/0307gomorrah/"
+  ],
+  [
+   "Spartacus Educational, Window",
+   "https://spartacus-educational.com/2WWmetal.htm"
+  ],
+  [
+   "RAF Museum, Window",
+   "https://collections.rafmuseum.org.uk/collection/object/object-407634"
+  ],
+  [
+   "Center for German Communication Technology, Düppel",
+   "https://cdvandt.org/dueppel.htm"
+  ],
+  [
+   "History.com, Operation Gomorrah",
+   "https://www.history.com/this-day-in-history/operation-gomorrah-is-launched"
+  ]
+ ],
+ "claims": [
+  [
+   "Foil strips first used on the Hamburg raid, July 1943",
+   "Wikipedia; Air & Space Forces Magazine",
+   "Good"
+  ],
+  [
+   "Strips cut to about 27 cm, half the radar wavelength",
+   "Wikipedia; RAF Museum listing",
+   "Good"
+  ],
+  [
+   "One bundle a minute per aircraft",
+   "Wikipedia; Spartacus Educational",
+   "Good"
+  ],
+  [
+   "791 bombers, 12 lost",
+   "Air & Space Forces Magazine; cdvandt.org",
+   "Good"
+  ],
+  [
+   "Germany had invented the same thing (Düppel), both held it back",
+   "Wikipedia; cdvandt.org",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The characters, their faces and the scenes on the ground.",
+  "The size of the foil clouds and of the radar screen."
+ ],
+ "changed": [
+  "The core idea held up. The script adds the German version of the trick and says plainly what the raid did to the city."
+ ],
+ "short": [
+  "5 of 23 actions peak 3 to 5 frames after their word.",
+  "One small word (\"of\") is quieter than an effect.",
+  "Three half-second windows have little movement.",
+  "The sources were read as web pages; the RAF Museum page as a search summary only."
+ ],
+ "notes": [
+  "Never joke about the bombing itself. The line about the city stays.",
+  "Night scenes use the warmer palette made for this film."
+ ],
+ "gate1": [
+  "pass",
+  "Every claim has two sources (SCRIPT.md)"
+ ],
+ "frame0": "Airman throws foil out of the bomber, strips in the air",
+ "end": "The foil bundle lands on the last word"
+}

@@ -1,0 +1,11 @@
+{
+  "channel_name": "",
+  "language": "en",
+  "voice_order": ["higgsfield", "elevenlabs", "google_ai_studio", "kokoro_local"],
+  "voice_id": "bm_george",
+  "budget_per_short": 0,
+  "engine": "threejs",
+  "music_folder": "music/",
+  "upload_default": "private",
+  "series": ""
+}

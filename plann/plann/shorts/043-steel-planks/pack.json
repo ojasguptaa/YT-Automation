@@ -1,0 +1,93 @@
+{
+ "name": "043 Steel plank runways",
+ "title": "How WW2 Bombers Landed on Mud",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#engineering",
+  "#aviation",
+  "#shorts"
+ ],
+ "hook": "A heavy bomber cannot land on mud, so American engineers bring the runway with them, in pieces.\nEach piece is a steel plank with 87 holes, and the holes are the clever part.",
+ "note": "Scenes and characters are dramatized. The planks are officially called pierced steel planking, also known as Marston Mat.",
+ "comment": "What would you build with a few old runway planks?",
+ "tags": [
+  "ww2 history",
+  "marston mat",
+  "pierced steel planking",
+  "runway",
+  "airfield",
+  "engineering",
+  "ww2 aviation",
+  "bomber",
+  "pacific war",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "American engineers snap together steel planks full of holes to build runways on soft ground, and farmers later turn them into fences.",
+ "alts": [
+  "The Runway That Came in Pieces",
+  "Why WW2 Runways Were Full of Holes",
+  "87 Holes That Built an Airfield"
+ ],
+ "sources": [
+  [
+   "Air and Space Forces Magazine, Marston Mat",
+   "https://www.airandspaceforces.com/article/0489marston/"
+  ],
+  [
+   "Marston Mat",
+   "https://en.wikipedia.org/wiki/Marston_Mat"
+  ]
+ ],
+ "claims": [
+  [
+   "Steel planks 10 feet long with 87 holes, about 66 pounds",
+   "Air and Space Forces Magazine; Wikipedia (size and weight)",
+   "Good"
+  ],
+  [
+   "Holes cut weight, drained water and stiffened the steel",
+   "Air and Space Forces Magazine; Wikipedia",
+   "Good"
+  ],
+  [
+   "Hooks drop into slots and lock with a two-inch push; two men with pry bars can lift one out",
+   "Air and Space Forces Magazine",
+   "**One detailed source**"
+  ],
+  [
+   "First big test took 11 days; later about three on cleared ground",
+   "Both (11 days); Air and Space Forces Magazine (72 hours)",
+   "Good; Wikipedia says two days on some islands"
+  ],
+  [
+   "60,000 planks for a runway, nearly two million tons made",
+   "Air and Space Forces Magazine; Wikipedia (tons)",
+   "Good"
+  ],
+  [
+   "Farmers used planks as fences after the war",
+   "Both",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "Every character, the bomber stuck in the mud and the cow."
+ ],
+ "changed": [
+  "The idea said \"forty-eight hours anywhere on earth\". The film says about three days on cleared ground."
+ ],
+ "short": [
+  "How the planks lock rests on one article."
+ ],
+ "notes": [
+  "\"Some are still standing\" was written in 1989 and backed by later photos; do not name a place."
+ ],
+ "gate1": [
+  "pass",
+  "Every claim but one has two sources"
+ ],
+ "frame0": "A bomber drops toward a muddy field",
+ "end": "A cow looks over the fence on \"fences\""
+}

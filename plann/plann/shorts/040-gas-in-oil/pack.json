@@ -1,0 +1,99 @@
+{
+ "name": "040 Gas in the oil",
+ "title": "Why WW2 Pilots Poured Gas Into Their Engine Oil",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#aviation",
+  "#engineering",
+  "#shorts"
+ ],
+ "hook": "American pilots in Alaska pump gasoline into their own engine oil before parking for the night. It sounds like sabotage.\nIt was in the manual, and the engine cleaned up the mess by itself.",
+ "note": "Scenes and characters are dramatized. Real crews used a valve in the cockpit; the red gas can is a cartoon version. Please do not try this with your own engine.",
+ "comment": "Would you trust an engine with gasoline in its oil?",
+ "tags": [
+  "ww2 history",
+  "oil dilution",
+  "ww2 aviation",
+  "aleutian islands",
+  "alaska",
+  "bush pilots",
+  "cold weather",
+  "bomber",
+  "engineering",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "American bomber crews in freezing Alaska thin their engine oil with gasoline before shutting down, so the engines can start the next morning.",
+ "alts": [
+  "The Pilots Who Ruined Their Own Oil",
+  "How to Start a Bomber Below Zero",
+  "Gas in the Oil, on Purpose"
+ ],
+ "sources": [
+  [
+   "US War Department manual TM 1-407, November 1941",
+   "https://www.govinfo.gov/content/pkg/GOVPUB-W-078dd1dab7de24d80eb16b1bfa833f2d/html/GOVPUB-W-078dd1dab7de24d80eb16b1bfa833f2d.htm"
+  ],
+  [
+   "Pilot John Pletcher, US National Park Service interview",
+   "https://www.nps.gov/aleu/learn/photosmultimedia/upload/Pletcher-clip-19-t-508.pdf"
+  ],
+  [
+   "Overcoming the Cold: Oil Dilution, Library and Archives Canada",
+   "https://epe.lac-bac.gc.ca/100/200/301/ic/can_digital_collections/sgraham/oildil.htm"
+  ],
+  [
+   "Royal Aviation Museum of Western Canada, blow pot",
+   "https://www.royalaviationmuseum.com/artefact/blow-pot-1/"
+  ]
+ ],
+ "claims": [
+  [
+   "Pilots ran gasoline into the oil with a cockpit control just before shutting down",
+   "War Department manual TM 1-407; Pletcher interview",
+   "Good"
+  ],
+  [
+   "Cold oil gets so thick that the starter cannot turn the engine",
+   "TM 1-407; Pletcher interview",
+   "Good"
+  ],
+  [
+   "Used on bombers in Alaska",
+   "Pletcher interview (B-18 and B-26)",
+   "**One source for the place**"
+  ],
+  [
+   "Heat drives the gasoline out and the oil thickens again",
+   "TM 1-407; Pletcher interview",
+   "Good"
+  ],
+  [
+   "Bush pilots drained the oil, kept it warm on a stove and heated the engine with a torch",
+   "Library and Archives Canada page; Royal Aviation Museum (torch)",
+   "Good, but both read as search summaries, not opened"
+  ]
+ ],
+ "invented": [
+  "Every character, the red gas can and the glass oil tank.",
+  "The honey comparison."
+ ],
+ "changed": [
+  "The idea was about truck mechanics in Russia. The well-documented version is American aircraft, so the film tells that."
+ ],
+ "short": [
+  "The Alaska setting for the habit rests on one pilot's interview.",
+  "The two Canadian pages were read only as search summaries."
+ ],
+ "notes": [
+  "Add no numbers for how long the valve was held: the manual gives none.",
+  "Everything on screen that pours is a cartoon of a valve."
+ ],
+ "gate1": [
+  "partial",
+  "Three of five claims have two sources that were opened"
+ ],
+ "frame0": "Pilot pours a red gas can into a snowy engine",
+ "end": "The pour goes on under the moon on \"every night\""
+}

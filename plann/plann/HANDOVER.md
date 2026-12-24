@@ -1,0 +1,18 @@
+# Handover: WW2 Shorts, night of 24 December 2026
+
+Working folder: this one. One folder per Short under `shorts/NNN-name/` (NNN = the idea's number in the first PDF). No uploading or publishing until the person says so.
+
+## Where things stand
+See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch_report.md` lists ideas that were skipped and why.
+
+## How one Short is made
+1. Check the idea's facts in at least two sources. Skip or correct it if they do not hold.
+2. Write `script.txt` (150 to 170 words), then make the voice with the tools/voice.mjs step and align it.
+3. Write `shots.js` (one entry per shot, every action pinned to a word with `w(index)`), `sound.mjs`, `hits.json`. Copy the header from `shorts/012-foil-strips/shots.js`. Characters, sets and props are in `brand/`.
+4. `bash tools/look3.sh <short> <short>/v1` solves the framing and makes contact sheets of stills (la/all.png, lb/all.png). Look at them and fix.
+5. `bash tools/one_draft.sh <short> <short>/v1` makes a half-size draft and runs every check.
+6. `bash tools/finish.sh <short> <short>/v2` renders at full size (about 3 minutes), re-checks and writes `final.mp4`.
+7. Write the package: metadata.json (title, description, hashtags, tags), SCRIPT.md, SHEET.md, NOTES.md, GATE.md, REPORT.md, thumb.png, and a line in channel_log.md.
+
+## Rules
+Never open or commit `scripts/client_secrets.json` or any token. Do not spend money. One render at a time.

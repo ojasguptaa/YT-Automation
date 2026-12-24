@@ -1,0 +1,2 @@
+// node tools/triptych.mjs <short> <pcts> [shots]  -> frame list for look.sh
+import fs from 'node:fs'; const [d, p, pick] = process.argv.slice(2), S = JSON.parse(fs.readFileSync(`${d}/audio/shots.json`)), k = pick ? pick.split(',').map(Number) : S.map((s) => s.n); console.log(k.flatMap((n) => p.split(',').map((q) => Math.min(S[n - 1].b - 1, Math.round(S[n - 1].a + (S[n - 1].b - S[n - 1].a) * q)))).join(','));

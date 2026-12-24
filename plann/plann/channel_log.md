@@ -1,0 +1,13 @@
+# Channel log
+
+| Date | Title | One-sentence summary |
+|---|---|---|
+| 2026-12-24 | Why They Covered Clean Tanks in Mud | Soviet tank crews in winter 1943 coat their clean tanks in freezing clay so German magnetic mines cannot grip. |
+| 2026-12-25 | Why Britain Put Jam Powder in Its Printing Ink | A British officer adds the powder that sets jam to printing ink, so silk escape maps stay sharp and airmen can hide them in a boot heel. |
+| 2026-12-25 | How Tin Foil Blinded German Radar | British bomber crews drop millions of foil strips on the way to Hamburg in July 1943, and German radar sees bombers everywhere. |
+| 2026-12-25 | Why Paratroopers Tied a Bag to One Leg | Paratroopers tie heavy leg bags to one leg so the gear lands first, but over Normandy many bags tear off in the wind. |
+| 2026-12-25 | The Joke That Put Teeth on Tanks | A soldier's joke about saw teeth leads Sergeant Culin to weld German beach obstacles onto tanks and cut through the hedges of Normandy. |
+| 2026-12-25 | Why WW2 Pilots Poured Gas Into Their Engine Oil | American bomber crews in freezing Alaska thin their engine oil with gasoline before shutting down, so the engines can start the next morning. |
+| 2026-12-25 | Why D-Day Planes Were Painted Like Zebras | Allied ground crews paint black and white stripes on thousands of planes before D-Day so their own gunners will not shoot them down. |
+| 2026-12-25 | The WW2 Army That Was Made of Rubber | A secret American unit of 1,100 men uses rubber tanks, loudspeakers and fake radio messages to pretend to be whole divisions. |
+| 2026-12-25 | Why We Think Carrots Help You See in the Dark | Britain credits carrots for its night pilots' success, hiding airborne radar and helping to use up a huge spare harvest. |

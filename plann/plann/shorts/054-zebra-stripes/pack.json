@@ -1,0 +1,94 @@
+{
+ "name": "054 Zebra stripes",
+ "title": "Why D-Day Planes Were Painted Like Zebras",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#dday",
+  "#aviation",
+  "#shorts"
+ ],
+ "hook": "Just before D-Day, crews paint thousands of planes with giant black and white stripes. It looks like ruined camouflage.\nIt was there to stop their own side from shooting at them.",
+ "note": "Scenes and characters are dramatized. The stripes helped, but briefings and safe flight routes mattered too, and nobody can say exactly how many lives the paint saved.",
+ "comment": "Hide, or be impossible to miss: which would you pick?",
+ "tags": [
+  "ww2 history",
+  "invasion stripes",
+  "d-day",
+  "normandy",
+  "sicily 1943",
+  "friendly fire",
+  "ww2 aviation",
+  "camouflage",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "Allied ground crews paint black and white stripes on thousands of planes before D-Day so their own gunners will not shoot them down.",
+ "alts": [
+  "The Stripes That Stopped Friendly Fire",
+  "Thousands of Planes, One Night of Painting",
+  "The Worst Camouflage of D-Day"
+ ],
+ "sources": [
+  [
+   "HistoryNet, Warplanes of a Different Stripe",
+   "https://historynet.com/warplanes-of-a-different-stripe/"
+  ],
+  [
+   "HistoryNet, friendly fire over Sicily",
+   "https://www.historynet.com/how-a-friendly-fire-tragedy-in-sicily-transformed-airborne-warfare.htm"
+  ],
+  [
+   "Invasion stripes",
+   "https://en.wikipedia.org/wiki/Invasion_stripes"
+  ]
+ ],
+ "claims": [
+  [
+   "Black and white stripes painted just before D-Day to stop friendly fire",
+   "HistoryNet; Wikipedia",
+   "Good"
+  ],
+  [
+   "23 transports lost over Sicily, July 1943, and 81 men of one regiment killed",
+   "Two HistoryNet articles",
+   "Good, but one publisher"
+  ],
+  [
+   "Orders held back for secrecy; painted in a rush, uneven",
+   "HistoryNet; Wikipedia",
+   "Good"
+  ],
+  [
+   "Crews told to stock paint, not told why; airfields locked; some took off wet",
+   "HistoryNet",
+   "**One source**"
+  ],
+  [
+   "127 of 14,674 flights failed to return, no exact friendly-fire count",
+   "HistoryNet",
+   "**One source**"
+  ]
+ ],
+ "invented": [
+  "Every character, the crosswalk and the German spy behind the bushes.",
+  "The idea that Germany would copy the stripes is the reason for the secrecy, not a real event."
+ ],
+ "changed": [
+  "The idea said every plane was striped the night before. Heavy four-engine bombers were not, so the film says \"thousands\"."
+ ],
+ "short": [
+  "Two groups of details rest on one article.",
+  "The 23 planes and the deaths come from one publisher."
+ ],
+ "notes": [
+  "Keep the Sicily part sober: no jokes in shots 9 to 11.",
+  "Do not claim the stripes alone solved the problem."
+ ],
+ "gate1": [
+  "partial",
+  "Two of five claims have two independent sources"
+ ],
+ "frame0": "Two men paint stripes on a plane by lantern light",
+ "end": "The striped plane rolls past the lens on \"miss\""
+}

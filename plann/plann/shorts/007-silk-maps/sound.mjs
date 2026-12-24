@@ -1,0 +1,25 @@
+// [frame, effect, gain, pan]  frames come from the same words the shots use
+export const cues = (w, S) => { const s = (n) => S[n - 1].a, c = [], p = (f, k, g = 1, x = 0) => c.push([f, k, g, x]);
+  p(0, 'pour', 0.5, -0.1); for (let f = 4; f < w(5); f += 13) p(f, 'slide', 0.22, 0.1); p(6, 'boing', 0.2, 0.3); p(w(2), 'whoosh', 0.35, -0.2); p(w(5), 'pop', 0.35, 0.2); p(w(6), 'boing', 0.28, 0.3);
+  p(w(7) - 3, 'whoosh', 0.4); p(w(7) + 1, 'pour', 1.0, 0.1); p(w(9), 'poof', 0.7, 0.1); p(w(13), 'splat', 0.4, 0.1); p(w(13) + 5, 'bubble', 0.4);
+  p(s(3), 'poof', 1.2); p(s(3), 'boom', 0.5); p(w(18), 'slap', 0.7, 0.3); p(w(18) - 5, 'whoosh', 0.3); p(w(19), 'splat', 1.0, -0.2); p(w(19) + 4, 'clang', 0.4);
+  for (const k of [3, 10, 17]) p(s(4) + k, 'thud', 0.22, -0.2); p(w(25), 'whoosh', 0.3, 0.2); p(w(26) + 8, 'sparkle', 0.35, 0.2); p(w(26) + 8, 'chime', 0.2);
+  p(s(5) + 2, 'pop', 0.6); p(w(28), 'click', 0.7); p(w(28), 'sting', 0.35); p(s(6), 'hum', 0.3, 0.2); p(w(33), 'slap', 0.7, -0.3); p(w(35) - 4, 'whoosh', 0.3); p(w(36) - 6, 'slap', 0.8, 0.3); p(w(36) + 6, 'boing', 0.25, 0.3);
+  p(w(39), 'flutter', 1.0, 0.2); p(w(39) + 7, 'flutter', 0.8, 0.2); p(w(39) + 3, 'sting', 0.4); for (let f = w(39) + 10; f < w(43) - 4; f += 8) p(f, 'thud', 0.25, -0.3); p(w(43), 'flutter', 0.4, 0.2); p(w(44), 'boing', 0.15, 0.2);
+  for (const k of [45, 47, 48, 49]) p(w(k), 'flutter', 0.6, k % 2 ? 0.2 : -0.2); p(w(51), 'crack', 1.1); p(w(51), 'zip', 0.6); p(w(51) + 8, 'boing', 0.3);
+  p(s(9), 'splash', 0.8, -0.2); p(s(9) + 13, 'splash', 0.5, 0.1); p(w(54) + 10, 'pop', 0.3, 0.2); p(w(57), 'squelch', 0.7, 0.2); p(w(59), 'splat', 1.1, 0.2); p(w(59) + 8, 'splash', 0.5, 0.2);
+  p(w(63) - 5, 'whoosh', 0.6); p(w(63), 'sparkle', 0.8, 0.2); p(w(63), 'flutter', 0.35); p(w(66), 'boing', 0.25, -0.2); p(s(11), 'chime', 0.25);
+  p(w(69), 'squelch', 0.6); p(w(71) - 5, 'whoosh', 0.4); p(w(71), 'splash', 1.2, 0.2); p(w(72) + 4, 'whoosh', 0.4); p(w(72) + 9, 'pop', 0.4);
+  p(w(74), 'click', 0.8, -0.3); p(w(76), 'slide', 0.12, -0.2); p(w(79), 'knock', 0.55, -0.3); p(w(79) + 9, 'sparkle', 0.25, -0.2); p(s(14) + 3, 'pop', 0.7); p(w(81), 'sting', 0.55); p(w(81), 'splat', 0.4, -0.3);
+  p(w(83), 'flutter', 0.3); p(w(86), 'squelch', 1.0); p(w(86) + 5, 'slide', 0.5); p(w(86) + 13, 'splat', 0.6); p(w(89), 'squelch', 0.6); p(w(91), 'pop', 0.5, -0.3); p(w(91) + 6, 'pop', 0.5, 0.3); p(w(92), 'boing', 0.45);
+  p(w(96) - 7, 'whoosh', 0.45); p(w(96), 'thud', 1.1); p(w(96) + 1, 'clink', 0.8); p(w(96) + 4, 'sparkle', 0.5, 0.2); p(w(98), 'click', 0.4); p(w(102) - 6, 'whoosh', 0.35); p(w(102), 'pop', 0.4, 0.1); p(w(102) + 6, 'boing', 0.35, 0.1); p(w(102) + 10, 'squelch', 0.4, 0.1);
+  for (let f = w(103); f < w(107) - 4; f += 13) p(f, 'pour', 0.25, f % 2 ? 0.2 : -0.2); p(w(106), 'bubble', 0.25); p(s(20), 'slide', 0.4, -0.3); p(w(108), 'slap', 0.9, 0.3); p(w(108) + 1, 'boing', 0.35, 0.3); p(w(110), 'sparkle', 0.4, 0.3);
+  p(w(112), 'whoosh', 0.25); p(w(114), 'click', 0.4); p(w(116), 'sparkle', 0.9, 0.1); p(w(116), 'chime', 0.45);
+  for (let f = s(22) + 3; f < w(122) - 4; f += 6) p(f, 'flutter', 0.4, f % 4 ? 0.3 : -0.3); p(w(122), 'bigclang', 0.5); p(w(122), 'thud', 1.2); p(w(122) + 2, 'sparkle', 0.4, 0.2);
+  for (const [k, x] of [[126, -0.3], [127, 0], [129, 0.3]]) { p(w(k) - 4, 'whoosh', 0.35, x); p(w(k), 'click', 0.9, x); p(w(k) + 1, 'flutter', 0.4, x); }
+  p(s(24) + 2, 'pop', 0.7); p(w(134), 'sting', 0.5); p(w(139) - 8, 'whoosh', 0.5); p(w(139), 'slap', 1.2); p(w(139) + 1, 'thud', 0.8); for (const k of [5, 9, 13]) p(w(139) + k, 'click', 0.6, 0.2);
+  p(s(26), 'wind', 0.6); p(w(142), 'flutter', 0.8); p(w(142) + 2, 'whoosh', 0.6); p(w(144), 'boom', 0.45, 0.2); p(w(148), 'whoosh', 0.3, -0.2); p(w(151), 'click', 0.9, -0.2); p(w(154) - 4, 'whoosh', 0.4); p(w(154), 'sparkle', 0.7, 0.2); p(w(154), 'flutter', 0.4, 0.2);
+  p(s(28), 'bubble', 0.4, -0.2); p(w(156), 'splash', 0.65); p(w(156) + 8, 'sparkle', 0.4); p(w(158), 'boing', 0.4); p(w(160), 'clink', 0.5); p(w(160) + 8, 'sparkle', 0.5); p(w(160) + 9, 'chime', 0.4); return c; };
+// one bar = a 24th of the time to the last word, so the last chord lands on "jam"
+const A = [69, 0, 72, 69, 65, 0, 69, 0], B = [67, 0, 70, 67, 64, 0, 60, 0], M = [72, 0, 69, 72, 77, 0, 72, 0];
+export const bars = [['F', 'march', A], ['Bb', 'march', [70, 0, 74, 70, 65, 0, 70, 0]], ['C', 'march', B], ['F', 'march', A], ['F', 'light', M], ['Dm', 'sneak', [62, 0, 0, 65, 0, 0, 69, 0]], ['Gm', 'sneak', [67, 0, 0, 70, 0, 0, 74, 0]], ['A', 'sneak', [69, 0, 0, 73, 0, 0, 64, 0]], ['F', 'light', M], ['Bb', 'light', [70, 0, 74, 70, 77, 0, 74, 0]], ['C', 'light', B], ['Dm', 'sneak', [62, 0, 0, 65, 0, 0, 69, 0]], ['Gm', 'sneak', [67, 0, 0, 70, 0, 0, 74, 0]], ['A', 'rest', [69, 0, 0, 0, 64, 0, 0, 0]], ['F', 'march', A], ['Bb', 'march', [70, 0, 74, 70, 65, 0, 70, 0]], ['C', 'march', B], ['F', 'march', M], ['Bb', 'march', [74, 0, 70, 74, 77, 0, 74, 0]], ['C', 'light', B], ['Dm', 'sneak', [62, 0, 0, 65, 0, 0, 69, 0]], ['Gm', 'sneak', [67, 0, 0, 70, 0, 0, 74, 0]], ['C', 'march', B], ['F', 'march', M], ['F', 'end']];
