@@ -1,0 +1,103 @@
+{
+ "name": "048 The tank that carried a tree",
+ "title": "Why WW2 Tanks Carried a Tree Trunk",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#tanks",
+  "#military",
+  "#shorts"
+ ],
+ "hook": "That log on the back of a WW2 tank was not firewood. Crews chained it across the tracks to climb out of deep mud.\nThe trick is from World War One, and Russian tanks can still carry a log today.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have guessed what the log was for?",
+ "tags": [
+  "ww2 history",
+  "ww2 tanks",
+  "t-34",
+  "soviet tank",
+  "unditching beam",
+  "why tanks carry logs",
+  "tank stuck in mud",
+  "strange ww2 facts",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "A tank stuck on its belly has nothing to push on. Crews chained a log across both tracks, the tracks pulled it underneath, and the tank climbed out over it. The idea came from First World War British tanks.",
+ "alts": [
+  "The Tree That Saved Stuck Tanks",
+  "How a 30 Ton Tank Climbs Out of Mud",
+  "Why Russian Tanks Still Carry a Log"
+ ],
+ "sources": [
+  [
+   "Tank Archives, The Log",
+   "https://www.tankarchives.com/2016/03/the-log.html"
+  ],
+  [
+   "US Army manual TM 21-306 (1946), bellied vehicle, on Lone Sentry",
+   "https://lonesentry.com/blog/tank-driving-field-expedients.html"
+  ],
+  [
+   "Wikipedia, Unditching beam",
+   "https://en.wikipedia.org/wiki/Unditching_beam"
+  ],
+  [
+   "SlashGear, why WW2 tanks carried logs",
+   "https://www.slashgear.com/2270965/why-world-war-2-tanks-carried-logs-purpose/"
+  ]
+ ],
+ "claims": [
+  [
+   "Log chained to both tracks, tracks pull it under, tank moves over it",
+   "US Army manual and Tank Archives",
+   "Good"
+  ],
+  [
+   "Unchain it when it has passed the rear wheels, repeat if still stuck",
+   "US Army manual, Tank Archives for the repeat",
+   "Good"
+  ],
+  [
+   "If not unchained it goes up with the tracks",
+   "Follows from how a track moves, no source says it in words",
+   "Simple logic, our own wording"
+  ],
+  [
+   "First World War British tanks carried an oak beam on the roof, about half a ton",
+   "Wikipedia only",
+   "One source, it names books by Foss and Fletcher"
+  ],
+  [
+   "Soviet designers gave the log an official size",
+   "Tank Archives, from a blueprint",
+   "One source. The blueprint is from a tank made just after the war, so the film gives no date"
+  ],
+  [
+   "Russian tanks can still carry a log",
+   "Wikipedia and Tank Archives",
+   "Good"
+  ],
+  [
+   "Thirty tons",
+   "General figure for the T-34",
+   "A T-34 weighed about 26 to 32 tons depending on the model"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes. The mud splash and the talking tank at the end are jokes."
+ ],
+ "changed": [
+  "The idea said every single tank had one, forty tons and ten feet. Not every tank did, so the film says this tank, and the numbers are left out or corrected."
+ ],
+ "short": [
+  "The 1917 sign is from the date of a photo of the beam."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "Two sources for how the log worked"
+ ],
+ "frame0": "A host stands next to a green tank with a tree trunk tied to its back",
+ "end": "The host hands the tank a log, it drives off and covers them in mud"
+}

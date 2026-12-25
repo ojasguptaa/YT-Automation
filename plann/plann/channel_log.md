@@ -25,3 +25,5 @@
 | 2026-12-25 | Why Tank Crews Lit Fires Under Their Own Tanks | How German tank crews in the winter of 1941 used burning straw to warm frozen engines. |
 | 2026-12-25 | Why This Pink House Had Cannons in Its Garage | How Switzerland hid a fort with cannons inside a pink house near Geneva, beside a line of concrete blocks named after a chocolate bar. |
 | 2026-12-25 | Why British Spies Wore Shoes With Toes | British agents in WW2 got rubber soles shaped like bare feet to hide their boot prints, while real English shoes and matching pyjamas caused trouble in Europe. |
+| 2026-12-25 | Why America Dropped Fake Letters on Bombed Trains | In 1945 American agents dropped bags of fake mail beside bombed German mail trains, hoping the German post would deliver it. |
+| 2026-12-25 | Why WW2 Gunners Plugged Their Clothes Into the Plane | American bomber gunners stood at open windows at minus forty, so they wore an electric suit that plugged into the plane. |

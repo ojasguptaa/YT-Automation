@@ -13,6 +13,8 @@ export * from './props13.js';
 export * from './props14.js';
 export * from './props15.js';
 export * from './props16.js';
+export * from './props17.js';
+export * from './props18.js';
 export const V = (x, y, z) => new THREE.Vector3(x, y, z), UP = V(0, 1, 0), cast = (C, ...n) => n.map((k) => { const c = makeChar(k); C.scene.add(c.group); return c; });
 const fitEnd = (e, k, dx) => ({...e, p: e.p.map((v, i) => e.t[i] + (v - e.t[i]) * k + (i ? 0 : dx)), t: [e.t[0] + dx, e.t[1], e.t[2]]});
 export const camera = (FIT) => (C, f, a, b, f0 = C.start, f1 = C.end) => { const q = C.fit || FIT[C.n] || [1, 1, 0, 0]; X.camMove(C.cam, f, f0, f1, fitEnd({fov: 38, ...a}, q[0], q[2]), fitEnd({fov: 38, ...b}, q[1], q[3])); };
