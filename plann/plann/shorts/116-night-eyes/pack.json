@@ -1,0 +1,96 @@
+{
+ "name": "116 The night mode in your eyes",
+ "title": "Your Eyes Have a Night Mode. Armies Taught It",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#science",
+  "#nightvision",
+  "#shorts"
+ ],
+ "hook": "Your eyes have a night mode, and one tiny light can break it.\nThese are the rules soldiers were taught in 1943.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Try it tonight. Did looking to one side work for you?",
+ "tags": [
+  "ww2 history",
+  "night vision",
+  "how eyes work",
+  "soldier training",
+  "red goggles",
+  "science history",
+  "dark adaptation",
+  "military training",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In February 1943 the US War Department's Intelligence Bulletin explained to soldiers how to use their eyes at night. Eyes need half an hour or more in the dark, a bright light can undo it, one eye should be kept covered if a light must be used, and it is better to look to one side of a thing than straight at it, moving the eyes in short jumps. Lookouts and airmen wore red goggles before night duty, because red light hardly affects the part of the eye that sees in the dark.",
+ "alts": [
+  "Do Not Look Straight at the Enemy",
+  "The Night Rules Every Soldier Learned",
+  "One Tiny Light Can Break Your Eyes"
+ ],
+ "sources": [
+  [
+   "Lone Sentry, Intelligence Bulletin February 1943, Use of Eyes at Night",
+   "https://lonesentry.com/articles/intelligence-report/use-eyes-night.html"
+  ],
+  [
+   "Time, How to See in the Dark (1942)",
+   "https://time.com/archive/6771365/science-how-to-see-in-the-dark"
+  ],
+  [
+   "Wikipedia, Dark adaptor goggles",
+   "https://en.wikipedia.org/wiki/Dark_adaptor_goggles"
+  ]
+ ],
+ "claims": [
+  [
+   "Eyes need about half an hour or more to get used to the dark",
+   "Intelligence Bulletin; Time",
+   "Very good"
+  ],
+  [
+   "A bright flash can undo it",
+   "Intelligence Bulletin",
+   "Very good"
+  ],
+  [
+   "Cover one eye to keep it ready",
+   "Intelligence Bulletin speaks of a patch over one eye",
+   "Good"
+  ],
+  [
+   "The middle of the eye is nearly blind in the dark, the sides see better",
+   "Intelligence Bulletin; Time",
+   "Very good"
+  ],
+  [
+   "Do not stare, move the eyes in short jumps",
+   "Intelligence Bulletin",
+   "Very good"
+  ],
+  [
+   "Lookouts wore red goggles before duty",
+   "Time; Wikipedia",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The big eye with a face, the lamp and the shadow. The bedroom scene at the end."
+ ],
+ "changed": [
+  "The idea was about closing one eye when a flare goes up. The film gives the whole set of rules from the 1943 manual."
+ ],
+ "short": [
+  "How long the eyes need differs from person to person."
+ ],
+ "notes": [
+  "An earlier film touches on red light at night. This one is about the rules for the eyes."
+ ],
+ "gate1": [
+  "pass",
+  "A 1943 army text gives every rule"
+ ],
+ "frame0": "A giant eye fills a night meadow and its pupil grows",
+ "end": "Do not look straight at it, and the shadow behind the bed looks at you"
+}
