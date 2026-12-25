@@ -1,0 +1,103 @@
+{
+ "name": "170 The city that drank its trees",
+ "title": "A Whole City Drank Christmas Trees",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#leningrad",
+  "#vitaminc",
+  "#shorts"
+ ],
+ "hook": "This green drink is not lemonade. It is made from pine needles.\nIn a surrounded city with almost no food, it helped keep one more enemy out.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you drink a glass of pine tree?",
+ "tags": [
+  "ww2 history",
+  "siege of leningrad",
+  "leningrad 1941",
+  "vitamin c",
+  "scurvy",
+  "pine needles",
+  "food history",
+  "survival",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In the winter of 1941 the surrounded city of Leningrad had almost no food, and many people got 125 grams of bread a day. Scurvy threatened too. Scientists at the city's vitamin institute went back to eighteenth century recipes that used pine needles, which hold vitamin C and more of it in winter. Women gathered branches in shifts. The needles were washed, crushed and soaked in acid taken from sweet factories, which gave a sour green drink. People took about 100 to 200 millilitres a day, and around 16 million doses were made in 1942. Hunger still killed hundreds of thousands, but a mass outbreak of scurvy was held off.",
+ "alts": [
+  "The Tree That Stopped Scurvy",
+  "They Made Vitamins Out of Pine Needles",
+  "The Drink That Helped Save a City"
+ ],
+ "sources": [
+  [
+   "Gateway to Russia, How 18th century medicine helped Leningrad",
+   "https://gw2ru.com/history/3466-how-18th-century-medicine-helped-leningrad"
+  ],
+  [
+   "Redalyc, article on the vitamin work in besieged Leningrad",
+   "https://www.redalyc.org/journal/4960/496055771004/html/"
+  ],
+  [
+   "Wikipedia, Effect of the siege of Leningrad on the city",
+   "https://en.wikipedia.org/wiki/Effect_of_the_siege_of_Leningrad_on_the_city"
+  ]
+ ],
+ "claims": [
+  [
+   "125 grams of bread a day for many people",
+   "Wikipedia and Gateway to Russia",
+   "Very good"
+  ],
+  [
+   "The vitamin institute used 18th century pine needle recipes",
+   "Gateway to Russia and Redalyc",
+   "Very good"
+  ],
+  [
+   "More vitamin C in winter needles",
+   "Gateway to Russia",
+   "Good"
+  ],
+  [
+   "Women gathered branches in shifts",
+   "Gateway to Russia",
+   "Good"
+  ],
+  [
+   "Acid from sweet factories",
+   "Gateway to Russia",
+   "Good"
+  ],
+  [
+   "About 16 million doses in 1942",
+   "Gateway to Russia and Redalyc",
+   "Very good"
+  ],
+  [
+   "A scurvy epidemic was prevented",
+   "Gateway to Russia",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The Christmas tree with a face, the walking tooth and the bottle with a face. All characters."
+ ],
+ "changed": [
+  "The idea is told with the hunger around it, so the trick is not made to look like a full rescue."
+ ],
+ "short": [
+  "The script says Christmas trees. The needles came from pine and other conifers in the forests near the city.",
+  "The script says scurvy never took the city. Cases did happen, but not a mass epidemic."
+ ],
+ "notes": [
+  "The hunger is shown with one slice of bread and with candles. No bodies are shown.",
+  "This is history and not health advice. Some conifers are poisonous, so do not try it at home."
+ ],
+ "gate1": [
+  "pass",
+  "Core story in the first two sources"
+ ],
+ "frame0": "A Christmas tree with a face is squeezed over a giant glass",
+ "end": "The star drops onto the tree and it smiles"
+}
