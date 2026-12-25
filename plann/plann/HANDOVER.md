@@ -36,12 +36,10 @@ Each maker writes only in its own short folder and its own `brand/world/propsNN.
 
 `tools/pack.mjs` packs a film for drawing with esbuild (12 seconds and little memory). The old way needed minutes when memory was full. Set `SHORT_PACK=webpack` to use the old way. After an update of Remotion, `engine/page.html` must be made again from a webpack bundle.
 
-## State on 25 Dec 2026, about 16:00 (usage limit reached here)
-- Finished: 40 Shorts in WATCH_ALL.html, the last one is 100-bread-army.
-- Rendering or waiting in tools/queue.txt, all pictures checked: 060, 042, 015, 066, 075, 050, 026. queue2.sh stops when the queue is empty; restart it with `bash tools/turn.sh look bash tools/queue2.sh`.
-- After each render: checks.sh, thumbs.sh (cover frames: 060 45, 042 100, 015 122, 066 53, 026 94; 075 and 050 not chosen yet), look at the cover, gallery.py, save.sh.
-- 041-disney-gun (replaces idea 41): first pictures viewed, faults fixed, second pictures in v2 still to be viewed, then queue.
-- 086-toggle-rope (replaces idea 86): first pictures in v1 not viewed yet, then fix and queue.
-- 075 replaces the soap pistol idea, 050 is the tea burner. New props: props34 to props37.
-- Ideas still open: 52, 71, 68, 92, 39, 70, 6, 33. Weak: 84.
+## State on 25 Dec 2026, evening
+- The first PDF is at its end: every idea is made, changed into a true story, or skipped with a reason in `batch_report.md`.
+- 51 Shorts in total. The last three to render are 086-toggle-rope, 070-saved-pee and 068-bent-gun (see tools/queue.txt). queue2.sh stops when the queue is empty; restart it with `bash tools/turn.sh look bash tools/queue2.sh`.
+- After each render: checks.sh, thumbs.sh, look at the cover, gallery.py, save.sh.
+- New props: props34 to props39. `cellRoom` in props28.js now also has kinds `clinic` (green ward) and `labo` (yellow laboratory).
+- Next: the second PDF, `part 2` in ideas.json, starting with checking which ideas hold up.
 - Nothing uploaded.

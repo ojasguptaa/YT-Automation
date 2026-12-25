@@ -1,0 +1,111 @@
+{
+ "name": "068 The gun with a bent barrel",
+ "title": "WW2 Germany Built a Gun That Shot Around Corners",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#engineering",
+  "#inventions",
+  "#shorts"
+ ],
+ "hook": "This gun is bent on purpose. It was made to look around a corner so the soldier did not have to.\nThere was one small problem. Bullets like to go straight.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you trust a gun with a bend in it?",
+ "tags": [
+  "ww2 history",
+  "krummlauf",
+  "bent barrel gun",
+  "weird ww2 inventions",
+  "failed inventions",
+  "ww2 engineering",
+  "german ww2 inventions",
+  "strange ww2 facts",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "The Krummlauf was a curved barrel for a German assault rifle, with a small mirror sight, made to fire around cover. A ninety degree version was made for tank roofs. Many bullets broke up in the bend and the barrel wore out fast.",
+ "alts": [
+  "The Gun That Was Bent on Purpose",
+  "Why Bullets Hated This WW2 Invention",
+  "They Bent a Gun to See Around Corners"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Krummlauf",
+   "https://en.wikipedia.org/wiki/Krummlauf"
+  ],
+  [
+   "The Armory Life, The Krummlauf StG44, quotes a US Ordnance report of July 1945",
+   "https://www.thearmorylife.com/nazi-secret-weapon-the-krummlauf-stg44/"
+  ],
+  [
+   "Sandboxx, bent barrel rifle",
+   "https://www.sandboxx.us/news/gear/this-bent-barrel-rifle-was-one-of-nazi-germanys-most-weird-weapons/"
+  ],
+  [
+   "Forgotten Weapons, Krummlauf",
+   "https://www.forgottenweapons.com/krummlauf-curved-barrel-stg44-at-ria/"
+  ]
+ ],
+ "claims": [
+  [
+   "A curved barrel for an assault rifle, to fire around cover",
+   "All four",
+   "Very good"
+  ],
+  [
+   "Thirty degree version with a mirror sight",
+   "Wikipedia, Armory Life",
+   "Good"
+  ],
+  [
+   "Ninety degree version for armoured vehicles, against soldiers close by",
+   "All four",
+   "Very good"
+  ],
+  [
+   "Many bullets broke up in the bend",
+   "Wikipedia, Armory Life, Sandboxx",
+   "Very good"
+  ],
+  [
+   "About three hundred shots for the thirty degree barrel",
+   "Wikipedia, Sandboxx",
+   "Good"
+  ],
+  [
+   "The inventor claimed six thousand",
+   "Armory Life, from the US report",
+   "One page, quotes the report"
+  ],
+  [
+   "The tank version nearly spun the shooter around",
+   "Armory Life, from the US report, which says almost ninety degrees",
+   "One page. The script says nearly spun him around, which is a little loose"
+  ],
+  [
+   "The report called the ninety degree bend apparently impractical",
+   "Armory Life, from the US report",
+   "One page, quotes the report"
+  ]
+ ],
+ "invented": [
+  "The gun with eyes, the talking bullet, the armchair, the last joke and all characters."
+ ],
+ "changed": [
+  "The idea was about mirrors tied to bayonets, which has no good source. This film tells the documented story of the other way to look around a corner."
+ ],
+ "short": [
+  "The same report called the thirty degree version believed to be practical. The film only gives the verdict on the tank version.",
+  "No page describes a certain use in battle, so the film does not claim one."
+ ],
+ "notes": [
+  "No building or firing instructions are given. No party symbols are shown."
+ ],
+ "gate1": [
+  "pass",
+  "Two or more sources for the gun, the bend and the broken bullets. The test details lean on one page that quotes the report"
+ ],
+ "frame0": "A soldier stares at a rifle with eyes whose barrel is about to bend",
+ "end": "He pushes his friend around the corner first"
+}

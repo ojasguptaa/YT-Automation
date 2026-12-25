@@ -43,17 +43,19 @@ Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md h
 | 72 | Could not be verified |
 | 9, 59 | Only part of the idea holds up |
 | 28, 77, 91 | Show how to make improvised weapons, which is risky on YouTube |
-
-## Possible later, need more sources
-18, 22, 35 (thin), 70, 71, 95 (too few good pages read about the fake coupons). Idea 6 and all numbers not listed here have not been checked yet.
-
-## Looked at on 25 December
-| Idea | What was found |
-|---|---|
+| 6, 33, 39, 52, 71, 92 | Final look on 25 December: only forums, First World War or retold popular pages, no solid WW2 source |
 | 44 | No WW2 source for glowing fungus on helmets |
-| 20 | White sheets across streets: known from newer wars, no WW2 source found yet |
-| 18, 22 | Mostly popular websites, too thin |
-| 89 | Damp blankets against gas are likely, needs one more good source |
-| 52, 71 | Grenade hole and bent trenches are real, kept in reserve |
-| 86 | The Naples post office was a real trap, but a rope trick source is missing and people died |
-| 35, 57 | Improvised weapons, avoid |
+| 20 | White sheets across streets are known from newer wars, no WW2 source found |
+| 18, 22, 95 | Mostly popular websites, too few good pages |
+| 89 | Damp blankets against gas are likely, but only one good source |
+| 35, 57 | Improvised weapons |
+| 34, 38, 47, 53, 56, 62, 73, 76, 80, 81, 84, 85, 94 | Checked on 25 December, sources too weak or the story does not work as told |
+
+## The last ones made on 25 December
+- 15: became the story of soldiers who darkened their faces with cocoa and other things.
+- 50: became the desert tea burner, a tin with petrol and sand.
+- 41: became the Disney training film about the Boys rifle.
+- 75: a soap pistol had no source, so it became the fake sergeant of Colditz.
+- 86: the rope trick had no source, so it became the Commando toggle rope bridge.
+- 68: mirrors on bayonets had no source, so it became the Krummlauf, the gun with a bent barrel.
+- 70: sugar on wounds had no good wartime source, so it became penicillin recycled from urine and the melon of Peoria.
