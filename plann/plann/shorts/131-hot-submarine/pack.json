@@ -1,0 +1,112 @@
+{
+ "name": "131 The submarine that held its breath for 38 hours",
+ "title": "This Submarine Held Its Breath for 38 Hours",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#submarine",
+  "#survival",
+  "#shorts"
+ ],
+ "hook": "No fans, no fresh air, 125 degrees, and hunters above.\nThen the crew of USS Puffer took a vote.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "How would you have voted: up and fight, or wait?",
+ "tags": [
+  "ww2 history",
+  "uss puffer",
+  "submarine",
+  "depth charges",
+  "us navy",
+  "pacific war",
+  "survival story",
+  "38 hours",
+  "true story",
+  "animated history"
+ ],
+ "summary": "On 9 October 1943 the American submarine USS Puffer attacked a Japanese ship and was then hunted by two small escorts. She stayed deep, below 500 feet, for about 38 hours. To stay quiet the ventilation and cooling were switched off. The temperature in one room reached 125 degrees Fahrenheit, the air went bad and many men were sick. The crew was asked to vote on giving up the ship, fighting or waiting, and they waited. She came up at night, slipped past an escort and reached Australia. The study that followed noted that the men who coped best were not the usual leaders but the ones who had work to do.",
+ "alts": [
+  "38 Hours Under Water With No Fresh Air",
+  "The Submarine Crew That Took a Vote",
+  "Too Hot, Too Quiet, Too Deep"
+ ],
+ "sources": [
+  [
+   "US Navy, War Damage Report 58, on the HyperWar site",
+   "https://www.ibiblio.org/hyperwar/USN/rep/WDR/WDR58/WDR58-21.html"
+  ],
+  [
+   "Naval Submarine League, article on USS Puffer",
+   "https://archive.navalsubleague.org/?p=4698"
+  ],
+  [
+   "Wikipedia, USS Puffer (SS-268)",
+   "https://en.wikipedia.org/wiki/USS_Puffer_(SS-268)"
+  ]
+ ],
+ "claims": [
+  [
+   "October 1943, attacked a ship, then hunted by two small escorts",
+   "Wikipedia USS Puffer; War Damage Report 58",
+   "Very good"
+  ],
+  [
+   "More than 500 feet down for about 38 hours",
+   "Naval Submarine League; War Damage Report 58",
+   "Very good"
+  ],
+  [
+   "Fans and cooling stopped to stay silent",
+   "War Damage Report 58",
+   "Very good"
+  ],
+  [
+   "125 degrees Fahrenheit",
+   "War Damage Report 58, in the manoeuvring room",
+   "Very good"
+  ],
+  [
+   "Bad air, sickness and headaches",
+   "War Damage Report 58",
+   "Very good"
+  ],
+  [
+   "The men were told to lie in their bunks",
+   "Naval Submarine League",
+   "Good"
+  ],
+  [
+   "The crew voted between giving up, fighting and waiting",
+   "Naval Submarine League",
+   "Good"
+  ],
+  [
+   "She escaped past a waiting escort at night",
+   "Naval Submarine League",
+   "Good"
+  ],
+  [
+   "Those who coped best were not the usual leaders",
+   "Naval Submarine League",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The face of the submarine. The voting box. All characters. What each man does on screen."
+ ],
+ "changed": [
+  "The idea spoke of banging pots to fool sonar, which has no good source. This is a documented story of the opposite, staying silent."
+ ],
+ "short": [
+  "125 degrees was measured in one hot room, not everywhere.",
+  "Kept busy is short for the men who had work to do during the dive."
+ ],
+ "notes": [
+  "The often told story that the whole crew was split up afterwards is disputed, so it is left out."
+ ],
+ "gate1": [
+  "pass with a note",
+  "The vote is told by one detailed source"
+ ],
+ "frame0": "A submarine with puffed red cheeks holds its breath under water",
+ "end": "The boat's crew keeps busy with a wrench and buckets"
+}
