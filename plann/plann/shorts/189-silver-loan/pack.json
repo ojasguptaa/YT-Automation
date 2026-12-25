@@ -1,0 +1,101 @@
+{
+ "name": "189 The army that borrowed 13,000 tons of silver",
+ "title": "The US Army Borrowed 13,000 Tons of Silver",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#silver",
+  "#science",
+  "#shorts"
+ ],
+ "hook": "The American army once borrowed more than thirteen thousand tons of silver.\nIt was wire for giant magnets, and nearly all of it came back.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have lent it to them?",
+ "tags": [
+  "ww2 history",
+  "manhattan project",
+  "oak ridge",
+  "us treasury",
+  "silver",
+  "calutron",
+  "true story",
+  "american history",
+  "science history",
+  "animated history"
+ ],
+ "summary": "In 1942 the secret factory at Oak Ridge in Tennessee needed giant magnets, and copper for the wire was short because shells needed it. The army borrowed silver from the Treasury instead. The Treasury official answered that they did not speak of tons of silver, only of troy ounces. The bars were cast, pressed into strips and wound into coils, with guards on the trains. Machines and floors were scrubbed so that no crumb was lost. The plant helped to make the material for the first atomic bomb. The last silver went home in 1970, and less than one part in two thousand was missing.",
+ "alts": [
+  "We Do Not Speak of Tons of Silver",
+  "The Magnets Made of Treasury Silver",
+  "They Borrowed a Mountain of Silver and Gave It Back"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Y-12 National Security Complex",
+   "https://en.wikipedia.org/wiki/Y-12_National_Security_Complex"
+  ],
+  [
+   "Inside Science, Silver crucial for WWII bomb",
+   "https://www.aip.org/inside-science/silver-crucial-for-wwii-bomb"
+  ],
+  [
+   "Wikipedia, Calutron",
+   "https://en.wikipedia.org/wiki/Calutron"
+  ]
+ ],
+ "claims": [
+  [
+   "More than 13,000 tons of silver borrowed from the Treasury",
+   "All three sources, 13,300 to 14,700 tons depending on the source",
+   "Very good"
+  ],
+  [
+   "Used for magnet windings because copper was short",
+   "All three sources",
+   "Very good"
+  ],
+  [
+   "The remark about troy ounces",
+   "Wikipedia, both articles",
+   "Very good"
+  ],
+  [
+   "Cast, rolled into strips and wound into coils",
+   "Calutron article",
+   "Good"
+  ],
+  [
+   "Guarded trains, scrubbed machines and floors",
+   "Inside Science and coin history sources",
+   "Good"
+  ],
+  [
+   "Last silver returned in 1970",
+   "Y-12 article",
+   "Very good"
+  ],
+  [
+   "Less than one part in 2,000 lost",
+   "Reported as under 0.036 percent",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces of the officials, the vault door, the scale on the desk."
+ ],
+ "changed": [
+  "The idea was about coins on mortar tubes, which could not be backed up. This true story of borrowed silver replaced it."
+ ],
+ "short": [
+  "The film says the factory helped to make the bomb. It separated uranium for the first bomb used in war."
+ ],
+ "notes": [
+  "No scene shows the bomb in use."
+ ],
+ "gate1": [
+  "pass",
+  "Sources agree on the main points, tonnage varies with the kind of ton"
+ ],
+ "frame0": "A tower of silver bars with a face in front of a vault door",
+ "end": "A friend holds a pen and looks at the owner"
+}
