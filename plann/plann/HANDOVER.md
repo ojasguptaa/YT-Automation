@@ -1,6 +1,6 @@
 # Handover: WW2 Shorts, night of 24 December 2026
 
-Working folder: this one. One folder per Short under `shorts/NNN-name/` (NNN = the idea's number in the first PDF). No uploading or publishing until the person says so.
+Working folder: this one. One folder per Short under `shorts/NNN-name/` (NNN = the idea number, `episode` in ideas.json: 1 to 100 first PDF, 101 to 200 second PDF). The owner chose automatic scheduling, three a day (13:00, 17:00, 20:30 India time), on 25 December. `python scripts/schedule.py --go` puts finished Shorts into the next free times. YouTube takes about 10 uploads a day, so a "STOPPED ... uploadLimitExceeded" is normal until about 30 December. Do not change final.mp4 or metadata.json of a Short that has uploaded.json.
 
 ## Where things stand
 See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch_report.md` lists ideas that were skipped and why.
@@ -38,8 +38,8 @@ Each maker writes only in its own short folder and its own `brand/world/propsNN.
 
 ## State on 25 Dec 2026, evening
 - The first PDF is at its end: every idea is made, changed into a true story, or skipped with a reason in `batch_report.md`.
-- 51 Shorts in total. The last three to render are 086-toggle-rope, 070-saved-pee and 068-bent-gun (see tools/queue.txt). queue2.sh stops when the queue is empty; restart it with `bash tools/turn.sh look bash tools/queue2.sh`.
+- The first PDF gave 51 Shorts, all finished. Second PDF in work: 111, 112, 113, 119, 137, 162, 178. queue2.sh stops when the queue is empty; restart it with `bash tools/turn.sh look bash tools/queue2.sh`.
 - After each render: checks.sh, thumbs.sh, look at the cover, gallery.py, save.sh.
-- New props: props34 to props39. `cellRoom` in props28.js now also has kinds `clinic` (green ward) and `labo` (yellow laboratory).
+- New props: props34 to props41 (40: rats, boiler, clicker, sack dummy; 41: pigeon, folding fighter, rooftop town, brick wall that opens). `cellRoom` in props28.js now also has kinds `clinic` (green ward) and `labo` (yellow laboratory).
 - Next: the second PDF, `part 2` in ideas.json, starting with checking which ideas hold up.
-- Nothing uploaded.
+- Uploads: `python scripts/schedule.py --list` shows what YouTube has. Another thread runs it each evening.

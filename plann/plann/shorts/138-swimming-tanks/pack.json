@@ -1,0 +1,101 @@
+{
+ "name": "138 The tank in a canvas skirt",
+ "title": "How They Made a 30 Ton Tank Swim",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#dday",
+  "#tanks",
+  "#shorts"
+ ],
+ "hook": "A canvas skirt, 36 rubber tubes and two small propellers.\nThat is how a Sherman tank swam to Normandy.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you ride a tank held up by canvas?",
+ "tags": [
+  "ww2 history",
+  "dd tank",
+  "sherman tank",
+  "duplex drive",
+  "d-day",
+  "omaha beach",
+  "utah beach",
+  "nicholas straussler",
+  "swimming tank",
+  "animated history"
+ ],
+ "summary": "Nicholas Straussler, an engineer born in Hungary, found a way to make a tank float. A folding canvas screen went round it, held up by rubber tubes full of compressed air. Two propellers drove it at the speed of a slow jog. On D-Day at Utah Beach 27 of 28 reached the sand. At Omaha the sea was far too rough, and 27 of the 29 tanks launched by one battalion sank. Many crew members were lost. On other beaches they came ashore, dropped the canvas and began to fire.",
+ "alts": [
+  "The Tank That Wore a Skirt",
+  "Why This Tank Did Not Sink",
+  "Donald Duck Tanks Were Real"
+ ],
+ "sources": [
+  [
+   "Wikipedia, DD tank",
+   "https://en.wikipedia.org/wiki/DD_tank"
+  ],
+  [
+   "Wikipedia, Nicholas Straussler",
+   "https://en.wikipedia.org/wiki/Nicholas_Straussler"
+  ],
+  [
+   "The Tank Museum, How to invent a DD tank",
+   "https://tankmuseum.org/?p=48478"
+  ]
+ ],
+ "claims": [
+  [
+   "Straussler, born in Hungary, invented the screen",
+   "Wikipedia, Tank Museum",
+   "Very good"
+  ],
+  [
+   "36 rubber tubes filled with bottled air",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Speed of about 4 knots, 7 km/h",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Called Donald Duck tanks",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Utah: 27 of 28 landed",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Omaha: 29 launched, 27 sank",
+   "Wikipedia, 741st Tank Battalion",
+   "Very good"
+  ],
+  [
+   "Built for waves of one foot, met waves of six",
+   "Wikipedia",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The tanks with eyes, the engineer's look, the sound of the duck and all characters."
+ ],
+ "changed": [
+  "The film shows the turret above the canvas so viewers can see it is a tank. The real canvas stood higher and hid it."
+ ],
+ "short": [
+  "Omaha is told for one battalion, the 741st. Another battalion was landed straight on the beach."
+ ],
+ "notes": [
+  "Straussler is not a likeness."
+ ],
+ "gate1": [
+  "pass",
+  "Numbers follow the common account"
+ ],
+ "frame0": "A tank in a canvas skirt swims towards the viewer",
+ "end": "The swimming tank hops on the wave"
+}

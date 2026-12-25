@@ -1,0 +1,92 @@
+{
+ "name": "167 The torpedo with ears",
+ "title": "The Torpedo That Listened for Ships",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#submarine",
+  "#engineering",
+  "#shorts"
+ ],
+ "hook": "In 1943 German submarines had a torpedo that followed sound.\nThe answer was not silence. It was metal pipes dragged behind the ship.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have thought of making more noise?",
+ "tags": [
+  "ww2 history",
+  "foxer decoy",
+  "acoustic torpedo",
+  "gnat torpedo",
+  "battle of the atlantic",
+  "u-boat",
+  "convoy",
+  "royal navy",
+  "naval history",
+  "animated history"
+ ],
+ "summary": "In September 1943 German submarines used a new torpedo that steered towards the sound of a ship's propeller. Nine ships were lost in one convoy battle. The Allies answered with a noise maker called Foxer: metal pipes towed about 200 metres behind the ship, far louder than a propeller. The torpedo went for the pipes. It also drowned the crew's own listening gear and wore out quickly. About 700 of the torpedoes were fired and only about 77 hit.",
+ "alts": [
+  "How to Fool a Torpedo with Pipes",
+  "The Loudest Way to Hide a Ship",
+  "Only 77 of 700 Hit"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Foxer",
+   "https://en.wikipedia.org/wiki/Foxer"
+  ],
+  [
+   "US Navy wartime report, Antisubmarine Warfare, chapter 15",
+   "https://www.ibiblio.org/hyperwar/USN/rep/ASW-51/ASW-15.html"
+  ]
+ ],
+ "claims": [
+  [
+   "The torpedo followed propeller sound, first big use September 1943",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "Nine ships lost in one battle",
+   "US Navy report: three escorts and six merchant ships, 20 to 22 September",
+   "Very good"
+  ],
+  [
+   "Metal pipes towed about 200 metres behind",
+   "Both sources, about 200 yards",
+   "Good"
+  ],
+  [
+   "Much louder than the propeller",
+   "US Navy report",
+   "Very good"
+  ],
+  [
+   "The ship's own sonar could not hear",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "About 700 fired, 77 hits",
+   "US Navy report",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The torpedo with ears, the pipes with a mouth, and all characters."
+ ],
+ "changed": [
+  "The idea speaks of towing submarines with noise makers. The record shows ships towing noise makers against torpedoes, so the film tells that."
+ ],
+ "short": [
+  "Not all of the nine ships are certain to have been hit by this one kind of torpedo."
+ ],
+ "notes": [
+  "The figures are wartime estimates, so the film says around and about."
+ ],
+ "gate1": [
+  "pass",
+  "Numbers from a US Navy report"
+ ],
+ "frame0": "A torpedo with wiggling ears looks up at a ship",
+ "end": "The pipes shout behind the ship and the torpedo turns away"
+}
