@@ -1,8 +1,8 @@
 // Props for 108 (fake guns), 131 (hot submarine), 157 (church bomb), 159 (island ship) and 182 (leaky pen).
 import * as THREE from 'three';
-import {plain, box, cyl, mesh, group, glow, lit, tex, hash, PAL, INK} from './kit.js';
+import {plain, box, cyl, mesh, group, glow, hash, PAL} from './kit.js';
 import {eyes} from './props36.js';
-const sph = (r, c, x = 0, y = 0, z = 0, sx = 1, sy = 1, sz = 1) => mesh(new THREE.SphereGeometry(r, 26, 18).scale(sx, sy, sz), typeof c === 'string' ? plain(c) : c, x, y, z), lay = (m, q = 'x') => { m.rotation[q] = Math.PI / 2; return m; };
+const INK = PAL.ink, sph = (r, c, x = 0, y = 0, z = 0, sx = 1, sy = 1, sz = 1) => mesh(new THREE.SphereGeometry(r, 26, 18).scale(sx, sy, sz), typeof c === 'string' ? plain(c) : c, x, y, z), lay = (m, q = 'x') => { m.rotation[q] = Math.PI / 2; return m; };
 // gun on two wheels seen from the front quarter, barrel toward the viewer and to the right. real: steel, else a tree trunk
 export function wheelGun(s = 1, real = false) { const c = plain(real ? '#7a8a5a' : '#c08a4c'), d = plain(real ? '#4a5838' : '#8a5a30'), k = plain('#3a3048'), F = eyes(0.1, 0.12), B = new THREE.Group(), wh = [-1, 1].map((q) => { const w = group(mesh(new THREE.TorusGeometry(0.33, 0.055, 12, 36), real ? k : d), cyl(0.07, 0.07, 0.1, d, 0, 0, 0, 16).rotateX(Math.PI / 2), ...[0, 1, 2, 3].map((i) => { const b = box(0.6, 0.045, 0.04, c); b.rotation.z = i * Math.PI / 4; return b; })); w.position.set(q * 0.42, 0.36, 0.08); w.rotation.y = q * 0.28; return w; });
   B.add(lay(cyl(0.115, 0.13, 1.35, c, 0, 0, 0.55, 26)), lay(cyl(0.135, 0.135, 0.1, d, 0, 0, 1.2, 26)), mesh(new THREE.CircleGeometry(0.1, 28), plain(real ? '#241830' : '#e8c48a'), 0, 0, 1.256));
