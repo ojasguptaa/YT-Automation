@@ -1,0 +1,92 @@
+{
+ "name": "177 The plane gun that shot tanks",
+ "title": "Why Is This Plane Gun Aiming at a Tank?",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#tanks",
+  "#rommel",
+  "#shorts"
+ ],
+ "hook": "This giant gun was built to shoot down planes. In May 1940 German shells bounced off British Matilda tanks, so its crew wound the barrel down.\nIt became one of the most feared tank guns of the war.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Tank fans, was the 88 the best gun of the war?",
+ "tags": [
+  "ww2 history",
+  "88mm gun",
+  "flak 88",
+  "matilda tank",
+  "battle of arras",
+  "rommel",
+  "dunkirk",
+  "ww2 tanks",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In May 1940 British tanks attacked the German flank near Arras. Ordinary German anti-tank shells bounced off the slow, thick Matilda. Erwin Rommel had every gun he could find lined up, including 88 mm anti-aircraft guns. A gun made to throw a shell miles into the sky fires it very fast, and that speed goes through armour. One battery stopped 24 tanks in a few minutes. The attack failed but it alarmed the German command and added to the reasons for the halt before Dunkirk.",
+ "alts": [
+  "Shells Bounced Off, So They Used the Sky Gun",
+  "The Gun That Was Meant to Look Up",
+  "Ping. Ping. Ping."
+ ],
+ "sources": [
+  [
+   "Wikipedia, 8.8 cm Flak 18/36/37/41",
+   "https://en.wikipedia.org/wiki/8.8_cm_Flak_18/36/37/41"
+  ],
+  [
+   "Wikipedia, Battle of Arras (1940)",
+   "https://en.wikipedia.org/wiki/Battle_of_Arras_(1940)"
+  ]
+ ],
+ "claims": [
+  [
+   "88 mm gun designed against aircraft",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "Matilda slow, armour too thick for the normal German gun",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "Rommel lined up every gun himself",
+   "Arras page",
+   "Very good"
+  ],
+  [
+   "24 tanks in a few minutes",
+   "Flak page, one battery",
+   "Good"
+  ],
+  [
+   "Attack failed, alarmed Hitler, tanks were told to stop",
+   "Arras page. Historians still argue about how much it mattered",
+   "Good"
+  ],
+  [
+   "Pause helped the Allies escape from Dunkirk",
+   "Arras page",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces on the guns, tanks and shells, the snail and the pigeon."
+ ],
+ "changed": [
+  "None. The idea holds up."
+ ],
+ "short": [
+  "Both sources are encyclopedia pages. The 88 had also hit tanks in the Spanish war, which the film leaves out. Most feared is a common judgement, not a measurement."
+ ],
+ "notes": [
+  "No soldier is shown hurt."
+ ],
+ "gate1": [
+  "pass",
+  "Core story in both sources"
+ ],
+ "frame0": "A huge gun looks at the sky while a plane passes",
+ "end": "The gun finally looks up and a pigeon lands on it"
+}

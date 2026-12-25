@@ -1,0 +1,103 @@
+{
+ "name": "160 The language that became a code",
+ "title": "This WW2 Code Was Never Broken",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#navajo",
+  "#codetalkers",
+  "#shorts"
+ ],
+ "hook": "The enemy heard every word of these secret orders and understood nothing.\nThe code was built from a language its speakers had been punished for using at school.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "What would you call a submarine in your language?",
+ "tags": [
+  "ww2 history",
+  "navajo code talkers",
+  "code talkers",
+  "iwo jima",
+  "us marines",
+  "secret code",
+  "native american history",
+  "philip johnston",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Philip Johnston, an engineer who grew up among the Navajo, suggested their language as a radio code in 1942. In a test, Navajo speakers did in about 20 seconds what a machine needed 30 minutes for. Twenty nine Navajo Marines built the code: a submarine was an iron fish, a bomber was a buzzard, a destroyer was a shark. At Iwo Jima six code talkers sent and received over 800 messages without error. The programme stayed secret until 1968. Many of the men had gone to schools where speaking their own language was punished.",
+ "alts": [
+  "Iron Fish Means Submarine",
+  "The Code Nobody Could Break",
+  "They Were Punished for This Language"
+ ],
+ "sources": [
+  [
+   "National WWII Museum, American Indian Code Talkers",
+   "https://www.nationalww2museum.org/war/articles/american-indian-code-talkers"
+  ],
+  [
+   "Wikipedia, Code talker",
+   "https://en.wikipedia.org/wiki/Code_talker"
+  ]
+ ],
+ "claims": [
+  [
+   "Johnston, an engineer raised among the Navajo, proposed it in 1942",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "20 seconds against 30 minutes for a machine",
+   "Wikipedia, on the 1942 demonstration",
+   "Good"
+  ],
+  [
+   "29 Navajo men made the code",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "Iron fish, buzzard, shark, ant for A",
+   "Wikipedia. The museum also describes the word system",
+   "Good"
+  ],
+  [
+   "Other Navajo speakers could not follow it",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Iwo Jima, six men, over 800 messages, no errors",
+   "Wikipedia, quoting Major Howard Connor",
+   "Good"
+  ],
+  [
+   "Secret until 1968",
+   "Both sources",
+   "Very good"
+  ],
+  [
+   "Many had been punished at school for their language",
+   "Museum, about code talkers in general",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The submarine with a fish tail, the bird bomber, the shark ship and the ant on the desk. All characters."
+ ],
+ "changed": [
+  "The idea is told as the story of the language itself, not only of the code."
+ ],
+ "short": [
+  "The script says sent over 800 messages. The quoted report says sent and received."
+ ],
+ "notes": [
+  "The Navajo men are drawn as ordinary Marines, with respect. No costume jokes.",
+  "The school scene is quiet and not played for laughs."
+ ],
+ "gate1": [
+  "pass",
+  "Core story in both sources"
+ ],
+ "frame0": "A Marine reads orders into a radio while an enemy listens in",
+ "end": "The Marine and a boy stand together, unbroken"
+}
