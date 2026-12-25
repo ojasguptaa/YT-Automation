@@ -6,3 +6,5 @@ calls=set(re.findall(r"(?<![.\w$])([A-Za-z_$][\w$]*)\(",t)); known={'if','for','
 decl=set(re.findall(r"(?:const|let|var|,|\(|\{|\[)\s*([A-Za-z_$][\w$]*)",t))
 pat=lambda n: re.search(r"(?:\b(?:const|let|function)\s+|[,{(\[]\s*(?:const\s+)?|\.\.\.)"+re.escape(n)+r"\b(?!\s*\()",t)
 print([c for c in sorted(calls-known) if not pat(c)])
+base=set(re.findall(r"^\s{2}(\w+):",open('brand/characters/chars.js',encoding='utf8').read(),re.M))|set(re.findall(r"(\w+): \{(?:\.\.\.CAST|\.\.\.)",s))
+used=set(n for m in re.findall(r"\b(?:men|mk|mkc|cast)\(C((?:, *'\w+')+)\)",s) for n in re.findall(r"'(\w+)'",m)); print('unknown characters:',sorted(used-base))
