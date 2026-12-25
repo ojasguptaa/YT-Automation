@@ -2,7 +2,7 @@
 
 Measured on the delivered file, `final.mp4`, 25 December 2026.
 
-**Result: 14 pass, 6 partial or failed.**
+**Result: 15 pass, 5 partial or failed.**
 
 | # | Check | Result | Evidence |
 |---|---|---|---|
@@ -20,8 +20,8 @@ Measured on the delivered file, `final.mp4`, 25 December 2026.
 | 12 | Look within STYLE.md | pass | {'L50': 51.3, 'L5': 15.7, 'L95': 92.5, 'C90': 54.4, 'b': 10.1, 'shadow_b': -6.0} |
 | 13 | Characters on brand | pass, own judgement | Same cast library as 001 |
 | 14 | Mute test | own judgement only | No outside reviewer has seen it |
-| 15 | Captions match, 1-3 words | pass | 71 captions; words per caption {1: 14, 2: 17, 3: 40} ; most words 3 ; same words as script: True ; shortest on screen 2 frames |
-| 16 | -14 LUFS, voice clear | partial | -14.1 LUFS, peak -2.0 dBFS. words 168  median 17.7 dB above  / under 6 dB: 19  under 0 dB: 3 |
+| 15 | Captions match, 1-3 words | pass | 71 captions; words per caption {1: 14, 2: 17, 3: 40} ; most words 3 ; same words as script: True ; shortest on screen 8 frames |
+| 16 | -14 LUFS, voice clear | pass by meter | -14.0 LUFS, peak -2.0 dBFS. words 168  median 17.5 dB above  / under 6 dB: 18  under 0 dB: 0 |
 | 17 | Format and length | pass | 1080x1920, 30 fps, H.264 + AAC, 1686 frames, 56.2 s |
 | 18 | Ending lands on the last word | pass, own judgement | The sailors start rubbing all over again on "again" |
 | 19 | Nothing from another channel | pass | Characters, sets, effects and music are made in code here. Font: Grandstander, SIL Open Font License |

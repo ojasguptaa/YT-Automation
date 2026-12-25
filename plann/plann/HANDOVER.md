@@ -25,7 +25,8 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 - Rendering uses the RTX 4060 through a change in `engine/node_modules/@remotion/renderer/dist/open-browser.js`. The original is `engine/open-browser.original.js`. Reinstalling node_modules removes the change and rendering goes back to the slow Intel chip.
 
 - `python tools/gallery.py` writes `WATCH_ALL.html`: one page to play every finished Short, with its title, description, tags and weaker facts. Run it again after each new film.
-- Newest props: props17.js (propellers, jet, snail), props18.js (tree log, tank with a log, mud), props19.js (sandbag tank, big sandbag, rocket, elephant, umbrella). `patton` is in chars.js.
+- Newest props: props17.js (propellers, jet, snail), props18.js (tree log, tank with a log, mud), props19.js (sandbag tank, big sandbag, rocket, elephant, umbrella). props20.js (deck wires, tail hook, biplane, bike tubes, deck fence). `patton`, `ely` and `elyc` are in chars.js.
+- Numbers such as 170 come back from Whisper as one word, so a caption can last 0 frames. `refine_words.mjs` now shares the time out. After every voice run, `python tools/captions.py <short>` must say the shortest caption is at least 5 frames.
 
 ## Rules
 Never open or commit `scripts/client_secrets.json` or any token. Do not spend money. One render at a time.

@@ -30,6 +30,7 @@ Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md h
 | 5, 10, 11, 13, 21, 65, 83, 96 | Facts looked doubtful in a first check |
 | 72 | Could not be verified |
 | 9, 59 | Only part of the idea holds up |
+| 28, 77, 91 | Show how to make improvised weapons, which is risky on YouTube |
 
 ## Possible later, need more sources
 18, 22, 35 (thin), 70, 71, 95 (too few good pages read about the fake coupons). Idea 6 and all numbers not listed here have not been checked yet.
