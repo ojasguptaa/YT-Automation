@@ -27,3 +27,5 @@
 | 2026-12-25 | Why British Spies Wore Shoes With Toes | British agents in WW2 got rubber soles shaped like bare feet to hide their boot prints, while real English shoes and matching pyjamas caused trouble in Europe. |
 | 2026-12-25 | Why America Dropped Fake Letters on Bombed Trains | In 1945 American agents dropped bags of fake mail beside bombed German mail trains, hoping the German post would deliver it. |
 | 2026-12-25 | Why WW2 Gunners Plugged Their Clothes Into the Plane | American bomber gunners stood at open windows at minus forty, so they wore an electric suit that plugged into the plane. |
+| 2026-12-25 | Why Soviet Trucks Drove on Water in WW2 | Soviet engineers built bridges just under the surface of rivers, so planes could not see them and trucks seemed to drive on water. |
+| 2026-12-25 | The WW2 Fighter With Balloons Hidden in Its Wings | Early American Wildcat fighters carried rubber flotation bags in the wings so a plane in the sea would float. Some opened by themselves in flight, and the Navy took them out. |
