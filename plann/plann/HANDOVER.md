@@ -44,7 +44,7 @@ Each maker writes only in its own short folder and its own `brand/world/propsNN.
 - Next: the second PDF, `part 2` in ideas.json, starting with checking which ideas hold up.
 - Uploads: `python scripts/schedule.py --list` shows what YouTube has. Another thread runs it each evening.
 
-## State, 26 Dec, about 3:50 AM IST (stopped by the usage limit)
+## State, 26 Dec, about 3:25 AM IST (stopped by the usage limit)
 - Second PDF: 34 films finished and in WATCH_ALL.html (newest 159). 85 in the list in total.
 - Render queue (`tools/queue.txt`, run by `bash tools/turn.sh look bash tools/queue2.sh`) keeps going by itself: 131, 130, 196, 107, 110, 124, 125, 143, 180, 166, 168, 183, 189, 132, 117, 161, 122, 121, 102, 109, 123, 128, 148, 156, 163, 172, 181. Do not start a second one while it runs. All 27 already have sound and texts.
 - For each rendered film: `bash tools/checks.sh shorts/X`, `python tools/thumb_sheet.py work/thNNN shorts/X`, look at the sheet, then `bash tools/publish.sh "message" shorts/X:<cover frame>`. For 143 look at the signs FOG!, NO GROUND!, LEFT, RIGHT. 172 and 181 had small sign changes after their last pictures, so look at them again.
