@@ -35,3 +35,13 @@ Never open or commit `scripts/client_secrets.json` or any token. Do not spend mo
 Each maker writes only in its own short folder and its own `brand/world/propsNN.js`, imported directly in `shots.js`. Wrap heavy steps in `bash tools/turn.sh voice ...` or `bash tools/turn.sh look ...`. Memory is the limit on this PC (16 GB with the user's own apps open): one voice and one drawing job at a time is faster than two of each. A slot folder left in `work/turn/` keeps that slot closed.
 
 `tools/pack.mjs` packs a film for drawing with esbuild (12 seconds and little memory). The old way needed minutes when memory was full. Set `SHORT_PACK=webpack` to use the old way. After an update of Remotion, `engine/page.html` must be made again from a webpack bundle.
+
+## State on 25 Dec 2026, about 16:00 (usage limit reached here)
+- Finished: 40 Shorts in WATCH_ALL.html, the last one is 100-bread-army.
+- Rendering or waiting in tools/queue.txt, all pictures checked: 060, 042, 015, 066, 075, 050, 026. queue2.sh stops when the queue is empty; restart it with `bash tools/turn.sh look bash tools/queue2.sh`.
+- After each render: checks.sh, thumbs.sh (cover frames: 060 45, 042 100, 015 122, 066 53, 026 94; 075 and 050 not chosen yet), look at the cover, gallery.py, save.sh.
+- 041-disney-gun (replaces idea 41): first pictures viewed, faults fixed, second pictures in v2 still to be viewed, then queue.
+- 086-toggle-rope (replaces idea 86): first pictures in v1 not viewed yet, then fix and queue.
+- 075 replaces the soap pistol idea, 050 is the tea burner. New props: props34 to props37.
+- Ideas still open: 52, 71, 68, 92, 39, 70, 6, 33. Weak: 84.
+- Nothing uploaded.
