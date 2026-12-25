@@ -1,0 +1,34 @@
+{
+ "name": "015 Cocoa and burnt cork",
+ "title": "Why WW2 Paratroopers Put Cocoa on Their Faces",
+ "hashtags": ["#history", "#ww2", "#dday", "#paratroopers", "#shorts"],
+ "hook": "The night before D-Day, soldiers rubbed cooking oil on their faces and blew cocoa powder on top.\nOne man touched his nose, and it shows in one of the most famous photos of the war.",
+ "note": "Scenes and characters are dramatized. This is about military night camouflage.",
+ "comment": "Cocoa, cork or kettle soot: which would you pick?",
+ "tags": ["ww2 history", "d-day paratroopers", "101st airborne", "eisenhower photo", "ww2 camouflage", "greenham common", "strange ww2 facts", "face camouflage", "history shorts", "animated history"],
+ "summary": "Before the D-Day jump, American paratroopers dulled the shine of their faces with cooking oil and cocoa or burnt cork, and British airborne men used kettle soot. Bill Bowser stands beside Eisenhower in the famous photo with a clean nose.",
+ "alts": ["The Soldier Who Wore Dessert to D-Day", "Look at His Nose in This Famous D-Day Photo", "The Army's Strangest Recipe List"],
+ "sources": [
+  ["Warfare History Network, A 101st Airborne Paratrooper's Combat Journey (Bill Bowser)", "https://warfarehistorynetwork.com/article/a-101st-airborne-paratroopers-combat-journey/"],
+  ["Foreign Affairs, The Road to D-Day (Rick Atkinson)", "https://www.foreignaffairs.com/europe/road-d-day-battle-won-world-war"],
+  ["US Army FM 21-75, Scouting, Patrolling and Sniping, February 1944", "https://archive.org/details/FM21-75"],
+  ["Wallace Strobel, his own account of the photo", "https://military-history.fandom.com/wiki/Wallace_Strobel"],
+  ["Smithsonian Air and Space, Ike Learns to Fly", "https://www.smithsonianmag.com/air-space-magazine/ike-learns-fly-180978277/"]
+ ],
+ "claims": [
+  ["Oil on the face, then a friend blew cocoa powder on it", "Bill Bowser's own memory; cocoa and oil also in Strobel, Atkinson and Smithsonian", "Good. The blowing is one man's memory"],
+  ["Cooking oil", "Strobel and local newspapers on Bill Hayes", "Good. Atkinson says linseed oil, Smithsonian says cottonseed oil"],
+  ["Burnt cork", "Strobel, FM 21-75", "Good"],
+  ["British airborne men used soot from a kettle", "Foreign Affairs (Atkinson)", "One very good source"],
+  ["The army list: burnt cork, lamp soot, engine oil; mud dries light; crushed grass stains for about ten hours; paint splotches", "FM 21-75, read directly", "Good. The manual says lampblack, burned wood, cork, crankcase oil, grease paint, or vaseline with soot"],
+  ["Eisenhower came that evening and the photo became famous", "All of the sources", "Good"],
+  ["Bowser stands beside him with a pale nose and thinks he touched it", "Warfare History Network interview", "One source, his own words"]
+ ],
+ "invented": ["All characters and scenes, the sign words, the neat mask, the press photographer's look, the pudding and the last joke."],
+ "changed": ["The idea said black paint shines when you sweat and cork stays matte. The manual only says many black substances shine, so the film talks about the shiny face instead.", "The idea was about commandos. The best evidence is for D-Day paratroopers, so the film is about them."],
+ "short": ["The grass stain of about ten hours is the manual's figure. Issued camouflage grease paint also existed and is not mentioned."],
+ "notes": ["The faces have uneven green and brown patches only. The film is purely about camouflage and every joke is about the kitchen ingredients.", "Some jokers before D-Day copied a stage act with their dark faces. The film leaves this out on purpose.", "Many of these men died in Normandy. The film does not joke about the battle."],
+ "gate1": ["pass", "Two or more sources for the cocoa and oil, the manual read directly"],
+ "frame0": "One soldier blows a cloud of cocoa at his friend",
+ "end": "A chocolate pudding lands between two soldiers with patches on their faces"
+}

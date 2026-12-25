@@ -2,7 +2,7 @@
 import fs from 'node:fs';
 const dir = process.argv[2], SR = 24000, KEEP = 0.2, parts = [], lines = [];
 const readWav = (p) => { const b = fs.readFileSync(p); let o = 12; const fmt = {}; while (o < b.length) { const id = b.toString('ascii', o, o + 4), n = b.readUInt32LE(o + 4); if (id === 'fmt ') { fmt.tag = b.readUInt16LE(o + 8); fmt.sr = b.readUInt32LE(o + 12); fmt.bits = b.readUInt16LE(o + 22); } if (id === 'data') { const d = b.subarray(o + 8, o + 8 + n); return {fmt, x: fmt.bits === 32 ? Float32Array.from({length: d.length >> 2}, (_, i) => d.readFloatLE(i * 4)) : Float32Array.from({length: d.length >> 1}, (_, i) => d.readInt16LE(i * 2) / 32768)}; } o += 8 + n + (n & 1); } };
-let t = 0; const n = fs.readdirSync(`${dir}/audio/raw`).filter((f) => /^line_\d+\.wav$/.test(f)).length;
+let t = 0; const n = fs.readFileSync(`${dir}/script.txt`, 'utf8').split(/\r?\n/).filter((l) => l.trim()).length; // the script decides, a shorter rewrite leaves old wavs behind
 for (let i = 1; i <= n; i++) {
   const {fmt, x} = readWav(`${dir}/audio/raw/line_${i}.wav`); if (fmt.sr !== SR) throw new Error('sample rate');
   const H = 240, loud = []; for (let k = 0; k + H <= x.length; k += H) { let s = 0; for (let j = k; j < k + H; j++) s += x[j] * x[j]; loud.push(Math.sqrt(s / H) > 0.006); }

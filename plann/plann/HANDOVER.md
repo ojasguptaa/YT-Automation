@@ -30,3 +30,8 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 
 ## Rules
 Never open or commit `scripts/client_secrets.json` or any token. Do not spend money. One render at a time.
+
+## Many Shorts at once
+Each maker writes only in its own short folder and its own `brand/world/propsNN.js`, imported directly in `shots.js`. Wrap heavy steps in `bash tools/turn.sh voice ...` or `bash tools/turn.sh look ...`. Memory is the limit on this PC (16 GB with the user's own apps open): one voice and one drawing job at a time is faster than two of each. A slot folder left in `work/turn/` keeps that slot closed.
+
+`tools/pack.mjs` packs a film for drawing with esbuild (12 seconds and little memory). The old way needed minutes when memory was full. Set `SHORT_PACK=webpack` to use the old way. After an update of Remotion, `engine/page.html` must be made again from a webpack bundle.

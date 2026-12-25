@@ -17,6 +17,18 @@ Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md h
 - 51: the test in 1945 had a mixed result, so the film tells both sides.
 - 48: not every tank carried a log, so the film talks about one tank, and adds the First World War beam.
 - 90: charcoal pans under trucks became fires and burning straw under German tanks.
+- 36: poking with bayonets became the story of the Polish mine detector.
+- 14: the pockets were not an American first, so the film tells why they tore and who mended them.
+- 74: bouncing radio off the sky was normal, the secret was the forecast.
+- 98: hay in truck tyres became Dutch bicycles with wooden tyres.
+- 42: lanolin became the silver paint and grease of the American swimmers.
+- 60: record players became Kurier, the submarine message of half a second.
+- 100: oil drum ovens became the bakers under fire at Anzio.
+- 17: boots became the white stripe on the back of helmets.
+- 29: shadows painted under trucks became the real army rules for shadows.
+- 66: newspapers became the straw overboots of German guards.
+- 27: graphite became the wax, candles and night climb of the 10th Mountain Division.
+- 26: the grid code is best known from Vietnam, WW2 prisoners mostly used Morse, so the film tells both.
 
 ## Skipped
 | Idea | Why |
@@ -34,3 +46,14 @@ Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md h
 
 ## Possible later, need more sources
 18, 22, 35 (thin), 70, 71, 95 (too few good pages read about the fake coupons). Idea 6 and all numbers not listed here have not been checked yet.
+
+## Looked at on 25 December
+| Idea | What was found |
+|---|---|
+| 44 | No WW2 source for glowing fungus on helmets |
+| 20 | White sheets across streets: known from newer wars, no WW2 source found yet |
+| 18, 22 | Mostly popular websites, too thin |
+| 89 | Damp blankets against gas are likely, needs one more good source |
+| 52, 71 | Grenade hole and bent trenches are real, kept in reserve |
+| 86 | The Naples post office was a real trap, but a rope trick source is missing and people died |
+| 35, 57 | Improvised weapons, avoid |

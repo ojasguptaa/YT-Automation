@@ -48,6 +48,11 @@ export const CAST = {
   hank:    {head: 'egg', skin: '#ffd0a8', hat: 'flyer', hair: '#c96a2a', coat: 'overall', c: ['#6fa8e8', '#5f98d8', '#94c2f4'], legs: '#6fa8e8', boot: '#4f7fc0', eye: '#3f7a4a', w: 0.42, brow: '#a5562a', glove: '#5a8fd8', freckles: 1},
   delmer:  {head: 'loaf', skin: '#f6bd94', hat: 'bald', hair: '#5a3a2c', coat: 'lab', c: ['#8a6a8f', '#7a5c80', '#a07fa5'], legs: '#6a5470', boot: '#4a3340', eye: '#3b2a4a', w: 0.62, brow: '#4a2d22', specs: 1, glove: '#f6bd94'},
   vicky:   {head: 'egg', skin: '#ffd8bc', hat: 'roll', hair: '#f0c04a', coat: 'dress', c: ['#d8407a', '#c0366c', '#ee6a98'], legs: '#f0bc98', boot: '#7a2f5f', eye: '#2a6a9a', w: 0.42, brow: '#b8862a', glove: '#ffd8bc'},
+  jozef:   {head: 'egg', skin: '#ffd2ac', hat: 'cap', hatc: ['#8a7a4a', '#5f5432'], hair: '#8a5a34', coat: 'field', c: ['#9a8450', '#897444', '#ae9862'], legs: '#7d6a40', boot: '#4a3028', eye: '#2f6d8a', w: 0.48, brow: '#6b4428', specs: 1, glove: '#ffd2ac'},
+  stan:    {head: 'block', skin: '#f7bd8f', hat: 'gi', hair: '#6b3b22', coat: 'field', c: ['#9a8450', '#897444', '#ae9862'], legs: '#7d6a40', boot: '#4a3028', eye: '#2f5d7a', w: 0.52, brow: '#5a2d1c', glove: '#f7bd8f'},
+  witek:   {head: 'egg', skin: '#ffd0a8', hat: 'gi', hair: '#d9a24a', coat: 'field', c: ['#a08a56', '#8f7a48', '#b49e68'], legs: '#7d6a40', boot: '#4a3028', eye: '#3f7a4a', w: 0.45, brow: '#a8752c', freckles: 1, glove: '#ffd0a8'},
+  yarb:    {head: 'egg', skin: '#ffd2ac', hat: 'cap', hatc: ['#8a7a4a', '#5f5432'], hair: '#6b3b22', coat: 'field', c: ['#97935a', '#87834d', '#aba770'], legs: '#77754a', boot: '#5a3a2e', eye: '#2f6d8a', w: 0.47, brow: '#5a2d1c', glove: '#ffd2ac'},
+  sailor:  {head: 'egg', skin: '#ffd0a8', hat: 'bald', hair: '#c96a2a', coat: 'tunic', c: ['#3f5f9a', '#365388', '#5577b4'], legs: '#365388', boot: '#3a3040', eye: '#3f7a4a', w: 0.45, brow: '#a5562a', freckles: 1, glove: '#ffd0a8'},
   doktor:  {head: 'egg', skin: '#ffd6b8', hat: 'wild', hair: '#e9e4f2', coat: 'lab', c: ['#f6eee6', '#e8dcdc', '#ffffff'], legs: '#5a5470', boot: '#3a2a38', eye: '#7a4a9a', w: 0.44, brow: '#cfc8dc', goggles: 1},
 };
 

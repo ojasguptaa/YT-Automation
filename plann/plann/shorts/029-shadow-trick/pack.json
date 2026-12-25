@@ -1,0 +1,102 @@
+{
+ "name": "029 The shadow trick",
+ "title": "Why WW2 Trucks Were Betrayed by Their Shadows",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#camouflage",
+  "#aviation",
+  "#shorts"
+ ],
+ "hook": "You can hide a truck under paint and leaves, but its shadow still looks like a truck.\nSo armies wrote rules for shadows, painted fake hedges on runways and even made paper cows.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Where would you hide a truck?",
+ "tags": [
+  "ww2 history",
+  "camouflage",
+  "ww2 deception",
+  "shadows",
+  "aerial photography",
+  "raf staverton",
+  "fake airfield",
+  "strange ww2 facts",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "From the air a shadow could give away a hidden truck. The US Army gave rules for shadows in 1944, a hangar at Rheine used painted patches to break its shape, and airfields wore painted hedges and paper cows.",
+ "alts": [
+  "The Fake Cows That Hid an Airfield",
+  "You Can Hide a Truck but Not Its Shadow",
+  "The Runway With Painted Hedges"
+ ],
+ "sources": [
+  [
+   "US War Department, FM 5-20B Camouflage of Vehicles, April 1944",
+   "https://archive.org/details/MManuals"
+  ],
+  [
+   "Lone Sentry, German Methods of Camouflage, Tactical and Technical Trends, 1942",
+   "https://lonesentry.com/articles/ttt08/methods-camouflage.html"
+  ],
+  [
+   "Historic England, The story of camouflage",
+   "https://heritagecalling.com/2019/10/07/the-story-of-camouflage-during-the-second-world-war"
+  ],
+  [
+   "Time, Camouflage School, 1940",
+   "https://time.com/archive/6764238/art-camouflage-school"
+  ]
+ ],
+ "claims": [
+  [
+   "A vehicle can be known from its shadow alone, and leaves and nets do not fix that by themselves",
+   "FM 5-20B, Time 1940",
+   "Good"
+  ],
+  [
+   "Park inside a bigger shadow, and move when it moves",
+   "FM 5-20B",
+   "Very good, the army manual itself"
+  ],
+  [
+   "White or light grey paint under the vehicle lightens the dark underneath",
+   "FM 5-20B",
+   "Very good, the army manual itself"
+  ],
+  [
+   "Two dark patches on a hangar at Rheine joined its shadow and broke its shape",
+   "US intelligence bulletin 1942",
+   "One wartime source"
+  ],
+  [
+   "RAF Staverton had fake hedges and a fake lane painted over grass and runways",
+   "Historic England with a photograph from 1944",
+   "Good"
+  ],
+  [
+   "German airfields used papier mache cows",
+   "US intelligence bulletin 1942",
+   "One wartime source"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes, the pilots' reactions, and the joke that the cows have not moved since Tuesday."
+ ],
+ "changed": [
+  "The idea said artists painted dark blotches under trucks. No page read supports that, so the film uses the real rules for shadows and the painted hangar.",
+  "The three rules are our numbering. The manual gives them as separate advice."
+ ],
+ "short": [
+  "The manual says white or light grey paint, the film says white.",
+  "The fake lane and hedges also hid the runway pattern, not only shadows."
+ ],
+ "notes": [
+  "Rheine is said as Rhine-uh by the voice."
+ ],
+ "gate1": [
+  "pass",
+  "The army manual for the rules, a photograph for Staverton, one wartime bulletin for Rheine and the cows"
+ ],
+ "frame0": "A truck covered in leaves and a very proud soldier",
+ "end": "A bird sits on a paper cow that has not moved since Tuesday"
+}

@@ -1,0 +1,95 @@
+{
+ "name": "074 Radio bouncing off the sky",
+ "title": "How a Tiny WW2 Radio Could Cross an Ocean",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#radio",
+  "#science",
+  "#shorts"
+ ],
+ "hook": "Radio waves travel straight and the Earth is round, so a call two thousand miles away should never arrive.\nIt did, because the signal bounced off the sky.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Did you know America had a secret radio weather forecast?",
+ "tags": [
+  "ww2 history",
+  "ionosphere",
+  "shortwave radio",
+  "skywave",
+  "ham radio",
+  "radio science",
+  "ww2 secrets",
+  "strange ww2 facts",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "Short radio waves bend back from a charged layer high in the sky, so small radios could reach across oceans. The layer changes with the sun, so from 1942 America made secret radio forecasts.",
+ "alts": [
+  "The Secret Forecast That Was Not About Rain",
+  "Soldiers Bounced Their Calls Off the Sky",
+  "The Sky Was a Mirror for WW2 Radios"
+ ],
+ "sources": [
+  [
+   "Institute for Telecommunication Sciences, April 1942",
+   "https://its.ntia.gov"
+  ],
+  [
+   "Institute for Telecommunication Sciences, December 1941",
+   "https://its.ntia.gov"
+  ],
+  [
+   "Wikipedia, Skywave",
+   "https://en.wikipedia.org/wiki/Skywave"
+  ],
+  [
+   "Wikipedia, Ionosphere",
+   "https://en.wikipedia.org/wiki/Ionosphere"
+  ]
+ ],
+ "claims": [
+  [
+   "Short waves bend back from a charged layer and hop between sky and ground",
+   "Wikipedia Skywave and Ionosphere",
+   "Good"
+  ],
+  [
+   "The lowest part fades at night",
+   "Wikipedia Ionosphere and Skywave",
+   "Good"
+  ],
+  [
+   "The wrong frequency goes out into space",
+   "Both Wikipedia pages",
+   "Good"
+  ],
+  [
+   "Secret radio forecasts began in April 1942 and stayed top secret until the war ended",
+   "ITS history pages",
+   "One very good source"
+  ],
+  [
+   "Scientists sent signals straight up and timed the echo",
+   "ITS and Wikipedia Ionosphere",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes, the cow, and blaming the sun for a phone with no signal."
+ ],
+ "changed": [
+  "The idea said soldiers aimed at the sky on purpose with a secret trick. Bouncing signals was normal radio, the secret was the forecast."
+ ],
+ "short": [
+  "Phones do not use this layer. The last line is a joke."
+ ],
+ "notes": [
+  "The layer is drawn low so that it fits in the picture."
+ ],
+ "gate1": [
+  "pass",
+  "Two or more sources for the science, one official source for the secret forecast"
+ ],
+ "frame0": "A soldier with headphones holds a tiny red radio",
+ "end": "The sun puts on sunglasses"
+}

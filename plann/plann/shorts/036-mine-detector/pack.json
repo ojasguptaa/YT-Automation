@@ -1,0 +1,111 @@
+{
+ "name": "036 The Polish mine detector",
+ "title": "He Gave Away the WW2 Mine Detector for Free",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#poland",
+  "#inventions",
+  "#shorts"
+ ],
+ "hook": "In 1940 soldiers searched for landmines by poking the ground with a bayonet.\nThen a Polish officer in Scotland built a machine that beeped, and never asked for a penny.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have patented it, or given it away?",
+ "tags": [
+  "ww2 history",
+  "mine detector",
+  "jozef kosacki",
+  "polish army ww2",
+  "el alamein",
+  "ww2 inventions",
+  "landmines",
+  "strange ww2 facts",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "Józef Kosacki, a Polish officer in Britain, built a hand held mine detector that won a contest by finding every hidden coin. About 500 went to El Alamein and doubled the speed of clearing a path.",
+ "alts": [
+  "The Secret Inventor of the Mine Detector",
+  "The Machine That Found Every Coin",
+  "How a Polish Officer Doubled the Speed at El Alamein"
+ ],
+ "sources": [
+  [
+   "IEEE Spectrum, The mine detector",
+   "https://spectrum.ieee.org/mine-detector"
+  ],
+  [
+   "Wikipedia, Polish mine detector",
+   "https://en.wikipedia.org/wiki/Polish_mine_detector"
+  ],
+  [
+   "Wikipedia, Józef Kosacki",
+   "https://en.wikipedia.org/wiki/J%C3%B3zef_Kosacki"
+  ],
+  [
+   "Warsaw University of Technology, page on Kosacki",
+   "https://www.pw.edu.pl"
+  ]
+ ],
+ "claims": [
+  [
+   "Britain mined its own beaches in fear of invasion",
+   "IEEE Spectrum, Wikipedia",
+   "Good"
+  ],
+  [
+   "Polish soldiers died on mines nobody had told them about",
+   "IEEE Spectrum",
+   "One very good source"
+  ],
+  [
+   "A contest with scattered coins, seven machines, his found them all",
+   "IEEE Spectrum and Wikipedia",
+   "Good. The place is told differently, so the film only says ground"
+  ],
+  [
+   "Built in about three months",
+   "IEEE Spectrum and Polish sources",
+   "Mostly good"
+  ],
+  [
+   "500 rushed to El Alamein",
+   "Wikipedia, IEEE Spectrum",
+   "Good"
+  ],
+  [
+   "Speed went from about 100 to 200 metres an hour",
+   "IEEE Spectrum and Wikipedia",
+   "Good"
+  ],
+  [
+   "No patent, given to the British, letter from the king",
+   "Wikipedia and Polish sources",
+   "Good. The letter is always described second hand"
+  ],
+  [
+   "His name stayed secret to protect his family in Poland",
+   "Wikipedia and Polish sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes, the look of the six other machines, the sign words and the joke about hiding himself."
+ ],
+ "changed": [
+  "The idea was only about poking with bayonets. The film uses that as the opening and tells who replaced it."
+ ],
+ "short": [
+  "Some of the 500 detectors had faults and some units went on using bayonets. The film does not say this."
+ ],
+ "notes": [
+  "The lines about the soldiers who were killed are told calmly, with no joke.",
+  "His name is said as Yoozef Kosatski by the voice. A Polish speaker should listen once."
+ ],
+ "gate1": [
+  "pass",
+  "Two or more sources for the contest, the battle and the gift"
+ ],
+ "frame0": "A soldier pokes the beach with a bayonet, looking worried",
+ "end": "The inventor hides in a bush with his headphones showing"
+}
