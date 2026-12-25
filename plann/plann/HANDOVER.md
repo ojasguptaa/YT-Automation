@@ -24,5 +24,8 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 - Framing (`fit.json`) goes stale when a character's walk changes. Run `bash tools/refit.sh <short> <version folder>`; both arguments are needed.
 - Rendering uses the RTX 4060 through a change in `engine/node_modules/@remotion/renderer/dist/open-browser.js`. The original is `engine/open-browser.original.js`. Reinstalling node_modules removes the change and rendering goes back to the slow Intel chip.
 
+- `python tools/gallery.py` writes `WATCH_ALL.html`: one page to play every finished Short, with its title, description, tags and weaker facts. Run it again after each new film.
+- Newest props: props17.js (propellers, jet, snail), props18.js (tree log, tank with a log, mud), props19.js (sandbag tank, big sandbag, rocket, elephant, umbrella). `patton` is in chars.js.
+
 ## Rules
 Never open or commit `scripts/client_secrets.json` or any token. Do not spend money. One render at a time.
