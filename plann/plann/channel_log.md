@@ -30,3 +30,4 @@
 | 2026-12-25 | Why Soviet Trucks Drove on Water in WW2 | Soviet engineers built bridges just under the surface of rivers, so planes could not see them and trucks seemed to drive on water. |
 | 2026-12-25 | The WW2 Fighter With Balloons Hidden in Its Wings | Early American Wildcat fighters carried rubber flotation bags in the wings so a plane in the sea would float. Some opened by themselves in flight, and the Navy took them out. |
 | 2026-12-25 | Why WW2 Soldiers Cooked Dinner in Their Helmets | The American M1 helmet had a steel shell that lifted off its liner. Soldiers washed, shaved, made coffee and cooked in it, although the army forbade heating it. |
+| 2026-12-25 | Why WW2 Pilots Turned the Sea Bright Green | WW2 airmen who came down at sea spread a dye called fluorescein that turned the water glowing green so rescue planes could find them. In the 1960s the same dye was used to turn the Chicago River green. |

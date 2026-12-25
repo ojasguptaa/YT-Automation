@@ -32,6 +32,8 @@ export const CAST = {
   gus:     {head: 'loaf', skin: '#f2b48a', hat: 'gi', hair: '#4a2d22', coat: 'field', c: ['#97935a', '#87834d', '#aba770'], legs: '#77754a', boot: '#6b452e', eye: '#5a3a24', w: 0.58, brow: '#4a2d22', moustache: '#4a2d22'},
   bradley: {head: 'loaf', skin: '#f3bd98', hat: 'cap', hatc: ['#8a8650', '#5f5c36'], hair: '#b8b0b8', coat: 'tunic', c: ['#8d8a52', '#7e7b47', '#a19e66'], legs: '#a39a6a', boot: '#5a3428', eye: '#2f5d7a', w: 0.54, brow: '#8a7f86', specs: 1, glove: '#f3bd98'},
   patton:  {head: 'block', skin: '#f5c3a0', hat: 'gi', hair: '#e8e4ea', coat: 'tunic', c: ['#8d8a52', '#7e7b47', '#a19e66'], legs: '#c9bf95', boot: '#5a3428', eye: '#2f5d7a', w: 0.52, brow: '#d8d2dc', glove: '#c98a4a'},
+  ely:     {head: 'egg', skin: '#ffd2ac', hat: 'tanker', hatc: ['#8a4f2c', '#a8683c'], hair: '#5a3424', coat: 'flight', c: ['#6b6478', '#5e586b', '#807890'], legs: '#8c7a5c', boot: '#5a3428', eye: '#2f6d8a', w: 0.46, brow: '#4a2a1c', glove: '#ffd2ac'},
+  elyc:    {head: 'egg', skin: '#ffd2ac', hat: 'work', hair: '#5a3424', coat: 'flight', c: ['#6b6478', '#5e586b', '#807890'], legs: '#8c7a5c', boot: '#5a3428', eye: '#2f6d8a', w: 0.46, brow: '#4a2a1c', glove: '#ffd2ac'},
   betty:   {head: 'egg', skin: '#ffd2ae', hat: 'roll', hair: '#a8452a', coat: 'dress', c: ['#3f8f8a', '#37807c', '#57a59f'], legs: '#e8b48e', boot: '#7a2f3f', eye: '#2f6d4a', w: 0.42, brow: '#8c3a20', glove: '#ffd2ae'},
   barkas:  {head: 'block', skin: '#f2b890', hat: 'cap', hatc: ['#d2b070', '#8a6f3c'], hair: '#4a2d22', coat: 'tunic', c: ['#d2b070', '#c09c5c', '#e2c48a'], legs: '#b8965c', boot: '#5a3428', eye: '#2f5d7a', w: 0.54, brow: '#3a2218', specs: 1},
   kenji:   {head: 'egg', skin: '#f0c090', hat: 'work', hair: '#2a1c28', coat: 'field', c: ['#a59a5a', '#958a4c', '#b8ad6e'], legs: '#857a48', boot: '#5a3a2e', eye: '#3b2a1a', w: 0.46, brow: '#2a1c28'},
@@ -100,7 +102,7 @@ function drawHead(g, o, face, mouth, blink, lx, ly) {
   if (o.moustache) shape(g, o.moustache, (c) => { c.moveTo(mx, my - 24); c.bezierCurveTo(mx + 30, my - 36, mx + 62, my - 14, mx + 74, my + 8); c.bezierCurveTo(mx + 44, my + 10, mx + 16, my + 4, mx, my - 8); c.bezierCurveTo(mx - 16, my + 4, mx - 44, my + 10, mx - 74, my + 8); c.bezierCurveTo(mx - 62, my - 14, mx - 30, my - 36, mx, my - 24); }, 8);
   // hats
   const hat = o.hat;
-  if (hat === 'tanker') { const c0 = '#5d4458', c1 = '#745a6c';
+  if (hat === 'tanker') { const [c0, c1] = o.hatc || ['#5d4458', '#745a6c'];
     for (const s of [-1, 1]) shape(g, c0, (c) => { c.moveTo(s * 98, -62); c.lineTo(s * 142, -46); c.quadraticCurveTo(s * 152, 46, s * 126, 84); c.quadraticCurveTo(s * 100, 88, s * 98, 40); });
     shape(g, c0, (c) => { c.moveTo(-138, -48); c.bezierCurveTo(-150, -176, -70, -206, 0, -206); c.bezierCurveTo(70, -206, 150, -176, 138, -48); c.quadraticCurveTo(0, -92, -138, -48); });
     for (const x of [-74, 0, 74]) shape(g, c1, (c) => { c.moveTo(x - 19 + fx * 0.3, -74); c.bezierCurveTo(x * 0.92 - 24, -130, x * 0.8 - 22, -186, x * 0.7, -214 + Math.abs(x) * 0.2); c.bezierCurveTo(x * 0.8 + 22, -186, x * 0.92 + 24, -130, x + 19 + fx * 0.3, -74); }, 9); shine(g, -30, -96, 86, Math.PI * 1.12, Math.PI * 1.36);
