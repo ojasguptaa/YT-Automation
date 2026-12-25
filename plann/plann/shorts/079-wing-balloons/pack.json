@@ -1,0 +1,101 @@
+{
+ "name": "079 The balloons in the wings",
+ "title": "The WW2 Fighter With Balloons Hidden in Its Wings",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#aviation",
+  "#wildcat",
+  "#shorts"
+ ],
+ "hook": "The US Navy hid rubber balloons in fighter wings to save planes that landed in the sea.\nThen the balloons started popping out in the sky.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you fly it?",
+ "tags": [
+  "ww2 history",
+  "f4f wildcat",
+  "us navy",
+  "ww2 planes",
+  "flotation bags",
+  "aircraft carrier",
+  "strange ww2 facts",
+  "aviation history",
+  "history shorts",
+  "animated history"
+ ],
+ "summary": "Early American Wildcat fighters carried rubber flotation bags in the wings so a plane in the sea would float. Some opened by themselves in flight, and the Navy took them out.",
+ "alts": [
+  "Why This WW2 Plane Grew Balloons",
+  "The Safety Balloon That Crashed Planes",
+  "Why the Navy Hid Balloons in Plane Wings"
+ ],
+ "sources": [
+  [
+   "Armoured Carriers, Grumman F4F Martlet development",
+   "https://www.armouredcarriers.com/grumman-f4f-martlet-development"
+  ],
+  [
+   "Flexjet learning center, aircraft flotation bags",
+   "https://learningcenter.flexjet.com/aviation-history-military-aviation/four-reasons-aircraft-flotation-bags-saved-aircraft-but-never-saw-widespread-use/"
+  ],
+  [
+   "Warbird Information Exchange, aircraft emergency flotation bags (forum with photos)",
+   "https://warbirdinformationexchange.org/phpBB3/viewtopic.php?p=636783"
+  ]
+ ],
+ "claims": [
+  [
+   "Inflatable rubber bags hidden in the wings of the Wildcat",
+   "All three",
+   "Good, with test photos"
+  ],
+  [
+   "As big as a motorcycle",
+   "Flexjet",
+   "**One source**, a comparison, not a measurement"
+  ],
+  [
+   "Bags opened by themselves in flight several times, one pilot died",
+   "Armoured Carriers (several, one fatal), forum post quoting Mark Allen (several aircraft lost, at least one pilot killed)",
+   "Good, two sources agree"
+  ],
+  [
+   "A bag on top of a wing kills the lift",
+   "Flexjet and the forum",
+   "Good"
+  ],
+  [
+   "Worry that the enemy could take a floating plane and its secrets",
+   "Flexjet, and a forum post about another plane",
+   "Good for the reason in general. No source shows an enemy really towing one away, the film says 'can'"
+  ],
+  [
+   "The Navy took them out",
+   "All three say it was dropped",
+   "Good. Reasons given differ: weight, danger, secrets"
+  ],
+  [
+   "Three hundred miles an hour",
+   "General top speed of the type",
+   "Close to its top speed, not a figure from a crash"
+  ]
+ ],
+ "invented": [
+  "All characters and scenes. The colour of the balloons, the gift ribbon and the towing are jokes."
+ ],
+ "changed": [
+  "The idea said the bags opened by themselves in water and worked well. The film adds that they also opened in the sky and were removed."
+ ],
+ "short": [
+  "Other planes had such bags too, left out for time."
+ ],
+ "notes": [
+  "The death is told in one quiet scene with a wreath."
+ ],
+ "gate1": [
+  "pass",
+  "The main story has two sources"
+ ],
+ "frame0": "A navy fighter flies above the clouds just before balloons burst out of its wings",
+ "end": "The plane wobbles at 300 miles an hour with two balloons while the pilot covers his face"
+}

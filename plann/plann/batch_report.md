@@ -3,12 +3,15 @@
 Ideas come from `ideasparts of video/part-1-ideas.md`. Each folder's REPORT.md has the sources and the weak points of that film.
 
 ## Made
-1 (your own Short), 4, 7, 12, 16, 24, 37, 40, 43, 45, 46, 49, 54, 55, 58, 61, 63, 64, 67, 69, 78, 82, 88, 90, 97, 99. Check for `final.mp4` in the folder to see that a film is finished.
+1 (your own Short), 4, 7, 12, 16, 24, 30, 31, 37, 40, 43, 45, 46, 49, 54, 55, 58, 61, 63, 64, 67, 69, 78, 79, 82, 88, 90, 97, 99. Check for `final.mp4` in the folder to see that a film is finished.
 
 ## Changed to fit the facts
 - 4: a life raft with dye and shark repellent became the story of the shark repellent.
 - 82: silk gloves had no source, so it became the electric heated suit.
 - 88: rewritten as the Soviet bridges hidden under water.
+- 79: the bags also opened in the sky and were removed, so that became the story.
+- 31: adds that the army forbade heating the helmet.
+- 30: says miles, not ten miles, and ends with the green Chicago River.
 - 90: charcoal pans under trucks became fires and burning straw under German tanks.
 
 ## Skipped

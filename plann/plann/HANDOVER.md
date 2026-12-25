@@ -18,6 +18,8 @@ See `shorts/*/final.mp4` for finished videos and each folder's REPORT.md. `batch
 - `tools/queue.txt` holds one folder per line. A line may end with scene numbers (`shorts/049-carrots 9,12`) to redraw only those. `bash tools/queue2.sh` takes them in order and picks up lines added later: framing, full render, all checks, upload text (`tools/package.py`, from `pack.json`) and `preview.mp4`. About 15 minutes each.
 - `bash tools/reshot.sh <short> <short>/v2 <shot numbers>` redraws single shots of a finished film.
 - Cover pictures: `python tools/thumb_sheet.py work/th <short>` shows eight frames, `bash tools/thumbs.sh <short>:<frame>` saves `thumb.png`.
+- Sound under words: after `node tools/mix.mjs <short> <short>/audio/mix`, run `python tools/duck.py <short>`. It writes `audio/duck.json`, and the render's own mix then dips effects under words they would cover. `bash tools/resound.sh <short>` does this for a finished film without drawing it again.
+- `bash tools/checks.sh <short>` prints every check of a finished film. Then look at `v2/c/page_1..3.png`.
 - `bash tools/save.sh "<message>"` saves scripts and text (no videos, no secrets) to the public GitHub repo, branch `claude/overnight-shorts`.
 - Framing (`fit.json`) goes stale when a character's walk changes. Run `bash tools/refit.sh <short> <version folder>`; both arguments are needed.
 - Rendering uses the RTX 4060 through a change in `engine/node_modules/@remotion/renderer/dist/open-browser.js`. The original is `engine/open-browser.original.js`. Reinstalling node_modules removes the change and rendering goes back to the slow Intel chip.

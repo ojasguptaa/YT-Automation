@@ -20,3 +20,8 @@
 | 2026-12-25 | Why Britain Threw Bombs Into Its Own Harbour | How Italian divers ran a secret torpedo base inside an old tanker across the bay from Gibraltar in WW2. |
 | 2026-12-25 | Why WW2 Pilots Had a Compass in Their Trouser Buttons | How Christopher Hutton of MI9 hid tiny escape compasses in buttons, pencils and razor blades in WW2. |
 | 2026-12-25 | How Britain Hid Tanks Inside Fake Trucks | How a film maker's team hid British tanks under canvas truck covers before the battle of El Alamein in 1942. |
+| 2026-12-25 | Why Soldiers Read Maps by Crushed Sea Creatures | How Japanese soldiers in WW2 could read a map by the blue glow of dried, crushed sea fireflies. |
+| 2026-12-25 | Why WW2 Pilots Wore a Cake That Smelled of Dead Shark | How America's wartime spy agency made a shark repellent cake for pilots and sailors, and why it was used even though its makers had doubts. |
+| 2026-12-25 | Why Tank Crews Lit Fires Under Their Own Tanks | How German tank crews in the winter of 1941 used burning straw to warm frozen engines. |
+| 2026-12-25 | Why This Pink House Had Cannons in Its Garage | How Switzerland hid a fort with cannons inside a pink house near Geneva, beside a line of concrete blocks named after a chocolate bar. |
+| 2026-12-25 | Why British Spies Wore Shoes With Toes | British agents in WW2 got rubber soles shaped like bare feet to hide their boot prints, while real English shoes and matching pyjamas caused trouble in Europe. |
