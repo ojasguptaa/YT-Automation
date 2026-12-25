@@ -1,0 +1,87 @@
+{
+ "name": "174 The film star who steered a torpedo with a piano",
+ "title": "A Hollywood Star, a Piano and a Torpedo",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#hedylamarr",
+  "#invention",
+  "#shorts"
+ ],
+ "hook": "By day she made films. At home she invented things.\nHer idea jumps in your headphones today.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Did you know her as an actress or as an inventor?",
+ "tags": [
+  "ww2 history",
+  "hedy lamarr",
+  "george antheil",
+  "frequency hopping",
+  "bluetooth",
+  "torpedo",
+  "women in science",
+  "invention",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Hedy Lamarr was one of the most famous film stars in the world, and she invented things at home. In the war she heard that radio could steer a torpedo, but the enemy could block the radio. Her idea was a radio that jumps from channel to channel. The ship and the torpedo had to jump together, so her friend, the composer George Antheil, used rolls of paper with holes, like in a piano that plays by itself. In 1942 they got the patent, with 88 channels, like the keys of a piano. The navy did not use it then. Twenty years later it did use radio that jumps, but the patent was over. Bluetooth jumps between channels too.",
+ "alts": [
+  "The Actress Behind the Jumping Radio",
+  "88 Channels, Like a Piano",
+  "Hollywood's Secret Inventor"
+ ],
+ "sources": [
+  [
+   "US patent 2,292,387",
+   "https://patents.google.com/patent/US2292387"
+  ],
+  [
+   "US National Archives, Prologue blog, Hedy Lamarr",
+   "https://prologue.blogs.archives.gov/2020/05/26/the-world-war-ii-era-actress-that-invented-wi-fi-hedy-lamarr/"
+  ],
+  [
+   "Wikipedia, Hedy Lamarr",
+   "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+  ]
+ ],
+ "claims": [
+  [
+   "Patent of 1942 with 88 channels and rolls like in a player piano",
+   "The patent itself",
+   "Good"
+  ],
+  [
+   "The navy did not use the system in the war",
+   "National Archives, Wikipedia",
+   "Good"
+  ],
+  [
+   "Radio that jumps used in the navy in the early 1960s, the patent had run out",
+   "Wikipedia",
+   "Very good"
+  ],
+  [
+   "Bluetooth changes channels all the time",
+   "Widely documented",
+   "Good"
+  ],
+  [
+   "Her system led directly to Bluetooth",
+   "NOT claimed in the film",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The piano under water, the faces of torpedo and piano."
+ ],
+ "changed": [],
+ "short": [
+  "Other people had ideas about radio that changes channels before her. The film says her idea, not the first idea."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "The patent and two more sources"
+ ],
+ "frame0": "A film star, a piano that plays alone and a torpedo that swims above them",
+ "end": "A listener with headphones while a blue dot jumps around his ears"
+}
