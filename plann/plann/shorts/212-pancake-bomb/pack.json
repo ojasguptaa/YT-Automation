@@ -1,0 +1,85 @@
+{
+ "name": "212 The flour that could blow up a bridge",
+ "title": "The Flour That Could Blow Up a Bridge",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#spies",
+  "#secretservice",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "You could bake with this flour.\nAnd you could blow up a bridge with it.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have eaten the muffin?",
+ "tags": [
+  "ww2 history",
+  "oss",
+  "aunt jemima",
+  "george kistiakowsky",
+  "secret weapons",
+  "china 1944",
+  "spy gadgets",
+  "resistance",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In the Second World War a big part of China was occupied, and at every road guards looked into the bags. The American secret service, the OSS, wanted to bring explosives to the people who fought back. The chemist George Kistiakowsky hid it in flour. It looked and felt like flour, and it could even be baked. The code name was Aunt Jemima, like the pancakes in the shop. Because a guard might ask for proof, they baked muffins and somebody ate them, but the agents were told to do that only if they had to. About fifteen tons were used, and as far as is known the secret was never discovered. Later the same chemist became the science adviser of President Eisenhower.",
+ "alts": [
+  "They Ate the Bomb to Prove It Was Flour",
+  "Fifteen Tons of Very Strange Flour",
+  "The Muffin You Should Not Eat"
+ ],
+ "sources": [
+  [
+   "Wikipedia, George Kistiakowsky",
+   "https://en.wikipedia.org/wiki/George_Kistiakowsky"
+  ],
+  [
+   "National Archives, Prologue, the OSS",
+   "https://www.archives.gov/publications/prologue"
+  ],
+  [
+   "HistoryNet, OSS devices",
+   "https://www.historynet.com/"
+  ]
+ ],
+ "claims": [
+  [
+   "OSS flour explosive with the code name Aunt Jemima, by Kistiakowsky",
+   "All sources",
+   "Good"
+  ],
+  [
+   "It could be baked and eaten, and this was tested",
+   "All sources",
+   "Good"
+  ],
+  [
+   "About fifteen tons, never discovered",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Kistiakowsky became science adviser of President Eisenhower",
+   "Wikipedia",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "What the people look like, and the guard who asks for proof. The sources say that this was the fear."
+ ],
+ "changed": [],
+ "short": [
+  "The film gives no recipe and no details about the material."
+ ],
+ "notes": [
+  "The idea in the PDF was explosive coal. This is a stranger true story of the same kind."
+ ],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "A bag of flour and smiling pancakes in front of a bridge",
+ "end": "The chemist laughs behind his pancakes"
+}
