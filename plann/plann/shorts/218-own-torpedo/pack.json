@@ -1,0 +1,84 @@
+{
+ "name": "218 The ship that torpedoed itself",
+ "title": "This Ship Was Hit by Its Own Torpedo",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#royalnavy",
+  "#arctic",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "A British cruiser fired a torpedo in the Arctic.\nIt swam a big curve and came back.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Did you know that a torpedo can turn around?",
+ "tags": [
+  "ww2 history",
+  "hms trinidad",
+  "arctic convoys",
+  "torpedo",
+  "pq 13",
+  "george lloyd composer",
+  "royal navy",
+  "friendly fire",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In March 1942 the British cruiser Trinidad protected a convoy to Russia. In a fight with a German destroyer she fired a torpedo, while two more were frozen in their tubes. The cold probably froze the gyroscope that kept the torpedo straight. It turned and hit Trinidad herself, and 32 men died. She reached Russia and was repaired, but bombers found her on the way home. The composer George Lloyd was on board, and he had written the march of the ship. In 2013 it was played again in the Royal Albert Hall in London.",
+ "alts": [
+  "The Torpedo That Turned Around",
+  "The Arctic Froze This Torpedo, and It Came Back",
+  "A Ship, a March and a Frozen Torpedo"
+ ],
+ "sources": [
+  [
+   "Wikipedia, HMS Trinidad",
+   "https://en.wikipedia.org/wiki/HMS_Trinidad_(46)"
+  ],
+  [
+   "Royal Marines History, Loss of Trinidad by own torpedo",
+   "https://www.royalmarineshistory.com/post/loss-of-trinidad-by-own-torpedo"
+  ]
+ ],
+ "claims": [
+  [
+   "Hit by its own torpedo on 29 March 1942 near convoy PQ 13",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "Two more torpedoes were frozen in the tubes",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "The cold probably stopped the gyroscope",
+   "Both sources, not proven",
+   "Very good"
+  ],
+  [
+   "32 men died",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "George Lloyd wrote the march of the ship, played again in the Albert Hall in 2013",
+   "Both sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The face of the torpedo and its curve as a drawn line."
+ ],
+ "changed": [],
+ "short": [],
+ "notes": [
+  "The idea in the PDF was about fake torpedo wakes and amber filters for lookouts. This is the best documented strange torpedo story."
+ ],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "A torpedo with eyes swims back to the ship that fired it",
+ "end": "The last man of the crew listens to the march"
+}
