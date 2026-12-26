@@ -75,7 +75,7 @@ function drawHead(g, o, face, mouth, blink, lx, ly) {
   const fx = lx * 30, fy = ly * 18;
   if (o.hat === 'wild') { g.beginPath(); for (let i = 0; i <= 22; i++) { const a = Math.PI * (0.96 + 1.08 * i / 22), r = i % 2 ? 196 : 138; g.lineTo(Math.cos(a) * r, -10 + Math.sin(a) * r * 0.92); } g.closePath(); g.fillStyle = o.hair; g.fill(); g.lineWidth = LW; g.strokeStyle = INK; g.stroke(); }
   if (o.braid) for (const s of [-1, 1]) for (let i = 2; i >= 0; i--) shape(g, o.hair, (c) => c.ellipse(s * (106 + i * 5), 96 + i * 34, 24, 23, 0, 0, 7), 9);
-  if (o.hat === 'curl' || o.hat === 'none' || o.hat === 'cap' || o.hat === 'work' || o.hat === 'bald' || o.hat === 'beret' || o.hat === 'roll') for (const s of [-1, 1]) shape(g, o.skin, (c) => c.ellipse(s * 118 - fx * 0.3, 14, 22, 30, 0, 0, 7)); // ears
+  if (o.hat === 'curl' || o.hat === 'none' || o.hat === 'short' || o.hat === 'cap' || o.hat === 'work' || o.hat === 'bald' || o.hat === 'beret' || o.hat === 'roll') for (const s of [-1, 1]) shape(g, o.skin, (c) => c.ellipse(s * 118 - fx * 0.3, 14, 22, 30, 0, 0, 7)); // ears
   shape(g, o.skin, HEAD[o.head]);
   g.save(); g.beginPath(); HEAD[o.head](g); g.clip();
   g.fillStyle = 'rgba(214,92,84,.30)'; for (const s of [-1, 1]) { g.beginPath(); g.ellipse(s * 72 + fx, 52 + fy, 30, 19, 0, 0, 7); g.fill(); }
@@ -131,6 +131,9 @@ function drawHead(g, o, face, mouth, blink, lx, ly) {
   } else if (hat === 'gi') { shape(g, '#7f8650', (c) => { c.moveTo(-142, -62); c.bezierCurveTo(-138, -222, 138, -222, 142, -62); c.quadraticCurveTo(80, -84, 0, -86); c.quadraticCurveTo(-80, -84, -142, -62); }); line(g, [-134, -92, 0, -120, 134, -92], 6, '#5f6640'); shine(g, -26, -104, 86, Math.PI * 1.12, Math.PI * 1.4); line(g, [-120, -56, -106, 64], 8); line(g, [120, -56, 106, 64], 8);
   } else if (hat === 'bald') { for (const s of [-1, 1]) shape(g, o.hair, (c) => { c.moveTo(s * 98, -64); c.bezierCurveTo(s * 150, -70, s * 152, -4, s * 118, 6); c.quadraticCurveTo(s * 108, -20, s * 98, -64); }, 9); shine(g, -18, -44, 78, Math.PI * 1.2, Math.PI * 1.46);
   } else if (hat === 'roll') { shape(g, o.hair, (c) => { c.moveTo(-118, 30); c.bezierCurveTo(-160, -60, -130, -186, 0, -184); c.bezierCurveTo(130, -186, 160, -60, 118, 30); c.bezierCurveTo(112, -40, 96, -86, 20, -92); c.bezierCurveTo(-60, -92, -108, -50, -118, 30); }); for (const s of [-1, 1]) shape(g, o.hair, (c) => c.ellipse(s * 62, -154, 58, 40, s * 0.3, 0, 7), 9); for (const s of [-1, 1]) { g.beginPath(); g.arc(s * 62, -154, 20, 0, 5); g.lineWidth = 7; g.strokeStyle = INK; g.stroke(); } shine(g, -58, -152, 36, Math.PI * 1.1, Math.PI * 1.5, 9);
+  } else if (hat === 'short') { // short combed hair with a side parting
+    shape(g, o.hair, (c) => { c.moveTo(-114, -18); c.bezierCurveTo(-136, -70, -138, -168, -52, -186); c.bezierCurveTo(10, -204, 128, -182, 126, -92); c.quadraticCurveTo(126, -50, 114, -18); c.quadraticCurveTo(108, -62, 92, -88); c.quadraticCurveTo(30, -82, -44, -118); c.quadraticCurveTo(-62, -92, -92, -84); c.quadraticCurveTo(-108, -60, -114, -18); });
+    line(g, [-44, -118, -58, -150, -52, -182], 6); shine(g, 20, -40, 118, Math.PI * 1.45, Math.PI * 1.62, 10);
   } else if (hat === 'wild') shine(g, -10, -30, 82, Math.PI * 1.2, Math.PI * 1.45, 10);
   g.restore();
 }
