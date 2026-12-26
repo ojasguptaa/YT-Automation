@@ -1,0 +1,85 @@
+{
+ "name": "251 The ring that saved the Spitfire",
+ "title": "A Tiny Ring Fixed the Spitfire",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#spitfire",
+  "#engineering",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "This Spitfire is going to dive.\nAnd its engine is going to stop.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Did you know her name?",
+ "tags": [
+  "ww2 history",
+  "beatrice shilling",
+  "spitfire",
+  "merlin engine",
+  "miss shillings orifice",
+  "battle of britain",
+  "woman engineer",
+  "motorbike racing",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In 1940 the engine of the Spitfire coughed and stopped when a pilot pushed the nose down hard, because too much fuel ran in. German planes could simply dive away. While the companies worked on a new part, the engineer Beatrice Shilling found a simple answer: a small metal ring with a hole that lets through just enough fuel. She travelled to the airfields on her racing motorbike to help fit it. By March 1941 the fighters had it.",
+ "alts": [
+  "The Woman Who Fixed the Spitfire",
+  "One Small Ring, One Big Problem",
+  "She Raced Motorbikes and Saved Pilots"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Miss Shilling's orifice",
+   "https://en.wikipedia.org/wiki/Miss_Shilling%27s_orifice"
+  ],
+  [
+   "Wikipedia, Beatrice Shilling",
+   "https://en.wikipedia.org/wiki/Beatrice_Shilling"
+  ],
+  [
+   "Hagerty, Beatrice Shilling",
+   "https://www.hagerty.co.uk/articles/how-engineer-beatrice-shilling-saved-the-spitfire/"
+  ]
+ ],
+ "claims": [
+  [
+   "The Merlin engine flooded in a sudden dive and German engines did not",
+   "All sources",
+   "Good"
+  ],
+  [
+   "A small ring with a hole, fitted without taking the plane out of service, by March 1941",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "She lapped Brooklands at more than 100 miles an hour and got a Gold Star",
+   "All sources",
+   "Good"
+  ],
+  [
+   "She would only marry when he had the star too",
+   "An anecdote, told as a story in the film",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The faces of the plane and the ring."
+ ],
+ "changed": [],
+ "short": [
+  "The ring was a quick help. A better carburettor came later."
+ ],
+ "notes": [
+  "The idea in the PDF was about chains on the sides of tanks. There was no single story with proof, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "A Spitfire points its nose down, its engine about to cough",
+ "end": "Two motorbikes race side by side"
+}

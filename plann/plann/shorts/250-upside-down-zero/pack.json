@@ -1,0 +1,81 @@
+{
+ "name": "250 The upside-down Zero",
+ "title": "They Found the Enemy's Best Plane in a Swamp",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#aviation",
+  "#pacific",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "This plane is lying upside down in a swamp.\nAnd the American navy cannot believe its luck.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Which plane should come next?",
+ "tags": [
+  "ww2 history",
+  "akutan zero",
+  "mitsubishi zero",
+  "alaska 1942",
+  "aleutian islands",
+  "fighter plane",
+  "us navy",
+  "test flight",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In June 1942 a Japanese Zero with an oil leak tried to land on a green field on Akutan Island in Alaska. The field was a swamp, the wheels stuck and the plane turned over. Its pilot, Koga, was killed. Five weeks later a lost American crew saw it from the air. The navy repaired the plane, flew it and found its weak spots: the engine stopped for a moment in a sudden dive, and at high speed it could hardly roll to the right.",
+ "alts": [
+  "The Zero in the Swamp",
+  "The Luckiest Find of the Pacific War",
+  "How to Beat a Zero: Dive and Turn Right"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Akutan Zero",
+   "https://en.wikipedia.org/wiki/Akutan_Zero"
+  ],
+  [
+   "History.com, Akutan Zero",
+   "https://www.history.com/articles/the-akutan-zero-how-a-captured-japanese-fighter-plane-helped-win-world-war-ii"
+  ]
+ ],
+ "claims": [
+  [
+   "The Zero of Tadayoshi Koga turned over in a bog on Akutan on 4 June 1942",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "An American crew found it on 10 July and it flew again in September",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "The engine cut out in sudden dives and the plane rolled badly at high speed",
+   "Test reports in both sources",
+   "Good"
+  ],
+  [
+   "His friends were supposed to destroy the plane",
+   "Repeated in both sources",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The faces of the plane."
+ ],
+ "changed": [],
+ "short": [
+  "Historians do not agree how much this one plane changed the war. The film says only what the tests found."
+ ],
+ "notes": [
+  "The idea in the PDF was about ammunition tins as first-aid kits. There was no story with proof, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "A white fighter lies upside down in the mud",
+ "end": "The Zero looks up out of the mud"
+}

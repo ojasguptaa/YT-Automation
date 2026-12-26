@@ -1,0 +1,86 @@
+{
+ "name": "249 The tanker that would not sink",
+ "title": "This Ship Was Carried Home Like a Drunk Man",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#malta",
+  "#ships",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "There is an enemy plane lying on this ship.\nAnd she still does not sink.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "What is the toughest ship you know?",
+ "tags": [
+  "ww2 history",
+  "ss ohio",
+  "malta",
+  "operation pedestal",
+  "tanker",
+  "convoy",
+  "1942",
+  "royal navy",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In August 1942 the island of Malta had almost no food and fuel left. Fourteen merchant ships tried to get through, and only one of them, the Ohio, carried the fuel. She was hit by a torpedo and by bombs, and a shot-down bomber crashed onto her deck. In the end two warships tied themselves to her sides and carried her into the harbour on 15 August. She settled on the bottom only when most of the fuel was out.",
+ "alts": [
+  "The Tanker That Refused to Sink",
+  "How One Ship Saved Malta",
+  "Two Ships Carried Her Home"
+ ],
+ "sources": [
+  [
+   "Wikipedia, SS Ohio",
+   "https://en.wikipedia.org/wiki/SS_Ohio"
+  ],
+  [
+   "Warfare History Network, Operation Pedestal",
+   "https://warfarehistorynetwork.com/article/operation-pedestal-the-rescue-of-malta/"
+  ]
+ ],
+ "claims": [
+  [
+   "Fourteen merchant ships, the Ohio the only one with fuel for the island",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "A torpedo made a hole of about 24 by 27 feet",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "A shot-down bomber crashed onto her deck",
+   "Both sources, the plane type differs",
+   "Good"
+  ],
+  [
+   "Two destroyers tied to her sides brought her in on 15 August 1942",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "She sat on the bottom when the fuel was out",
+   "Both sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces of the ships."
+ ],
+ "changed": [],
+ "short": [
+  "Nine of the fourteen merchant ships were lost, and hundreds of men died. The film tells only the story of the Ohio."
+ ],
+ "notes": [
+  "The idea in the PDF was about foil dropped from balloons, almost the same as idea 12, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "A tanker with a plane lying on her deck",
+ "end": "The Ohio rests on the bottom while Malta cheers"
+}

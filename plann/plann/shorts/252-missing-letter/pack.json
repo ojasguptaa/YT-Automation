@@ -1,0 +1,85 @@
+{
+ "name": "252 The message without an L",
+ "title": "She Broke a Secret Code Because One Letter Was Missing",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#enigma",
+  "#codes",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "One letter is missing in this message.\nAnd that is going to cost a navy five ships.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have seen it?",
+ "tags": [
+  "ww2 history",
+  "mavis batey",
+  "mavis lever",
+  "enigma",
+  "bletchley park",
+  "codebreaker",
+  "battle of cape matapan",
+  "italian navy",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Mavis Lever was nineteen when she began to break codes at Bletchley Park. One day she saw that a long Italian message had not a single letter L. The Enigma machine can never give you the letter that you press, so somebody had to have pressed only L, again and again, for a test. That mistake helped her work out the wires of the machine. In March 1941 her team read the message that led to the battle of Cape Matapan.",
+ "alts": [
+  "The Lazy Man and the Letter L",
+  "One Missing Letter, Five Lost Ships",
+  "Have You Got a Pencil?"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Mavis Batey",
+   "https://en.wikipedia.org/wiki/Mavis_Batey"
+  ],
+  [
+   "Crypto Museum, Mavis Batey",
+   "https://www.cryptomuseum.com/people/batey/mavis.htm"
+  ],
+  [
+   "Spartacus Educational, Mavis Batey",
+   "https://spartacus-educational.com/Mavis_Batey.htm"
+  ]
+ ],
+ "claims": [
+  [
+   "A message without a single L, a test made with one key",
+   "All sources, from her own account",
+   "Good"
+  ],
+  [
+   "The boss said: have you got a pencil",
+   "Her own account",
+   "Good"
+  ],
+  [
+   "Today is the day minus three, March 1941, three days and nights of work",
+   "All sources",
+   "Good"
+  ],
+  [
+   "Italy lost three cruisers and two destroyers at Cape Matapan",
+   "Battle records",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces of the machine and the bored man."
+ ],
+ "changed": [],
+ "short": [
+  "The film puts two separate moments of her work next to each other. The text on the board is made up and has no L."
+ ],
+ "notes": [
+  "The idea in the PDF was about trenches hidden in the shadow of hedges. There was no story with proof, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "A board full of letters, one is missing",
+ "end": "A bored man smiles at his letter L"
+}
