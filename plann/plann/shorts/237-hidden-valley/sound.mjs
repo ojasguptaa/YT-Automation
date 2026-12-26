@@ -1,6 +1,6 @@
 // [frame, effect, gain, pan]  frames come from the same words the shots use
 export const cues = (w, S) => { const c = [], p = (f, k, g = 1, x = 0) => c.push([f, k, g, x]);
-p(w(0), 'jet', 0.1); p(w(5) + 4, 'zip', 0.12); p(w(7) + 3, 'whoosh', 0.1); p(w(10) + 5, 'clang', 0.12); p(w(15) + 12, 'sting', 0.1);
+p(w(0), 'jet', 0.1); p(w(5) + 4, 'zip', 0.12); p(w(7) + 3, 'whoosh', 0.1); p(w(10) + 13, 'clang', 0.1); p(w(15) + 12, 'sting', 0.1);
   p(w(17), 'jet', 0.05); p(w(22), 'jet', 0.09); p(w(26) + 5, 'chime', 0.09); p(w(31) + 5, 'pop', 0.08); p(w(37) + 6, 'boom', 0.2);
   p(w(40) + 5, 'pop', 0.1); p(w(46) + 5, 'chime', 0.08); p(w(49) + 4, 'fizz', 0.07); p(w(58) + 5, 'boing', 0.07); p(w(61), 'wind', 0.05); p(w(65) + 5, 'knock', 0.12);
   p(w(67), 'brush', 0.08); p(w(72) + 5, 'brush', 0.1); p(w(74) + 12, 'sting', 0.09); p(w(82) + 5, 'pop', 0.08);
@@ -8,8 +8,8 @@ p(w(0), 'jet', 0.1); p(w(5) + 4, 'zip', 0.12); p(w(7) + 3, 'whoosh', 0.1); p(w(1
   p(w(103), 'run', 0.05); p(w(105) + 5, 'squelch', 0.1); p(w(108) + 5, 'pop', 0.12);
   p(w(110), 'whoosh', 0.09); p(w(113) + 4, 'flutter', 0.12); p(w(116) + 5, 'thud', 0.1); p(w(122) + 6, 'pop', 0.09); p(w(128) + 5, 'wind', 0.07);
   p(w(134) + 5, 'pop', 0.12); p(w(136), 'whoosh', 0.06); p(w(139) + 5, 'slide', 0.1); p(w(144) + 5, 'knock', 0.09); p(w(151) + 7, 'boing', 0.13);
-  p(w(155), 'zip', 0.12); p(w(158) + 5, 'knock', 0.12); p(w(161), 'jet', 0.09); p(w(167) + 5, 'clink', 0.12); p(w(172) + 5, 'jet', 0.12);
-  p(w(174), 'whoosh', 0.1); p(w(176) + 5, 'clang', 0.13); p(w(180), 'zip', 0.14); p(w(183) + 6, 'whoosh', 0.18);
+  p(w(155), 'zip', 0.12); p(w(158) + 5, 'knock', 0.12); p(w(161), 'jet', 0.09); p(w(167) + 13, 'clink', 0.1); p(w(172) + 5, 'jet', 0.12);
+  p(w(174), 'whoosh', 0.1); p(w(176) + 13, 'clang', 0.1); p(w(180) + 16, 'zip', 0.09); p(w(183) + 6, 'whoosh', 0.18);
   p(w(186), 'jet', 0.08); p(w(188) + 5, 'wind', 0.08);
   p(w(190), 'pop', 0.08); p(w(196) + 6, 'chime', 0.15);
   p(w(203), 'jet', 0.05); p(w(207) + 7, 'boing', 0.12);
