@@ -1,0 +1,93 @@
+{
+ "name": "149 The chocolate bar that became the microwave oven",
+ "title": "A Melted Chocolate Bar Changed Your Kitchen",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#science",
+  "#invention",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "A radar engineer had chocolate soup in his pocket.\nSo he bought popcorn, and then an egg.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "What would you put next to it?",
+ "tags": [
+  "ww2 history",
+  "percy spencer",
+  "microwave oven",
+  "magnetron",
+  "radar",
+  "accidental inventions",
+  "raytheon",
+  "science history",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Percy Spencer left school as a boy because he had to work, and he taught himself from books. In the war he worked on radar. The heart of a radar is the magnetron, and only a small number could be made each day. Spencer found a better way, and the number went up to about 2,600 a day. One day he stood next to a running magnetron and the chocolate bar in his pocket melted. He got some popcorn, and it popped all over the room. Then he tried an egg, and it exploded. So he built a metal box for it, the first microwave oven. The first one that was sold, in 1947, was as tall as a man, weighed 340 kilos and cost thousands of dollars. The story says that Spencer got two dollars for his patent.",
+ "alts": [
+  "He Got Two Dollars for the Microwave",
+  "The Egg That Exploded in a Lab",
+  "Popcorn, an Egg and a Radar"
+ ],
+ "sources": [
+  [
+   "History.com, the accidental invention of the microwave",
+   "https://www.history.com/articles/microwave-oven-invention"
+  ],
+  [
+   "IEEE Spectrum, a history of the microwave oven",
+   "https://spectrum.ieee.org/a-history-of-the-microwave-oven"
+  ],
+  [
+   "Wikipedia, Percy Spencer",
+   "https://en.wikipedia.org/wiki/Percy_Spencer"
+  ]
+ ],
+ "claims": [
+  [
+   "Self taught, left school early",
+   "All sources",
+   "Good"
+  ],
+  [
+   "From around twenty to 2,600 magnetrons a day",
+   "Two sources (the first number differs, 17 or 100 a day in some)",
+   "Very good"
+  ],
+  [
+   "Chocolate, popcorn, egg",
+   "All sources. Some family members remember a peanut bar",
+   "Very good"
+  ],
+  [
+   "1947 Radarange, about 1.8 m, 340 kg",
+   "All sources",
+   "Good"
+  ],
+  [
+   "Price about 5,000 dollars",
+   "All sources, between 2,000 and 5,000",
+   "Good"
+  ],
+  [
+   "Two dollars bonus",
+   "Two sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The face on the chocolate bar and the egg."
+ ],
+ "changed": [],
+ "short": [
+  "Other people had seen heating by radio waves before. Spencer was the one who used it for food."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "A shocked engineer with chocolate running out of his pocket",
+ "end": "He looks at his two dollars"
+}

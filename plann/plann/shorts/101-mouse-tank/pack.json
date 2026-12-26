@@ -1,0 +1,89 @@
+{
+ "name": "101 The 188 ton tank called Mouse",
+ "title": "The 188-Ton Tank Called Mouse",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#tanks",
+  "#engineering",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "It was the heaviest tank ever built, too heavy for almost every bridge.\nSo it was meant to drive under the river.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Could you catch it on a bicycle?",
+ "tags": [
+  "ww2 history",
+  "panzer viii maus",
+  "maus tank",
+  "heaviest tank",
+  "german tanks",
+  "tank history",
+  "strange weapons",
+  "kubinka",
+  "true story",
+  "animated history"
+ ],
+ "summary": "The Panzer VIII Maus weighed 188 tons and is the heaviest tank that was ever built. Hitler saw a wooden model in 1943 and wanted 150 of them. It was too heavy for almost every bridge, so it was meant to drive along the bottom of rivers with a long air pipe. Its motors were electric, so a second Maus on the bank had to send power through a cable. In a test on a hard surface it reached 13 kilometres an hour. Only two were built, and only one of them got a turret. They never fought. In 1945 the Germans blew one up, and the Soviets put its turret on the other hull. That tank stands in the Kubinka museum near Moscow.",
+ "alts": [
+  "A Bicycle Is Faster Than This Tank",
+  "The Tank That Was Too Heavy for Bridges",
+  "Hitler Wanted 150 of These"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Panzer VIII Maus",
+   "https://en.wikipedia.org/wiki/Panzer_VIII_Maus"
+  ],
+  [
+   "HotCars, Panzerkampfwagen VIII Maus",
+   "https://www.hotcars.com/panzerkampfwagen-viii-maus/"
+  ]
+ ],
+ "claims": [
+  [
+   "188 tons, heaviest fully enclosed tank ever built",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "Wooden model in May 1943 and an order for 150",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "Fording with a pipe and power from a second tank by cable",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "13 km/h on a hard surface",
+   "Wikipedia (20 km/h was the design speed)",
+   "Good"
+  ],
+  [
+   "Two hulls, one turret, the turret of the blown up one put on the other by the Soviets",
+   "Wikipedia",
+   "Good"
+  ],
+  [
+   "About thirty elephants",
+   "Our sum with about 6 tons for one elephant",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The mouse ears and the face on the tank."
+ ],
+ "changed": [],
+ "short": [
+  "Shallow water could be crossed without the pipe."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "A giant grey tank with mouse ears",
+ "end": "A bridge with a sign that says no mouse"
+}
