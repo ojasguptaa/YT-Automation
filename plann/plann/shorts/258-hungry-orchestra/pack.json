@@ -1,0 +1,90 @@
+{
+ "name": "258 The orchestra that was starving",
+ "title": "A Starving Orchestra Played for the Enemy",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#music",
+  "#leningrad",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "This orchestra is starving.\nAnd it is going to play for the enemy.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Can music win a battle?",
+ "tags": [
+  "ww2 history",
+  "leningrad symphony",
+  "shostakovich",
+  "siege of leningrad",
+  "eliasberg",
+  "orchestra",
+  "1942",
+  "classical music",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In August 1942 Leningrad had been closed off for almost a year and hundreds of thousands of people had died of hunger. The radio orchestra had about fifteen players left when it was asked to play the huge new symphony of Shostakovich. The players got extra food, and soldiers who could play came from the front. On 9 August Russian guns kept the German guns quiet, and loudspeakers sent the music through the city and over to the enemy.",
+ "alts": [
+  "The Concert in the Hungry City",
+  "The Day the Guns Were Quiet",
+  "Loudspeakers Towards the Enemy"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Leningrad premiere of Shostakovich's Symphony No. 7",
+   "https://en.wikipedia.org/wiki/Leningrad_premi%C3%A8re_of_Shostakovich%27s_Symphony_No._7"
+  ],
+  [
+   "Wikipedia, Karl Eliasberg",
+   "https://en.wikipedia.org/wiki/Karl_Eliasberg"
+  ],
+  [
+   "WFAE, Amid hunger and cold an unforgettable symphony",
+   "https://www.wfae.org/2014-11-02/amid-hunger-and-cold-an-unforgettable-symphony-premiere"
+  ]
+ ],
+ "claims": [
+  [
+   "About fifteen players were left and the first practice stopped after fifteen minutes",
+   "All sources",
+   "Good"
+  ],
+  [
+   "Soldiers who could play were sent from the front",
+   "All sources",
+   "Good"
+  ],
+  [
+   "Guns fired at the German lines and loudspeakers played the concert on 9 August 1942",
+   "All sources",
+   "Good"
+  ],
+  [
+   "Hitler wanted to celebrate in Leningrad on that day",
+   "Often told, so the film says people say that",
+   "Very good"
+  ],
+  [
+   "Germans told the conductor later that they knew then",
+   "Told by Eliasberg",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The face on the music book."
+ ],
+ "changed": [],
+ "short": [
+  "Some of the musicians died of hunger before the concert. The film says that hundreds of thousands died in the city."
+ ],
+ "notes": [
+  "The idea in the PDF was about maps hidden in playing cards, already told in another Short, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "Thin musicians play next to an empty plate",
+ "end": "The conductor and his players under falling flowers"
+}
