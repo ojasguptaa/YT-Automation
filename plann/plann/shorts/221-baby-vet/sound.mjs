@@ -1,0 +1,20 @@
+// [frame, effect, gain, pan]  frames come from the same words the shots use
+export const cues = (w, S) => { const c = [], p = (f, k, g = 1, x = 0) => c.push([f, k, g, x]);
+p(w(1), 'splash', 0.06); p(w(2) + 4, 'thud', 0.14); p(w(5) + 5, 'boom', 0.16); p(w(9) + 4, 'pop', 0.1); p(w(11) + 7, 'boing', 0.18);
+  p(w(16) + 5, 'chime', 0.12); p(w(19) + 4, 'pop', 0.1); p(w(26) + 6, 'splash', 0.1);
+  p(w(29), 'flutter', 0.08); p(w(32) + 4, 'zip', 0.14); p(w(36) + 6, 'boing', 0.12); p(w(41), 'hum', 0.08); p(w(42) + 6, 'hum', 0.16);
+  p(w(44), 'brush', 0.06); p(w(46) + 5, 'brush', 0.14); p(w(50) + 6, 'pop', 0.12);
+  p(w(55) + 5, 'pop', 0.12); p(w(57) + 13, 'sting', 0.12);
+  p(w(61) + 3, 'click', 0.1); p(w(64) + 6, 'clink', 0.16); p(w(71) + 6, 'pop', 0.12);
+  p(w(74) + 4, 'thud', 0.12); p(w(77) + 5, 'knock', 0.08); p(w(80) + 5, 'boing', 0.12); p(w(85) + 6, 'thud', 0.14); p(w(88) + 6, 'boing', 0.14);
+  p(w(94) + 5, 'pop', 0.1); p(w(101) + 6, 'whoosh', 0.08); p(w(106) + 7, 'chime', 0.14);
+  p(w(110) + 3, 'click', 0.08); p(w(113) + 6, 'thud', 0.14);
+  p(w(117), 'splash', 0.06); p(w(122) + 4, 'splash', 0.1); p(w(124) + 6, 'chime', 0.12); p(w(126), 'wind', 0.06); p(w(130) + 5, 'boom', 0.16); p(w(133) + 6, 'boom', 0.18);
+  p(w(136) + 5, 'thud', 0.1); p(w(141) + 5, 'run', 0.1); p(w(144) + 6, 'wind', 0.07);
+  p(w(146), 'clink', 0.06); p(w(148) + 6, 'chime', 0.18); p(w(152), 'pop', 0.08); p(w(157) + 12, 'sting', 0.1);
+  p(w(163) + 5, 'clang', 0.18); p(w(166) + 5, 'click', 0.1); p(w(172) + 6, 'whoosh', 0.14);
+  p(w(175) + 4, 'pop', 0.08); p(w(181) + 6, 'chime', 0.16); p(w(187) + 6, 'chime', 0.12);
+  p(w(191), 'wind', 0.05); p(w(193) + 6, 'wind', 0.08); p(w(200) + 7, 'sparkle', 0.16);
+  return c; };
+const F1 = [69, 0, 72, 69, 77, 0, 72, 0], C1 = [67, 0, 72, 67, 76, 0, 72, 0], B1 = [70, 0, 74, 70, 77, 0, 74, 0], D1 = [62, 0, 0, 65, 0, 0, 69, 0], G1 = [67, 0, 0, 70, 0, 0, 74, 0], A1 = [69, 0, 0, 73, 0, 0, 64, 0];
+export const bars = [['Dm', 'march', D1], ['Gm', 'march', G1], ['A', 'march', A1], ['Dm', 'sneak', D1], ['Gm', 'sneak', G1], ['A', 'sneak', A1], ['Dm', 'march', D1], ['Gm', 'march', G1], ['Bb', 'light', B1], ['C', 'light', C1], ['F', 'light', F1], ['Dm', 'sneak', D1], ['Gm', 'sneak', G1], ['A', 'sneak', A1], ['Dm', 'sneak', D1], ['Gm', 'sneak', G1], ['A', 'march', A1], ['Dm', 'march', D1], ['Bb', 'march', B1], ['C', 'march', C1], ['F', 'light', F1], ['C', 'light', C1], ['Bb', 'light', B1], ['C', 'light', C1], ['Dm', 'sneak', D1], ['Gm', 'sneak', G1], ['Bb', 'light', B1], ['C', 'light', C1], ['F', 'light', F1], ['Dm', 'sneak', D1], ['F', 'light', F1], ['F', 'end']];
