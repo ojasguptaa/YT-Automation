@@ -1,0 +1,81 @@
+{
+ "name": "246 The bomber that landed alone",
+ "title": "This Bomber Landed With Nobody Inside",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#aviation",
+  "#mystery",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "A bomber lands in a field in Belgium.\nThere is nobody inside.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have climbed into that plane?",
+ "tags": [
+  "ww2 history",
+  "ghost bomber",
+  "b-17",
+  "flying fortress",
+  "belgium 1944",
+  "autopilot",
+  "aviation mystery",
+  "us air force",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In November 1944 British soldiers in Belgium watched an American B-17 bomber come down in a field and stop with its engines still running. When a major climbed in, every seat was empty. The crew had been hit over Germany. They turned towards friendly land, switched on the autopilot and jumped, because they thought the plane would break apart. All of them were found alive, and the plane had come down by itself.",
+ "alts": [
+  "The Ghost Bomber of 1944",
+  "The Plane That Landed Itself",
+  "Every Seat Was Empty"
+ ],
+ "sources": [
+  [
+   "Skeptoid, The B-17 Ghost Ship",
+   "https://skeptoid.com/episodes/742"
+  ],
+  [
+   "UFOlogie, original reports of the Belgian ghost B-17",
+   "https://ufologie.patrickgross.org/acufo/1944-11-23-belgium.htm"
+  ]
+ ],
+ "claims": [
+  [
+   "A B-17 landed without a crew in Belgium in November 1944 and stopped with engines running",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "A British major climbed in and turned the engines off",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "The crew had set the autopilot and jumped, and all lived",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "Exact day, 21 or 23 November",
+   "The sources differ, so the film says only November",
+   "Very good"
+  ]
+ ],
+ "invented": [
+  "The faces of the plane."
+ ],
+ "changed": [],
+ "short": [
+  "Some versions mix two different empty bombers. The film keeps only what the reports about this one agree on."
+ ],
+ "notes": [
+  "The idea in the PDF was about weighted cans for measuring water. No story could be proved, so it was replaced."
+ ],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "A big bomber comes down over a green field with empty windows",
+ "end": "The bomber stands alone in the field, proud of itself"
+}
