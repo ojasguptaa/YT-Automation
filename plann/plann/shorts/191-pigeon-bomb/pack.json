@@ -1,0 +1,93 @@
+{
+ "name": "191 The bomb with a pigeon pilot",
+ "title": "The Pilot of This Bomb Was a Pigeon",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#pigeon",
+  "#science",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "Three pigeons sat in the nose of a bomb and voted where to go.\nAnd it worked.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you trust three pigeons?",
+ "tags": [
+  "ww2 history",
+  "project pigeon",
+  "bf skinner",
+  "pigeon guided bomb",
+  "strange weapons",
+  "animal training",
+  "psychology history",
+  "secret projects",
+  "true story",
+  "animated history"
+ ],
+ "summary": "In the war most bombs missed, and no computer could steer them. The American professor B. F. Skinner thought that a pigeon has very good eyes and could do it. He showed his birds a picture of a target, and when they pecked at it they got food. One bird pecked 10,000 times in 45 minutes. Then he built the nose of a bomb with three little seats and three screens. When the target moved to the left, the birds pecked on the left, and the bomb was meant to turn left. There were three birds so that they could vote. In 1943 he got 25,000 dollars, and in 1944 he showed it to the experts. The pigeons did it, but the men could not believe in it, and the project was stopped. Skinner kept the birds, and six years later they still knew their target. No pigeon ever flew in a bomb.",
+ "alts": [
+  "Three Pigeons Voted Where to Steer",
+  "The Professor Who Trained Bomb Pilots With Seeds",
+  "It Worked, and Everybody Laughed"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Project Pigeon",
+   "https://en.wikipedia.org/wiki/Project_Pigeon"
+  ],
+  [
+   "Task and Purpose, pigeon guided missiles",
+   "https://taskandpurpose.com/history/project-pigeon-missiles-ww2/"
+  ],
+  [
+   "MIT Technology Review, pigeon pilots",
+   "https://www.technologyreview.com/2019/10/24/238466/pigeon-pilots/"
+  ]
+ ],
+ "claims": [
+  [
+   "Skinner trained pigeons to peck at a target on a screen",
+   "All sources",
+   "Good"
+  ],
+  [
+   "10,000 pecks in 45 minutes",
+   "Two sources",
+   "Good"
+  ],
+  [
+   "Three birds that vote",
+   "All sources",
+   "Good"
+  ],
+  [
+   "25,000 dollars in June 1943, shown in 1944, cancelled in October 1944",
+   "All sources",
+   "Good"
+  ],
+  [
+   "No one would take us seriously",
+   "Skinner's own words in several sources, shortened",
+   "Good"
+  ],
+  [
+   "The birds still knew the target after six years",
+   "Two sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces, the glasses and the armchair of the last scene."
+ ],
+ "changed": [],
+ "short": [
+  "It was meant for a gliding bomb called the Pelican, and was only tested on the ground."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "Three sources"
+ ],
+ "frame0": "A bomb flies past with a pigeon in its nose",
+ "end": "A pigeon with sunglasses in an armchair"
+}

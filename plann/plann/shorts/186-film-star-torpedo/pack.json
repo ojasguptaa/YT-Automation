@@ -1,0 +1,97 @@
+{
+ "name": "186 The film star who made the radio jump",
+ "title": "A Film Star's Idea Is in Your Phone",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#hedylamarr",
+  "#womeninscience",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "Hedy Lamarr and a composer used the paper roll of a piano\nto hide a radio signal.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Did you know that a film star was behind this?",
+ "tags": [
+  "ww2 history",
+  "hedy lamarr",
+  "george antheil",
+  "frequency hopping",
+  "bluetooth history",
+  "women inventors",
+  "torpedo",
+  "hollywood",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Hedy Lamarr was one of the biggest stars in Hollywood. Before that she was married in Austria to a man who sold weapons, and she ran away from him. One story says that she dressed up as her own maid. In the war she had an idea for a torpedo that is steered by radio. The enemy can disturb a radio signal, so the signal should jump from channel to channel. The composer George Antheil, who had written music for machine pianos, helped her to make two machines jump at the same moment, with paper rolls and 88 channels, like the 88 keys of a piano. They got a patent in 1942. The navy did not use it then, and she sold war bonds instead, seven million dollars at one event. Twenty years later the navy used the idea, when the patent was over. Bluetooth jumps between channels too. When she got a prize in 1997 she said that it was about time.",
+ "alts": [
+  "The Navy Told Her to Sell Kisses",
+  "A Piano Roll Hid This Radio Signal",
+  "The Star Who Invented in Her Free Time"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Hedy Lamarr",
+   "https://en.wikipedia.org/wiki/Hedy_Lamarr"
+  ],
+  [
+   "Scientific American, remembering Hedy Lamarr",
+   "https://www.scientificamerican.com/blog/cocktail-party-physics/hop-skip-and-a-jump-remembering-hedy-lamar/"
+  ],
+  [
+   "Lemelson MIT, Hedy Lamarr",
+   "https://lemelson.mit.edu/resources/hedy-lamarr"
+  ],
+  [
+   "US National Archives, Hedy Lamarr",
+   "https://prologue.blogs.archives.gov/2020/05/26/the-world-war-ii-era-actress-that-invented-wi-fi-hedy-lamarr/"
+  ]
+ ],
+ "claims": [
+  [
+   "Patent of 11 August 1942 with paper rolls and 88 frequencies",
+   "All sources",
+   "Good"
+  ],
+  [
+   "The husband who sold weapons and the flight",
+   "All sources. The maid story is told as one story",
+   "Very good"
+  ],
+  [
+   "Seven million dollars of war bonds in one event",
+   "Several sources",
+   "Good"
+  ],
+  [
+   "Used by the navy around 1962, after the patent was over",
+   "Several sources, historians argue how much came from the patent",
+   "Very good"
+  ],
+  [
+   "Bluetooth hops between channels",
+   "Technical fact. It is the same method, not her machine",
+   "Good"
+  ],
+  [
+   "Her words about the prize",
+   "Several sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The faces of the torpedo and the radios."
+ ],
+ "changed": [],
+ "short": [
+  "Others had thought about jumping signals before. Her patent was for a new way to do it."
+ ],
+ "notes": [],
+ "gate1": [
+  "pass",
+  "Four sources"
+ ],
+ "frame0": "A film star next to a giant phone",
+ "end": "An older Hedy Lamarr with her prize"
+}
