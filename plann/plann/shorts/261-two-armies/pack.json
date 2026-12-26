@@ -1,0 +1,81 @@
+{
+ "name": "261 One man, two armies",
+ "title": "They Held His Funeral. He Was in a Russian Tank.",
+ "hashtags": [
+  "#history",
+  "#ww2",
+  "#dday",
+  "#paratrooper",
+  "#truestory",
+  "#shorts"
+ ],
+ "hook": "An American rides into battle on a Russian tank.\nAt home they already had his funeral.",
+ "note": "Scenes and characters are dramatized.",
+ "comment": "Would you have asked to join them?",
+ "tags": [
+  "ww2 history",
+  "joe beyrle",
+  "jumpin joe",
+  "101st airborne",
+  "soviet tank",
+  "prisoner of war",
+  "escape",
+  "sherman tank",
+  "true story",
+  "animated history"
+ ],
+ "summary": "Joe Beyrle jumped into Normandy with the 101st Airborne in June 1944 and was caught a few days later. A man wearing his uniform and name tag was killed, so the army told his parents that Joe was dead, and the church held a mass for him. Joe kept escaping. On his last escape he walked up to a Soviet tank unit with a pack of cigarettes, said he was an American comrade, and asked the woman in command to let him fight. He rode with them for about a month. He came home in 1945 and was married in the same church, by the priest who had held his funeral mass.",
+ "alts": [
+  "The American in a Soviet Tank",
+  "He Read His Own Funeral",
+  "The Only Man Who Fought for Both"
+ ],
+ "sources": [
+  [
+   "Wikipedia, Joseph Beyrle",
+   "https://en.wikipedia.org/wiki/Joseph_Beyrle"
+  ],
+  [
+   "National WWII Museum, Jumpin' Joe Beyrle",
+   "https://www.nationalww2museum.org/war/articles/jumpin-joe-beyrle-american-paratrooper-who-fought-two-armies"
+  ]
+ ],
+ "claims": [
+  [
+   "Captured after D-Day, reported dead, and a funeral mass was held",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "Two failed escapes, one of them on a train that went to Berlin, then a third that worked",
+   "Both sources",
+   "Good"
+  ],
+  [
+   "He joined a Soviet tank unit led by a woman and helped free his old camp",
+   "Both sources, from his own account",
+   "Very good"
+  ],
+  [
+   "Married in 1946 in the same church by the same priest",
+   "Both sources",
+   "Good"
+  ]
+ ],
+ "invented": [
+  "The words between Joe and the tank commander are shortened."
+ ],
+ "changed": [],
+ "short": [
+  "The rank and the story of the commander, Aleksandra Samusenko, are disputed. The film only says that the commander was a woman."
+ ],
+ "notes": [
+  "The idea in the PDF was about hollow bolts for secret messages. It was not a story with enough proof, so it was replaced by a true one."
+ ],
+ "gate1": [
+  "pass",
+  "Two sources"
+ ],
+ "frame0": "An American paratrooper rides on a moving Soviet tank",
+ "end": "The same priest marries the man he had buried"
+}
