@@ -36,7 +36,7 @@ const boltP = (scene, n = 5, c = '#ffe24a') => { const B = Array.from({length: n
 const road = (scene, nt = 0, trees = 10) => { const E = nt ? night(scene, {trees}) : day(scene, {trees}); scene.add(box(12, 0.02, 1.5, plain(nt ? '#a08a90' : '#d8b888'), 0, 0.012, 0.35)); return E; };
 const cityB = (scene, z = -3.2) => { const g = add(scene, Q.skyline(1)); g.position.set(0, 0, z); return g; };
 const plP = (scene, k, s, o = {}) => { const p = add(scene, S.plane(k, o)); p.scale.setScalar(s); return p; };
-Object.assign(CAST, {joh: {...CAST.percy, hat: 'none', hair: '#6a4028', brow: '#4a2a1a', coat: 'overall', c: ['#4f7fa8', '#446e94', '#6a98bf']}, n1: {...CAST.sailor}, n2: {...CAST.jack, hat: 'cap'}, n3: {...CAST.sam, hat: 'work'}, gd: {...CAST.fritz}});
+Object.assign(CAST, {joh: {...CAST.percy, hat: 'short', hair: '#6a4028', brow: '#4a2a1a', coat: 'overall', c: ['#4f7fa8', '#446e94', '#6a98bf']}, n1: {...CAST.sailor}, n2: {...CAST.jack, hat: 'cap'}, n3: {...CAST.sam, hat: 'work'}, gd: {...CAST.fritz}});
 const pow = (scene, nt = 0) => { const E = nt ? night(scene, {trees: 4}) : day(scene, {trees: 4}); const fe = add(scene, Q.wireFence(7, 1, 1.5)); fe.position.set(0, 0, -1.5); const tw = add(scene, Q.watchTower(1.0)); tw.position.set(0.95, 0, -2.0); return E; };
 const alb = (scene, s = 1) => add(scene, T.albertP(s)); const blink = (f, p = 50) => { const q = f % p; return q < 8 ? Math.sin(q / 8 * 3.14) : 0; };
 
