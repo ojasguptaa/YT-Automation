@@ -1,3 +1,21 @@
+# Where things are (since 27 December 2026)
+
+`shorts`, `engine` and `work` really live in `D:\WW2-shorts\`; the names here on C are links to them, so every old path keeps working. Never delete those links' targets, or `D:\WW2-shorts-work` (older drawing folders). `scripts`, `tools`, `brand`, the ideas and these notes stay on C (a few MB). In bash use `find shorts/` with the slash. work/movework.ps1 is not needed any more.
+
+# PAUSED 27 December 2026, 1:30 PM IST
+
+The user asked to stop rendering because they want to try something else. **Do not start the queue, voices or scenes again until they ask.** Uploading is separate and carries on.
+
+- Second PDF (101-200) complete. Third PDF (201-300): 201-212 finished and published. 164 Shorts in WATCH_ALL.html.
+- 213-parachute-dog: final.mp4 done, checks 29 of 34 within 2 frames, picture sheet viewed and good. Only needs `tools/publish.sh "Parachute dog finished" shorts/213-parachute-dog:103`.
+- 214-sun-clock-truck: was half drawn when stopped, first in tools/queue.txt, must be drawn from the start.
+- 215-274: scenes, sound and texts ready, all in tools/queue.txt.
+- 275-280: scenes and texts ready. Sound packing not done: `bash work/pp.sh work/mk261.py 275-general-no-pants 276-volcano-bombers 277-one-boot 278-tin-can-charge 279-bitten-tongue 280-sleepy-noses`, which also queues them.
+- 281-300: scripts written (work/scr281.py). Voices done for 281-283; 284 was cut off, redo 284-300 with work/voices.sh. No scenes yet, no work/mk281.py yet.
+- To restart drawing: `bash tools/turn.sh look bash tools/queue2.sh`, with `python tools/fullspeed.py 1200` beside it. If they crashed, first `rmdir` leftover folders in work/turn.
+- New scene files start with work/lib261.py (example: work/w278.py). Run work/hitcheck.py on every new mk file and work/men.py on every new w file.
+- Drawing work folders of finished films live in D:\WW2-shorts-work, linked from shorts/X/v1 and so on. Do not remove that folder. work/movework.ps1 moves more.
+
 # Handover: WW2 Shorts, night of 24 December 2026
 
 Working folder: this one. One folder per Short under `shorts/NNN-name/` (NNN = the idea number, `episode` in ideas.json: 1 to 100 first PDF, 101 to 200 second PDF). The owner chose automatic scheduling, three a day (13:00, 17:00, 20:30 India time), on 25 December. `python scripts/schedule.py --go` puts finished Shorts into the next free times. YouTube takes about 10 uploads a day, so a "STOPPED ... uploadLimitExceeded" is normal until about 30 December. Do not change final.mp4 or metadata.json of a Short that has uploaded.json.
